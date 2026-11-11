@@ -76,9 +76,11 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | medimops | Awin | 10 % Neukunden, 5 % Bestandskunden | 60 T. | offiziell | [Profil 11364](https://ui.awin.com/merchant-profile/11364) | 1 | offen |
 | PersonalNOVEL | Awin | bis 10 % | 60 T. | offiziell | [Profil 13559](https://ui.awin.com/merchant-profile/13559) | 2 | offen |
 | TIPP-KICK | Awin | bis 10 % | 30 T. | offiziell | [Profil 116381](https://ui.awin.com/merchant-profile/116381) | 2 | offen |
+| Knuffelwuff | Awin | 10 % | 30 T. | offiziell | [Profil 114938](https://ui.awin.com/merchant-profile/114938) | 1 | offen |
 | Ankerkraut | Awin | 8 % | 30 T. | offiziell | [Profil 127917](https://ui.awin.com/merchant-profile/127917) | 4 | offen |
 | ZWILLING | Awin | 8 % (6,4 % mit Gutschein) | 60 T. | offiziell | [Profil 14525](https://ui.awin.com/merchant-profile/14525) | 2 | offen |
 | Avocadostore | Awin | 8 % | 30 T. | offiziell | [Profil 19075](https://ui.awin.com/merchant-profile/19075) | 1 | offen |
+| Dog’s Hundemarke | Awin | 4–6,75 % | 30 T. | offiziell | [Profil 122624](https://ui.awin.com/merchant-profile/122624) | 1 | offen |
 | HABA | Awin | 6 % | 30 T. | offiziell | [Profil 26709](https://ui.awin.com/merchant-profile/26709) | 5 | offen |
 | Berliner Kaffeerösterei | Awin | 5 % (ab 500 € Warenkorb pauschal 50 €) | 30 T. | offiziell | [Profil 25012](https://ui.awin.com/merchant-profile/25012) | 1 | offen |
 | Zotter Schokolade | Awin | 2–4,25 % (laut Awin-Profil) | 30 T. | offiziell | [Profil 14396](https://ui.awin.com/merchant-profile/14396) | 4 | offen |
@@ -90,11 +92,13 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Lebkuchen-Schmidt | Webgains | 8 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/lebkuchen-schmidt-de) | 1 | offen |
 | WUNSCHGUTSCHEIN | Adcell | ungeprüft | 30 T. | drittquelle | [Quelle](https://affi.io/m/wunschgutschein) | 1 | offen |
 | TeeGschwendner | Adcell | ungeprüft | ? | drittquelle | [Quelle](https://www.affilitizer.com/programs/teegschwendner.de) | 3 | offen |
+| Tractive | Adcell | ungeprüft | ? | offiziell | [Quelle](https://tractive.com/de/pa/affiliate) | 1 | offen |
 | YourSurprise | Netzwerk offen | 10 % (Drittquelle) | ? | drittquelle | [Quelle](https://affi.io/m/yoursurprise) | 3 | offen |
 | tonies | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 3 | offen |
 | Steiff | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 5 | offen |
 | Manufactum | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 6 | offen |
 | refurbed | Netzwerk offen | ungeprüft | ? | drittquelle | [Quelle](https://affi.io/m/refurbed) | 3 | offen |
+| LucyBalu | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 1 | offen |
 <!-- TABELLE:ENDE -->
 
 ## Kandidaten für die nächste Runde (noch nicht im Sortiment)

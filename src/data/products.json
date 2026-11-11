@@ -2059,5 +2059,93 @@
   "urlCheckedAt": "2026-11-11",
   "what": "Die Geschenkauswahl von Back Market: generalüberholte Technik nach Anlass und Budget sortiert.",
   "why": "Ein guter Startpunkt, wenn es Technik sein soll, du aber noch kein bestimmtes Gerät im Kopf hast."
+ },
+ {
+  "id": "tractive-gps-tracker",
+  "brand": "tractive",
+  "name": "GPS-Tracker für Hund und Katze",
+  "kind": "sammlung",
+  "url": "https://tractive.com/de/",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [
+   "technik"
+  ],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "entwurf",
+  "what": "Ein kleiner GPS-Tracker fürs Halsband, mit dem du dein Tier in der App findest. Für den Betrieb braucht es ein Abo.",
+  "why": "Für Freigänger-Katzen und Hunde mit Jagdtrieb. Das Abo gehört zum Geschenk dazu, rechne es mit ein."
+ },
+ {
+  "id": "knuffelwuff-hundebetten",
+  "brand": "knuffelwuff",
+  "name": "Hundebetten und Hundesofas",
+  "kind": "sammlung",
+  "url": "https://www.knuffelwuff.de",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "entwurf",
+  "what": "Liegeplätze für Hunde, vom Kissen bis zum Sofa.",
+  "why": "Ein großer Hund verbringt viele Stunden am Tag im Bett. Ein gutes ist ein Geschenk für Tier und Wohnzimmer."
+ },
+ {
+  "id": "lucybalu-design-kratzmoebel",
+  "brand": "lucybalu",
+  "name": "Design-Kratzmöbel und Katzenwände",
+  "kind": "sammlung",
+  "url": "https://lucybalu.com",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "entwurf",
+  "what": "Kratzmöbel und Wandelemente für Katzen, die wie Möbel aussehen.",
+  "why": "Für Katzenhalter, die keinen Plüsch-Kratzbaum im Wohnzimmer wollen. Die teure, schöne Lösung."
+ },
+ {
+  "id": "dogs-hundemarke-gravur",
+  "brand": "dogs-hundemarke",
+  "name": "Hundemarke mit Gravur",
+  "kind": "sammlung",
+  "url": "https://dogs-hundemarke.de",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [
+   "personalisiert"
+  ],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "entwurf",
+  "what": "Eine Hundemarke mit Name und Telefonnummer graviert.",
+  "why": "Klein, persönlich und nützlich, falls der Hund mal ausbüxt."
  }
 ]

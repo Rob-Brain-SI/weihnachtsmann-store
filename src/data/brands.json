@@ -666,5 +666,94 @@
    "status": "not-applied",
    "note": "Der Shop wirbt stark mit Statt-Preisen. Wir zeigen nur Preise ohne Rabattangabe."
   }
+ },
+ {
+  "slug": "tractive",
+  "name": "Tractive",
+  "url": "https://tractive.com/de/",
+  "country": "AT",
+  "kind": "hersteller",
+  "sells": "GPS-Tracker für Hunde und Katzen mit App (Abo nötig)",
+  "categories": [
+   "Haustier",
+   "Technik"
+  ],
+  "affiliate": {
+   "network": "adcell",
+   "programId": "",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://tractive.com/de/pa/affiliate",
+   "checkedAt": "2026-11-11",
+   "status": "not-applied",
+   "note": "Laut Tractive: Adcell für DE/AT/CH. Satz im Netzwerk prüfen. Keine Gutschein- und Cashback-Seiten."
+  }
+ },
+ {
+  "slug": "knuffelwuff",
+  "name": "Knuffelwuff",
+  "url": "https://www.knuffelwuff.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Hundebetten, Hundesofas und Liegeplätze",
+  "categories": [
+   "Haustier"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "114938",
+   "rate": "10 %",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/114938",
+   "checkedAt": "2026-11-11",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "lucybalu",
+  "name": "LucyBalu",
+  "url": "https://lucybalu.com",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Design-Kratzmöbel, Katzenwände und Zubehör, u. a. Kollektion mit Choupette",
+  "categories": [
+   "Haustier",
+   "Design"
+  ],
+  "affiliate": {
+   "network": "",
+   "programId": "",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "unbekannt",
+   "source": "",
+   "checkedAt": "2026-11-11",
+   "status": "not-applied",
+   "note": "Partnerprogramm noch nicht gefunden."
+  }
+ },
+ {
+  "slug": "dogs-hundemarke",
+  "name": "Dog’s Hundemarke",
+  "url": "https://dogs-hundemarke.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Gravierte Hundemarken",
+  "categories": [
+   "Haustier",
+   "Personalisiert"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "122624",
+   "rate": "4–6,75 %",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/122624",
+   "checkedAt": "2026-11-11",
+   "status": "not-applied"
+  }
  }
 ]
