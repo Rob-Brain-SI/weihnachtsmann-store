@@ -16,9 +16,12 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npm run abnahme
+  # Link-Check: wöchentlich, von Hand und bei jedem Push auf einen Arbeits-Branch (nicht main).
+  # Bricht den Lauf nicht ab: Manche Shops sperren Rechenzentren (403), das ist kein toter Link.
   links:
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' || github.ref != 'refs/heads/main'
     runs-on: ubuntu-latest
+    continue-on-error: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

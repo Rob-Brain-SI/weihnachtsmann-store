@@ -62,7 +62,7 @@ function autoPicks(g: Guide) {
 export const guides = (guidesJson as Guide[]).map((g) => {
   const picks = [...g.picks.filter((pk) => productById(pk.product)), ...autoPicks(g)] as { product: string; why?: string }[];
   return { ...g, picks };
-});
+}).filter((g) => !RELEASE || g.picks.length > 0); // Live-Version: Räume ohne geprüftes Geschenk bleiben zu, bis sie gefüllt sind
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug)!;
 export const guidesOf = (id: string) => guides.filter((g) => g.picks.some((pk) => pk.product === id));
 export const groupLabel: Record<string, string> = { empfaenger: 'Für wen?', budget: 'Nach Budget', thema: 'Nach Thema' };

@@ -46,9 +46,9 @@
 .entering .scene-copy, .entering .snow, .entering .scene-hint { opacity: 0 !important; }
 
 @media (orientation: portrait), (max-width: 720px) {
-  .village { width: 118%; height: clamp(360px, 48svh, 560px); transform: translateX(-58%); }
-  .entering .village { transform: translateX(-58%) scale(9); }
-  .warm { background: radial-gradient(circle at 40% 84%, #fff6de 0, #ffd995 26%, #f3aa55 58%, #b96a2c 100%); }
+  .village { width: 160%; height: clamp(360px, 48svh, 560px); transform: translateX(-64%); }
+  .entering .village { transform: translateX(-64%) scale(9); }
+  .warm { background: radial-gradient(circle at 28% 84%, #fff6de 0, #ffd995 26%, #f3aa55 58%, #b96a2c 100%); }
   .moon { top: 53%; right: 8%; width: 54px; }
   .flyby { top: calc(53% + 12px); right: calc(8% - 24px); }
   .aurora { height: 34%; }

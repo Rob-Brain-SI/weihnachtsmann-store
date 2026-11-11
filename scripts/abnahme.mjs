@@ -12,7 +12,7 @@ for (const m of must) if (!existsSync(join(dist, m))) errors.push(`Datei fehlt: 
 const release = process.env.RELEASE === '1';
 for (const f of html) {
   const s = readFileSync(f, 'utf8'), name = f.slice(dist.length);
-  if (/PLACEHOLDER|Lorem ipsum|\[TODO/i.test(s)) errors.push(`${name}: Platzhalter-Text`);
+  if (/\bPLACEHOLDER\b|\[(MARKE|RAUM|TODO)|Lorem ipsum/.test(s)) errors.push(`${name}: Platzhalter-Text`); // Großschreibung zählt: das HTML-Attribut placeholder= ist erlaubt
   if (/href="https?:\/\/[^"]*(amazon\.|amzn\.)/i.test(s)) errors.push(`${name}: Amazon-Link`);
   if (release && />Entwurf</.test(s)) errors.push(`${name}: Entwurf in der Live-Version`);
   if (release && !name.startsWith('go/') && !name.startsWith('meine-geschenkliste') && !name.startsWith('404') && /noindex/.test(s)) errors.push(`${name}: noindex in der Live-Version`);

@@ -47,6 +47,7 @@ Befehle:
 | `npm run add -- …` | Produkte, Marken, Preise, Deals pflegen (siehe unten) |
 | `npm run check-links` | alle Links prüfen (braucht freies Internet: Mac oder GitHub Actions) |
 | `npm run indexnow` | nach dem Deploy URLs an IndexNow melden |
+| `npm run bewerbungen` | Programm-Tabelle in `docs/BEWERBUNGEN.md` aus `brands.json` neu erzeugen |
 
 ## Daten
 
@@ -84,6 +85,12 @@ Neue Räume und Produkte erscheinen automatisch in Diele, Finder, Sitemap, llms.
 ## Git
 
 `main` = von Daniel freigegebener Stand. Gearbeitet wird auf Branches (aktuell `aufbau`). Cloudflare Pages baut pro Branch eine Vorschau, sobald das Repository verbunden ist.
+
+GitHub Actions (`.github/workflows/pruefen.yml`) baut bei jedem Push und prüft auf Arbeits-Branches alle Links. Ergebnis ansehen: `gh run list --branch aufbau`, dann `gh run view <id> --log`. Ein 403 heißt meist nur, dass der Shop Rechenzentren sperrt.
+
+## Arbeitsweise bei neuen Produkten
+
+Produkt-Link, Name und Preis immer von einer Seite im Shop der Marke lesen (WebFetch), nie aus dem Gedächtnis. Rabattierte Preise („statt …“) nicht eintragen, dann lieber „Preis ansehen“. Adventskalender nur bis Ende November aufnehmen. Größere Datenmengen als Skript einspielen und danach `npm run validate` und `npm run bewerbungen` laufen lassen.
 
 ## Noch nicht gebaut (geplant)
 

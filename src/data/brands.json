@@ -40,7 +40,8 @@
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/14087",
    "checkedAt": "2026-11-11",
-   "status": "not-applied"
+   "status": "not-applied",
+   "note": "Programm gilt laut Awin für DE und AT, CH-Integration möglich."
   }
  },
  {
@@ -84,7 +85,7 @@
    "source": "",
    "checkedAt": "2026-11-11",
    "status": "not-applied",
-   "note": "Programm für DE noch nicht gefunden (UK bei Awin, USA bei Impact). Vor der Bewerbung prüfen."
+   "note": "Kein Programm für Deutschland gefunden (USA: Impact/FlexOffers, UK bei Awin geschlossen; Drittquelle affi.io). Verlinkung ohne Provision."
   }
  },
  {
@@ -101,7 +102,7 @@
   "affiliate": {
    "network": "awin",
    "programId": "26709",
-   "rate": "ungeprüft",
+   "rate": "6 %",
    "cookieDays": 30,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/26709",
@@ -129,7 +130,7 @@
    "source": "",
    "checkedAt": "2026-11-11",
    "status": "not-applied",
-   "note": "Partnerprogramm noch nicht geprüft."
+   "note": "Kein Partnerprogramm gefunden (Suche 11.11.2026). Verlinkung ohne Provision."
   }
  },
  {
@@ -191,12 +192,13 @@
   "affiliate": {
    "network": "awin",
    "programId": "14396",
-   "rate": "ungeprüft",
+   "rate": "2–4,25 % (laut Awin-Profil)",
    "cookieDays": 30,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/14396",
    "checkedAt": "2026-11-11",
-   "status": "not-applied"
+   "status": "not-applied",
+   "note": "Niedrige Provision. Wegen Qualität und Bekanntheit im Sortiment, nicht als Aufmacher."
   }
  },
  {
@@ -213,7 +215,7 @@
   "affiliate": {
    "network": "awin",
    "programId": "127917",
-   "rate": "ungeprüft",
+   "rate": "8 %",
    "cookieDays": 30,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/127917",
@@ -237,7 +239,7 @@
    "network": "awin",
    "programId": "14018",
    "rate": "ungeprüft",
-   "cookieDays": null,
+   "cookieDays": 60,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/14018",
    "checkedAt": "2026-11-11",
@@ -258,7 +260,7 @@
   "affiliate": {
    "network": "awin",
    "programId": "25012",
-   "rate": "ungeprüft",
+   "rate": "5 % (ab 500 € Warenkorb pauschal 50 €)",
    "cookieDays": 30,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/25012",
@@ -308,7 +310,7 @@
    "source": "",
    "checkedAt": "2026-11-11",
    "status": "not-applied",
-   "note": "Partnerprogramm noch nicht gefunden. Vor der Bewerbung prüfen."
+   "note": "Kein Partnerprogramm gefunden (Suche 11.11.2026). Verlinkung ohne Provision."
   }
  },
  {
@@ -326,7 +328,7 @@
   "affiliate": {
    "network": "awin",
    "programId": "19075",
-   "rate": "ungeprüft",
+   "rate": "8 %",
    "cookieDays": 30,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/19075",
@@ -567,9 +569,9 @@
   "affiliate": {
    "network": "awin",
    "programId": "22950",
-   "rate": "bis 15 % (Drittquelle, Stand 2022)",
+   "rate": "Content-Partner: 17 % Neukunden, 4 % Bestandskunden",
    "cookieDays": 30,
-   "sourceType": "drittquelle",
+   "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/22950",
    "checkedAt": "2026-11-11",
    "status": "not-applied"
@@ -595,6 +597,74 @@
    "source": "https://affi.io/m/holzkern",
    "checkedAt": "2026-11-11",
    "status": "not-applied"
+  }
+ },
+ {
+  "slug": "tipp-kick",
+  "name": "TIPP-KICK",
+  "url": "https://www.tipp-kick.de",
+  "country": "DE",
+  "kind": "familienbetrieb",
+  "sells": "Tischfußballspiel mit Kickfigur und eckigem Ball, Sets und Zubehör",
+  "categories": [
+   "Spielzeug",
+   "Spiele"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "116381",
+   "rate": "bis 10 %",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/116381",
+   "checkedAt": "2026-11-11",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "teegschwendner",
+  "name": "TeeGschwendner",
+  "url": "https://www.teegschwendner.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Loser Tee, Teegeschenke und Zubehör",
+  "categories": [
+   "Feinkost",
+   "Tee"
+  ],
+  "affiliate": {
+   "network": "adcell",
+   "programId": "",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "drittquelle",
+   "source": "https://www.affilitizer.com/programs/teegschwendner.de",
+   "checkedAt": "2026-11-11",
+   "status": "not-applied",
+   "note": "Programm bei Adcell laut Drittquelle. Satz vor der Bewerbung im Netzwerk prüfen."
+  }
+ },
+ {
+  "slug": "meinfoto",
+  "name": "meinfoto.de",
+  "url": "https://www.meinfoto.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Fotogeschenke: Leinwand, Fotobuch, Kalender, Tasse, Decke, Puzzle",
+  "categories": [
+   "Personalisiert",
+   "Foto"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "14764",
+   "rate": "16 % Standard",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/14764",
+   "checkedAt": "2026-11-11",
+   "status": "not-applied",
+   "note": "Der Shop wirbt stark mit Statt-Preisen. Wir zeigen nur Preise ohne Rabattangabe."
   }
  }
 ]
