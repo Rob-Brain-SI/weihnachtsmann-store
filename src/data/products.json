@@ -1,0 +1,227 @@
+[
+  {
+    "id": "jochen-schweizer-wertgutschein", "brand": "jochen-schweizer", "name": "Wertgutschein für Erlebnisse", "kind": "produkt",
+    "url": "https://www.jochen-schweizer.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["partner", "partnerin", "papa", "mama", "freunde", "teenager"], "interests": ["erlebnis", "sofort"],
+    "art": "ticket", "image": "", "instant": true, "age": null, "status": "entwurf",
+    "what": "Ein Gutschein über einen frei wählbaren Betrag, den die beschenkte Person gegen ein Erlebnis ihrer Wahl einlöst.",
+    "why": "Passt, wenn du weißt, dass jemand lieber etwas erlebt als etwas auspackt, aber nicht weißt, was genau. Die Auswahl trifft die Person selbst."
+  },
+  {
+    "id": "mydays-wertgutschein", "brand": "mydays", "name": "Wertgutschein für Erlebnisse", "kind": "produkt",
+    "url": "https://www.mydays.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["partnerin", "partner", "mama", "freunde", "grosseltern"], "interests": ["erlebnis", "sofort", "wellness"],
+    "art": "ticket", "image": "", "instant": true, "age": null, "status": "entwurf",
+    "what": "Ein Gutschein über einen Wunschbetrag für Erlebnisse von der Kurzreise bis zum Kochkurs.",
+    "why": "Eine gute Wahl für gemeinsame Zeit: ein Wochenende, ein Abendessen, ein Tag im Spa. Das Datum sucht ihr später aus."
+  },
+  {
+    "id": "wunschgutschein", "brand": "wunschgutschein", "name": "WUNSCHGUTSCHEIN", "kind": "produkt",
+    "url": "https://www.wunschgutschein.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["teenager", "freunde", "kollegen", "partner", "partnerin"], "interests": ["sofort"],
+    "art": "ticket", "image": "", "instant": true, "age": null, "status": "entwurf",
+    "what": "Ein Gutschein, den die beschenkte Person bei einem von vielen Partnershops einlöst.",
+    "why": "Die ehrliche Lösung für Teenager und für alle, deren Wünsche du nicht kennst: Sie suchen sich den Shop selbst aus.",
+    "note": "Unter den Partnershops können auch große Händler sein. Wir verlinken nur den Gutschein selbst."
+  },
+  {
+    "id": "tonies-toniebox-starterset", "brand": "tonies", "name": "Toniebox Starterset", "kind": "produkt",
+    "url": "https://tonies.com/de-de/", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["kinder", "baby"], "interests": ["spielen"],
+    "art": "toy", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Ein weicher Würfel-Lautsprecher, der Hörspiele und Musik abspielt, sobald ein Kind eine Hörfigur daraufstellt.",
+    "why": "Kinder bedienen die Box allein und ohne Bildschirm. Wer schon eine hat, freut sich über neue Hörfiguren."
+  },
+  {
+    "id": "haba-obstgarten", "brand": "haba", "name": "Obstgarten", "kind": "produkt",
+    "url": "https://www.haba-play.com/de_DE/", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["kinder"], "interests": ["spielen"],
+    "art": "toy", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Ein Würfelspiel, bei dem alle zusammen gegen den Raben spielen und Obst von den Bäumen ernten.",
+    "why": "Ein Klassiker, bei dem niemand allein verliert. Gut als erstes Regelspiel für Kindergartenkinder."
+  },
+  {
+    "id": "haba-erster-obstgarten", "brand": "haba", "name": "Meine ersten Spiele: Erster Obstgarten", "kind": "produkt",
+    "url": "https://www.haba-play.com/de_DE/", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["baby"], "interests": ["spielen"],
+    "art": "toy", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Die Kleinkind-Fassung des Obstgartens mit großen Holzfrüchten und einfachen Regeln.",
+    "why": "Für das erste gemeinsame Spiel am Tisch, lange bevor ein Kind lesen oder zählen kann."
+  },
+  {
+    "id": "steiff-teddybaer", "brand": "steiff", "name": "Teddybär", "kind": "sammlung",
+    "url": "https://www.steiff.com/de-de/", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["baby", "kinder", "grosseltern"], "interests": ["spielen", "manufaktur"],
+    "art": "toy", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Teddybären und Kuscheltiere der Marke mit dem Knopf im Ohr, vom Babyspielzeug bis zum Sammlerstück.",
+    "why": "Ein Geschenk, das oft Jahrzehnte bleibt. Für Babys gibt es eigene, waschbare Linien, für Großeltern die Sammlerbären."
+  },
+  {
+    "id": "wunderwunsch-erinnerungskiste", "brand": "wunderwunsch", "name": "Personalisierte Erinnerungskiste", "kind": "produkt",
+    "url": "https://www.wunderwunsch.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["baby", "kinder"], "interests": ["personalisiert", "manufaktur"],
+    "art": "box", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Eine Kiste mit dem Namen des Kindes für erste Schuhe, Zeichnungen und andere Erinnerungen.",
+    "why": "Ein Geschenk für die Eltern genauso wie für das Kind. Wegen der Personalisierung rechtzeitig bestellen."
+  },
+  {
+    "id": "lebkuchen-schmidt-festtagstruhe", "brand": "lebkuchen-schmidt", "name": "Festtagstruhe", "kind": "produkt",
+    "url": "https://www.lebkuchen-schmidt.com", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["grosseltern", "mama", "papa", "kollegen"], "interests": ["genuss"],
+    "art": "cookie", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Eine Schmucktruhe aus Metall, gefüllt mit Nürnberger Lebkuchen und Gebäck. Das Motiv wechselt jedes Jahr.",
+    "why": "Die Truhe wird in vielen Familien aufgehoben und gesammelt. Ein sicheres Geschenk für Oma und Opa."
+  },
+  {
+    "id": "zotter-handgeschoepfte-schokolade", "brand": "zotter", "name": "Handgeschöpfte Schokoladen", "kind": "sammlung",
+    "url": "https://www.zotter.at", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["partnerin", "mama", "freunde", "kollegen", "partner"], "interests": ["genuss", "nachhaltig"],
+    "art": "chocolate", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Gefüllte Schokoladentafeln in vielen, teils ungewöhnlichen Sorten, von der Bohne bis zur Tafel im eigenen Haus hergestellt.",
+    "why": "Klein, bezahlbar und nie langweilig. Einige Tafeln ergeben zusammen ein Geschenk, das man im Supermarkt nicht findet."
+  },
+  {
+    "id": "ankerkraut-geschenkset", "brand": "ankerkraut", "name": "Gewürz-Geschenkset", "kind": "sammlung",
+    "url": "https://www.ankerkraut.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["papa", "partner", "freunde"], "interests": ["kochen", "genuss"],
+    "art": "spice", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Mehrere Gewürzmischungen im Korkenglas, als Set zu einem Thema wie Grillen, Pasta oder Frühstück.",
+    "why": "Für alle, die gern grillen oder kochen und schon jedes Gerät haben. Gewürze werden immer verbraucht."
+  },
+  {
+    "id": "coffee-circle-probierset", "brand": "coffee-circle", "name": "Kaffee-Probierset", "kind": "sammlung",
+    "url": "https://www.coffeecircle.com", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["papa", "mama", "partner", "kollegen"], "interests": ["genuss", "nachhaltig"],
+    "art": "coffee", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Mehrere kleine Packungen direkt gehandelter Kaffees, in Berlin geröstet.",
+    "why": "Zum Durchprobieren, bevor man sich auf eine Sorte festlegt. Ein Teil des Erlöses fließt laut Coffee Circle in Projekte in den Anbauregionen."
+  },
+  {
+    "id": "berliner-kaffeeroesterei-spezialitaetenkaffee", "brand": "berliner-kaffeeroesterei", "name": "Spezialitätenkaffee und Schokolade", "kind": "sammlung",
+    "url": "https://www.berliner-kaffeeroesterei.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["papa", "mama", "grosseltern", "kollegen"], "interests": ["genuss", "manufaktur"],
+    "art": "coffee", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Im Trommelröster geröstete Kaffees, dazu Tee und Schokolade aus der eigenen Manufaktur.",
+    "why": "Für Menschen, die Kaffee ernst nehmen. Kaffee und Schokolade lassen sich gut zu einem kleinen Paket kombinieren."
+  },
+  {
+    "id": "zwilling-pro-kochmesser", "brand": "zwilling", "name": "ZWILLING Pro Kochmesser", "kind": "produkt",
+    "url": "https://www.zwilling.com/de/", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["papa", "partner", "partnerin", "mama"], "interests": ["kochen"],
+    "art": "knife", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Ein geschmiedetes Kochmesser aus Solingen für fast alle Schneidarbeiten in der Küche.",
+    "why": "Ein gutes Messer verändert das Kochen mehr als jedes Gerät. Wer es pflegt, benutzt es jahrzehntelang."
+  },
+  {
+    "id": "manufactum-geschenke", "brand": "manufactum", "name": "Geschenke aus dem Manufactum-Sortiment", "kind": "sammlung",
+    "url": "https://www.manufactum.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["papa", "mama", "grosseltern", "partner"], "interests": ["manufaktur", "kochen"],
+    "art": "tool", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Werkzeug, Küchenhelfer, Schreibwaren und Kleidung, ausgewählt nach Haltbarkeit und Reparierbarkeit.",
+    "why": "Für Menschen, die lieber ein gutes Ding besitzen als fünf mittelmäßige. Vieles kommt aus kleinen Betrieben."
+  },
+  {
+    "id": "avocadostore-geschenke", "brand": "avocadostore", "name": "Nachhaltige Geschenkideen", "kind": "sammlung",
+    "url": "https://www.avocadostore.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["partnerin", "mama", "freunde", "partner"], "interests": ["nachhaltig"],
+    "art": "leaf", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Ein Marktplatz, auf dem jede Marke ein Auswahlverfahren durchläuft und zu jedem Produkt die Nachhaltigkeitskriterien stehen.",
+    "why": "Wenn dir wichtig ist, woher ein Geschenk kommt, sparst du dir hier die eigene Recherche."
+  },
+  {
+    "id": "die-stadtgaertner-anzuchtset", "brand": "die-stadtgaertner", "name": "Anzuchtset für die Fensterbank", "kind": "sammlung",
+    "url": "https://www.diestadtgaertner.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["mama", "freunde", "kollegen", "partnerin"], "interests": ["nachhaltig"],
+    "art": "leaf", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Ein kleines Set mit Saatgut, Erde und Töpfchen, aus dem Kräuter, Blumen oder ein Bäumchen wachsen.",
+    "why": "Ein Geschenk, das im Januar anfängt. Braucht keinen Garten, nur ein helles Fenster."
+  },
+  {
+    "id": "sellpy-second-hand-mode", "brand": "sellpy", "name": "Second-Hand-Mode", "kind": "sammlung",
+    "url": "https://www.sellpy.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["partnerin", "teenager", "freunde"], "interests": ["secondhand", "nachhaltig"],
+    "art": "hanger", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Gebrauchte Kleidung und Accessoires, einzeln geprüft und fotografiert.",
+    "why": "Für Einzelstücke, die es neu nicht mehr gibt. Am besten nach der Lieblingsmarke der Person suchen."
+  },
+  {
+    "id": "momox-fashion-markenmode", "brand": "momox-fashion", "name": "Marken-Mode aus zweiter Hand", "kind": "sammlung",
+    "url": "https://www.momoxfashion.com/de-de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["partnerin", "partner", "teenager"], "interests": ["secondhand", "nachhaltig"],
+    "art": "hanger", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Geprüfte Kleidung bekannter Marken zum Gebrauchtpreis.",
+    "why": "So wird ein Stück einer teuren Marke bezahlbar. Auf den angegebenen Zustand achten."
+  },
+  {
+    "id": "medimops-gebrauchte-buecher", "brand": "medimops", "name": "Gebrauchte Bücher", "kind": "sammlung",
+    "url": "https://www.medimops.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["grosseltern", "mama", "papa", "teenager", "freunde"], "interests": ["secondhand"],
+    "art": "book", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Gebrauchte Bücher, Filme und Spiele mit Zustandsangabe.",
+    "why": "Für den Stapel statt des einen Buchs: mehrere Bände einer Reihe oder alles von einer Lieblingsautorin."
+  },
+  {
+    "id": "refurbed-smartphones", "brand": "refurbed", "name": "Generalüberholte Smartphones und Tablets", "kind": "sammlung",
+    "url": "https://www.refurbed.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["teenager", "partner", "partnerin"], "interests": ["secondhand", "technik", "nachhaltig"],
+    "art": "phone", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Gebrauchte Geräte, die geprüft, aufbereitet und mit Garantie verkauft werden.",
+    "why": "Das erste eigene Smartphone muss nicht neu sein. Zustand und Garantie stehen bei jedem Angebot dabei."
+  },
+  {
+    "id": "back-market-kopfhoerer", "brand": "back-market", "name": "Generalüberholte Kopfhörer", "kind": "sammlung",
+    "url": "https://www.backmarket.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["teenager", "partner", "papa"], "interests": ["secondhand", "technik"],
+    "art": "phone", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Kopfhörer und andere Technik von geprüften Aufbereitern.",
+    "why": "Gute Kopfhörer halten viele Jahre. Aufbereitet bekommt man oft das bessere Modell zum Preis des einfachen."
+  },
+  {
+    "id": "rebuy-konsolen-und-games", "brand": "rebuy", "name": "Gebrauchte Konsolen und Games", "kind": "sammlung",
+    "url": "https://www.rebuy.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["teenager", "partner", "kinder"], "interests": ["secondhand", "technik", "spielen"],
+    "art": "phone", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Geprüfte gebrauchte Spielkonsolen, Controller und Spiele mit Garantie.",
+    "why": "Spiele verlieren nichts, wenn sie schon einmal gespielt wurden. Bei Spielen auf die Altersfreigabe achten."
+  },
+  {
+    "id": "santaverde-gesichtspflege", "brand": "santaverde", "name": "Gesichtspflege mit Aloe-Vera-Saft", "kind": "sammlung",
+    "url": "https://www.santaverde.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["mama", "partnerin", "freunde"], "interests": ["wellness", "nachhaltig"],
+    "art": "bottle", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Bio-Naturkosmetik, in der reiner Aloe-Vera-Saft aus eigenem Anbau das Wasser ersetzt.",
+    "why": "Pflege schenkt man am besten als Set einer Linie. Wenn du den Hauttyp nicht kennst, nimm etwas für die Hände oder den Körper."
+  },
+  {
+    "id": "personalnovel-roman", "brand": "personalnovel", "name": "Personalisierter Roman", "kind": "produkt",
+    "url": "https://www.personalnovel.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["partnerin", "partner", "grosseltern", "freunde"], "interests": ["personalisiert"],
+    "art": "book", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Ein Roman, in dem die beschenkte Person mit Namen und eigenen Merkmalen die Hauptrolle spielt.",
+    "why": "Für Menschen, die schon alles haben: ein Buch, das es nur einmal gibt. Lieferzeit vor der Bestellung prüfen."
+  },
+  {
+    "id": "yoursurprise-pralinen-mit-foto", "brand": "yoursurprise", "name": "Pralinen mit eigenem Foto", "kind": "produkt",
+    "url": "https://www.yoursurprise.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["mama", "grosseltern", "kollegen", "freunde"], "interests": ["personalisiert", "genuss"],
+    "art": "chocolate", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Eine Pralinenschachtel, deren Verpackung du mit einem Foto und einem Text gestaltest.",
+    "why": "Persönlich, ohne viel Aufwand. Ein Enkelfoto auf der Schachtel macht aus Pralinen ein Geschenk für Oma."
+  },
+  {
+    "id": "pets-deli-snacks", "brand": "pets-deli", "name": "Snacks für Hunde und Katzen", "kind": "sammlung",
+    "url": "https://www.petsdeli.de", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["haustier"], "interests": ["genuss"],
+    "art": "paw", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Snacks und Kauartikel für Hunde und Katzen.",
+    "why": "Das Tier packt mit aus. Vorher klären, ob es Unverträglichkeiten gibt."
+  },
+  {
+    "id": "holzkern-holzuhr", "brand": "holzkern", "name": "Armbanduhr aus Holz und Stein", "kind": "sammlung",
+    "url": "https://www.holzkern.com", "price": null, "priceFrom": null, "priceCheckedAt": null,
+    "recipients": ["partner", "partnerin", "papa"], "interests": ["nachhaltig"],
+    "art": "watch", "image": "", "instant": false, "age": null, "status": "entwurf",
+    "what": "Armbanduhren, bei denen Gehäuse oder Band aus Holz oder Stein bestehen. Jede Maserung ist anders.",
+    "why": "Ein Schmuckstück, das auffällt, ohne laut zu sein. Jede Uhr sieht ein wenig anders aus."
+  }
+]
