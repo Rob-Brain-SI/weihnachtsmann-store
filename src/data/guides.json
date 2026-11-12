@@ -649,13 +649,43 @@
     "product": "tractive-gps-tracker"
    },
    {
-    "product": "knuffelwuff-hundebetten"
-   },
-   {
-    "product": "lucybalu-design-kratzmoebel"
-   },
-   {
     "product": "dogs-hundemarke-gravur"
+   },
+   {
+    "product": "lucybalu-plateau-kratzbaum"
+   },
+   {
+    "product": "lucybalu-scratchpad"
+   },
+   {
+    "product": "lucybalu-catwalk"
+   },
+   {
+    "product": "lucybalu-papercave"
+   },
+   {
+    "product": "cloud7-sleepy-deluxe-teddy"
+   },
+   {
+    "product": "cloud7-alaska-aktiv-camo"
+   },
+   {
+    "product": "cloud7-brooklyn-hahnentritt"
+   },
+   {
+    "product": "cloud7-dublin-regenmantel"
+   },
+   {
+    "product": "knuffelwuff-hundebett-leano"
+   },
+   {
+    "product": "knuffelwuff-schlafsack-cord"
+   },
+   {
+    "product": "emmy-pepe-tauleinen-halsbaender"
+   },
+   {
+    "product": "emmy-pepe-konfigurator"
    }
   ],
   "tips": [
@@ -675,7 +705,7 @@
     "Bei Herstellern und Fachhändlern für Tierbedarf. Wir verlinken direkt in deren Shops."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-11-12",
   "short": "Für Hund & Katze"
  },
  {
@@ -938,6 +968,9 @@
    },
    {
     "product": "berliner-kaffeeroesterei-spezialitaetenkaffee"
+   },
+   {
+    "product": "emmy-pepe-tauleinen-halsbaender"
    }
   ],
   "tips": [
@@ -957,7 +990,7 @@
     "Das ist je nach Betrieb verschieden. Die Bestellfrist steht im jeweiligen Shop. Wir nennen Fristen nur mit Quelle."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-11-12",
   "short": "Manufaktur & Handwerk"
  },
  {
@@ -1355,6 +1388,9 @@
    },
    {
     "product": "meinfoto-kuscheldecke"
+   },
+   {
+    "product": "emmy-pepe-konfigurator"
    }
   ],
   "tips": [
@@ -1374,7 +1410,7 @@
     "Geschenke mit Enkelfotos, zum Beispiel Pralinen mit Foto, oder ein Buch mit dem eigenen Namen."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-11-12",
   "short": "Personalisiert"
  },
  {
@@ -1427,6 +1463,12 @@
    },
    {
     "product": "manufactum-backgammonspiel-kirschbaumholz"
+   },
+   {
+    "product": "lucybalu-plateau-kratzbaum"
+   },
+   {
+    "product": "cloud7-sleepy-deluxe-teddy"
    }
   ],
   "tips": [
@@ -1446,7 +1488,7 @@
     "Vieles aus Manufakturen und von Herstellern, die nur im eigenen Shop verkaufen. Genau solche Geschenke sammelt diese Seite."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-11-12",
   "short": "Für alle, die alles haben"
  }
 ]

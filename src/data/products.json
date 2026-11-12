@@ -2063,9 +2063,9 @@
  {
   "id": "tractive-gps-tracker",
   "brand": "tractive",
-  "name": "GPS-Tracker für Hund und Katze",
+  "name": "Tractive DOG 6 und CAT 6 Mini",
   "kind": "sammlung",
-  "url": "https://tractive.com/de/",
+  "url": "https://tractive.com/de/pd/gps-tracker-dog",
   "price": null,
   "priceFrom": null,
   "priceCheckedAt": null,
@@ -2079,51 +2079,11 @@
   "image": "",
   "instant": false,
   "age": null,
-  "status": "entwurf",
+  "status": "geprueft",
   "what": "Ein kleiner GPS-Tracker fürs Halsband, mit dem du dein Tier in der App findest. Für den Betrieb braucht es ein Abo.",
-  "why": "Für Freigänger-Katzen und Hunde mit Jagdtrieb. Das Abo gehört zum Geschenk dazu, rechne es mit ein."
- },
- {
-  "id": "knuffelwuff-hundebetten",
-  "brand": "knuffelwuff",
-  "name": "Hundebetten und Hundesofas",
-  "kind": "sammlung",
-  "url": "https://www.knuffelwuff.de",
-  "price": null,
-  "priceFrom": null,
-  "priceCheckedAt": null,
-  "recipients": [
-   "haustier"
-  ],
-  "interests": [],
-  "art": "paw",
-  "image": "",
-  "instant": false,
-  "age": null,
-  "status": "entwurf",
-  "what": "Liegeplätze für Hunde, vom Kissen bis zum Sofa.",
-  "why": "Ein großer Hund verbringt viele Stunden am Tag im Bett. Ein gutes ist ein Geschenk für Tier und Wohnzimmer."
- },
- {
-  "id": "lucybalu-design-kratzmoebel",
-  "brand": "lucybalu",
-  "name": "Design-Kratzmöbel und Katzenwände",
-  "kind": "sammlung",
-  "url": "https://lucybalu.com",
-  "price": null,
-  "priceFrom": null,
-  "priceCheckedAt": null,
-  "recipients": [
-   "haustier"
-  ],
-  "interests": [],
-  "art": "paw",
-  "image": "",
-  "instant": false,
-  "age": null,
-  "status": "entwurf",
-  "what": "Kratzmöbel und Wandelemente für Katzen, die wie Möbel aussehen.",
-  "why": "Für Katzenhalter, die keinen Plüsch-Kratzbaum im Wohnzimmer wollen. Die teure, schöne Lösung."
+  "why": "Für Freigänger-Katzen und Hunde mit Jagdtrieb. Das Abo gehört zum Geschenk dazu, rechne es mit ein.",
+  "urlCheckedAt": "2026-11-12",
+  "note": "Abo ist nicht im Gerätepreis enthalten (laut Tractive). Preis im Shop ansehen."
  },
  {
   "id": "dogs-hundemarke-gravur",
@@ -2147,5 +2107,271 @@
   "status": "entwurf",
   "what": "Eine Hundemarke mit Name und Telefonnummer graviert.",
   "why": "Klein, persönlich und nützlich, falls der Hund mal ausbüxt."
+ },
+ {
+  "id": "lucybalu-plateau-kratzbaum",
+  "brand": "lucybalu",
+  "name": "PLATEAU Kratzbaum",
+  "kind": "produkt",
+  "url": "https://lucybalu.com/products/kratzbaum-plateau",
+  "price": 399.0,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Kratzbaum von LucyBalu, gestaltet wie ein Möbelstück.",
+  "why": "Das Prunkstück für Katzenhalter mit Sinn für Einrichtung: Die Katze bekommt ihren Thron, das Wohnzimmer bleibt schön."
+ },
+ {
+  "id": "lucybalu-scratchpad",
+  "brand": "lucybalu",
+  "name": "SCRATCHPAD Kratzbrett",
+  "kind": "produkt",
+  "url": "https://lucybalu.com/products/kratzbrett-scratchpad",
+  "price": 129.0,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Kratzbrett von LucyBalu für Wand oder Boden.",
+  "why": "Rettet das Sofa und sieht dabei aus wie Deko."
+ },
+ {
+  "id": "lucybalu-catwalk",
+  "brand": "lucybalu",
+  "name": "CATWALK Kratzstamm",
+  "kind": "produkt",
+  "url": "https://lucybalu.com/products/kratzstamm-catwalk",
+  "price": null,
+  "priceFrom": 129.0,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Kratzstamm aus der Designserie von LucyBalu.",
+  "why": "Für Wohnungskatzen, die klettern und kratzen wollen, ohne dass ein Plüschturm im Raum steht."
+ },
+ {
+  "id": "lucybalu-papercave",
+  "brand": "lucybalu",
+  "name": "PAPERCAVE Katzenhöhle aus Pappe",
+  "kind": "produkt",
+  "url": "https://lucybalu.com/products/papercave",
+  "price": 89.0,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Eine Katzenhöhle aus Pappe, an der die Katze auch kratzen kann.",
+  "why": "Katzen lieben Kartons. Das hier ist der Karton in schön."
+ },
+ {
+  "id": "cloud7-sleepy-deluxe-teddy",
+  "brand": "cloud7",
+  "name": "Hundebett Sleepy Deluxe Teddy",
+  "kind": "produkt",
+  "url": "https://cloud7.de/products/hundebett-sleepy-deluxe-teddy",
+  "price": null,
+  "priceFrom": 210.0,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Hundebett mit Teddystoff von Cloud7 aus Berlin.",
+  "why": "Ein Bett, in das man sich am liebsten selbst legen würde. Für Hunde, die zur Familie gehören."
+ },
+ {
+  "id": "cloud7-alaska-aktiv-camo",
+  "brand": "cloud7",
+  "name": "Hundemantel Alaska AKTIV Camo",
+  "kind": "produkt",
+  "url": "https://cloud7.de/products/hundemantel-alaska-aktiv-camo",
+  "price": null,
+  "priceFrom": 170.0,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Wintermantel für Hunde von Cloud7.",
+  "why": "Für kurzhaarige Hunde und Frostspaziergänge, mit Stil statt Funktionsjacke von der Stange."
+ },
+ {
+  "id": "cloud7-brooklyn-hahnentritt",
+  "brand": "cloud7",
+  "name": "Hundemantel Brooklyn Hahnentritt",
+  "kind": "produkt",
+  "url": "https://cloud7.de/products/hundemantel-brooklyn-hahnentritt",
+  "price": null,
+  "priceFrom": 120.0,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Hundemantel im Hahnentrittmuster von Cloud7.",
+  "why": "Der Mantel für den Stadthund, der gern gesehen wird."
+ },
+ {
+  "id": "cloud7-dublin-regenmantel",
+  "brand": "cloud7",
+  "name": "Hunderegenmantel Dublin 2.0",
+  "kind": "produkt",
+  "url": "https://cloud7.de/products/hunderegenmantel-dublin-2-0-dark-olive",
+  "price": null,
+  "priceFrom": 80.0,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Regenmantel für Hunde von Cloud7.",
+  "why": "Weniger nasser Hund im Flur. Ein Geschenk, über das sich vor allem die Menschen freuen."
+ },
+ {
+  "id": "knuffelwuff-hundebett-leano",
+  "brand": "knuffelwuff",
+  "name": "Orthopädisches Hundebett Leano",
+  "kind": "produkt",
+  "url": "https://www.knuffelwuff.de/Knuffelwuff-Orthopaedisches-Hundebett-Leano-aus-Velours-mit-Handwebcharakter",
+  "price": null,
+  "priceFrom": 96.95,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein orthopädisches Hundebett aus Velours von Knuffelwuff.",
+  "why": "Für ältere oder große Hunde, deren Gelenke ein festes Polster brauchen."
+ },
+ {
+  "id": "knuffelwuff-schlafsack-cord",
+  "brand": "knuffelwuff",
+  "name": "Hundeschlafsack aus Cord mit Fellimitat",
+  "kind": "produkt",
+  "url": "https://www.knuffelwuff.de/Knuffelwuff-Schlafsack-aus-Cord-mit-kuscheligem-Fellimitat",
+  "price": null,
+  "priceFrom": 49.95,
+  "priceCheckedAt": "2026-11-12",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Schlafsack für kleine Hunde zum Hineinkuscheln.",
+  "why": "Für Frostbeulen und Hunde, die sich gern unter der Decke verstecken."
+ },
+ {
+  "id": "emmy-pepe-tauleinen-halsbaender",
+  "brand": "emmy-pepe",
+  "name": "Tauleinen und Halsbänder",
+  "kind": "sammlung",
+  "url": "https://www.emmyundpepe.com/en/collections/hundehalsband",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Halsbänder und Leinen aus Tau, teils mit Perlen, von Emmy & Pepe aus der Nähe von Regensburg.",
+  "why": "Laut Emmy & Pepe komplett von Hand in der eigenen Werkstatt gefertigt. Ein Schmuckstück für den Hund."
+ },
+ {
+  "id": "emmy-pepe-konfigurator",
+  "brand": "emmy-pepe",
+  "name": "Leine oder Halsband selbst gestalten",
+  "kind": "sammlung",
+  "url": "https://www.emmyundpepe.com/en/collections/konfiguratoren-unterwegs",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [
+   "personalisiert"
+  ],
+  "art": "paw",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Leinen und Halsbänder aus Biothane, die du online nach Farbe und Länge zusammenstellst.",
+  "why": "Ein Einzelstück für den eigenen Hund. Rechne Zeit für die Anfertigung ein."
  }
 ]
