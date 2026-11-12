@@ -152,7 +152,8 @@
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/128307",
    "checkedAt": "2026-11-11",
-   "status": "not-applied"
+   "status": "not-applied",
+   "note": "Laut Awin-Profil: eigene Manufaktur bei Dresden."
   }
  },
  {
@@ -842,6 +843,29 @@
    "checkedAt": "2026-11-12",
    "status": "not-applied",
    "note": "Kein Partnerprogramm gefunden. Direkt anfragen."
+  }
+ },
+ {
+  "slug": "birkholz",
+  "name": "Birkholz",
+  "url": "https://www.birkholz-perfumes.com",
+  "country": "DE",
+  "kind": "manufaktur",
+  "sells": "Handgefertigte Parfums",
+  "categories": [
+   "Duft",
+   "Kosmetik"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "57175",
+   "rate": "10–17 % (laut Awin individuell)",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/57175",
+   "checkedAt": "2026-11-12",
+   "status": "not-applied",
+   "note": "Laut Awin familiengeführte Parfum-Manufaktur, Made in Germany. Produkte noch nicht im Shop geprüft."
   }
  }
 ]

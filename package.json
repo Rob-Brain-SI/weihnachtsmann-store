@@ -14,7 +14,8 @@
     "check-links": "node scripts/check-links.mjs",
     "abnahme": "node scripts/abnahme.mjs",
     "indexnow": "node scripts/indexnow.mjs",
-    "bewerbungen": "node scripts/bewerbungen.mjs"
+    "bewerbungen": "node scripts/bewerbungen.mjs",
+    "preischeck": "node scripts/preischeck.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",

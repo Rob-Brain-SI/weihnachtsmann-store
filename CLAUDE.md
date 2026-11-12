@@ -47,6 +47,7 @@ Befehle:
 | `npm run add -- …` | Produkte, Marken, Preise, Deals pflegen (siehe unten) |
 | `npm run check-links` | alle Links prüfen (braucht freies Internet: Mac oder GitHub Actions) |
 | `npm run indexnow` | nach dem Deploy URLs an IndexNow melden |
+| `npm run preischeck` | Preise mit den Shops vergleichen → `docs/PREISCHECK.md` (täglich im Nov/Dez per Action, öffnet einen PR) |
 | `npm run bewerbungen` | Programm-Tabelle in `docs/BEWERBUNGEN.md` aus `brands.json` neu erzeugen |
 
 ## Daten
@@ -95,5 +96,4 @@ Produkt-Link, Name und Preis immer von einer Seite im Shop der Marke lesen (WebF
 ## Noch nicht gebaut (geplant)
 
 - Import von Produktdaten, Preisen und Bildern aus Partner-Feeds (Awin Product Feed) nach der Zulassung: `scripts/feed-import.mjs`
-- Wiederkehrender Preis-Check als GitHub Action, die einen Pull Request mit neuen Preisen öffnet
 - Veo-Clips einbauen (Slot in `site.json → hero` ist fertig)
