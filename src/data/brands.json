@@ -755,5 +755,93 @@
    "checkedAt": "2026-11-11",
    "status": "not-applied"
   }
+ },
+ {
+  "slug": "emmy-pepe",
+  "name": "Emmy & Pepe",
+  "url": "https://www.emmypepe.de",
+  "country": "DE",
+  "kind": "manufaktur",
+  "sells": "Handgefertigtes Hundezubehör (Halsbänder, Leinen, Betten)",
+  "categories": [
+   "Haustier"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "118687",
+   "rate": "4–6,75 %",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/118687",
+   "checkedAt": "2026-11-12",
+   "status": "not-applied",
+   "note": "Nennt sich laut Awin selbst Manufaktur, Fertigung in Deutschland. Shop-URL noch prüfen."
+  }
+ },
+ {
+  "slug": "tierliebhaber",
+  "name": "Tierliebhaber.de",
+  "url": "https://www.tierliebhaber.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Natürliche Leckerli, Kau- und Zahnpflegeartikel, Pflege für Hund und Katze",
+  "categories": [
+   "Haustier"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "86929",
+   "rate": "15 % Neukunden, 7,5 % Bestandskunden",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/86929",
+   "checkedAt": "2026-11-12",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "palopa",
+  "name": "PALOPA",
+  "url": "https://palopa-pets.com",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Nachhaltiges Hundezubehör",
+  "categories": [
+   "Haustier"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "128497",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/128497",
+   "checkedAt": "2026-11-12",
+   "status": "not-applied",
+   "note": "Programm laut Awin im Aufbau. Shop-URL noch prüfen."
+  }
+ },
+ {
+  "slug": "cloud7",
+  "name": "Cloud7",
+  "url": "https://cloud7.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Design-Hundezubehör aus Berlin: Betten, Näpfe, Leinen, Mäntel",
+  "categories": [
+   "Haustier",
+   "Design"
+  ],
+  "affiliate": {
+   "network": "",
+   "programId": "",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "unbekannt",
+   "source": "",
+   "checkedAt": "2026-11-12",
+   "status": "not-applied",
+   "note": "Kein Partnerprogramm gefunden. Direkt anfragen."
+  }
  }
 ]

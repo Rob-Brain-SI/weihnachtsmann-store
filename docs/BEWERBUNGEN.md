@@ -71,6 +71,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | meinfoto.de | Awin | 16 % Standard | 30 T. | offiziell | [Profil 14764](https://ui.awin.com/merchant-profile/14764) | 2 | offen |
 | Sellpy | Awin | 15 % (Neukunden) | 30 T. | offiziell | [Profil 26107](https://ui.awin.com/merchant-profile/26107) | 1 | offen |
 | Santaverde | Awin | bis 15 % | 30 T. | offiziell | [Profil 51141](https://ui.awin.com/merchant-profile/51141) | 3 | offen |
+| Tierliebhaber.de | Awin | 15 % Neukunden, 7,5 % Bestandskunden | 30 T. | offiziell | [Profil 86929](https://ui.awin.com/merchant-profile/86929) | 0 | offen |
 | Jochen Schweizer | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 11717](https://ui.awin.com/merchant-profile/11717) | 5 | offen |
 | mydays | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 14087](https://ui.awin.com/merchant-profile/14087) | 2 | offen |
 | medimops | Awin | 10 % Neukunden, 5 % Bestandskunden | 60 T. | offiziell | [Profil 11364](https://ui.awin.com/merchant-profile/11364) | 1 | offen |
@@ -81,6 +82,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | ZWILLING | Awin | 8 % (6,4 % mit Gutschein) | 60 T. | offiziell | [Profil 14525](https://ui.awin.com/merchant-profile/14525) | 2 | offen |
 | Avocadostore | Awin | 8 % | 30 T. | offiziell | [Profil 19075](https://ui.awin.com/merchant-profile/19075) | 1 | offen |
 | Dog’s Hundemarke | Awin | 4–6,75 % | 30 T. | offiziell | [Profil 122624](https://ui.awin.com/merchant-profile/122624) | 1 | offen |
+| Emmy & Pepe | Awin | 4–6,75 % | 30 T. | offiziell | [Profil 118687](https://ui.awin.com/merchant-profile/118687) | 0 | offen |
 | HABA | Awin | 6 % | 30 T. | offiziell | [Profil 26709](https://ui.awin.com/merchant-profile/26709) | 5 | offen |
 | Berliner Kaffeerösterei | Awin | 5 % (ab 500 € Warenkorb pauschal 50 €) | 30 T. | offiziell | [Profil 25012](https://ui.awin.com/merchant-profile/25012) | 1 | offen |
 | Zotter Schokolade | Awin | 2–4,25 % (laut Awin-Profil) | 30 T. | offiziell | [Profil 14396](https://ui.awin.com/merchant-profile/14396) | 4 | offen |
@@ -88,6 +90,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Wunderwunsch | Awin | ungeprüft | 30 T. | offiziell | [Profil 128307](https://ui.awin.com/merchant-profile/128307) | 1 | offen |
 | Coffee Circle | Awin | ungeprüft | 60 T. | offiziell | [Profil 14018](https://ui.awin.com/merchant-profile/14018) | 5 | offen |
 | Back Market | Awin | ungeprüft | 30 T. | offiziell | [Profil 25209](https://ui.awin.com/merchant-profile/25209) | 3 | offen |
+| PALOPA | Awin | ungeprüft | ? | offiziell | [Profil 128497](https://ui.awin.com/merchant-profile/128497) | 0 | offen |
 | Holzkern | Adcell | 10 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/holzkern) | 1 | offen |
 | Lebkuchen-Schmidt | Webgains | 8 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/lebkuchen-schmidt-de) | 1 | offen |
 | WUNSCHGUTSCHEIN | Adcell | ungeprüft | 30 T. | drittquelle | [Quelle](https://affi.io/m/wunschgutschein) | 1 | offen |
@@ -99,6 +102,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Manufactum | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 6 | offen |
 | refurbed | Netzwerk offen | ungeprüft | ? | drittquelle | [Quelle](https://affi.io/m/refurbed) | 3 | offen |
 | LucyBalu | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 1 | offen |
+| Cloud7 | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 0 | offen |
 <!-- TABELLE:ENDE -->
 
 ## Kandidaten für die nächste Runde (noch nicht im Sortiment)
