@@ -2373,5 +2373,85 @@
   "urlCheckedAt": "2026-11-12",
   "what": "Leinen und Halsbänder aus Biothane, die du online nach Farbe und Länge zusammenstellst.",
   "why": "Ein Einzelstück für den eigenen Hund. Rechne Zeit für die Anfertigung ein."
+ },
+ {
+  "id": "santaverde-intensive-hand-nourishing-duo",
+  "brand": "santaverde",
+  "name": "Intensive Hand Nourishing Duo",
+  "kind": "produkt",
+  "url": "https://www.santaverde.de/products/intensive-hand-nourishing-duo",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "mama",
+   "grosseltern",
+   "partnerin"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "bottle",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Duo für sehr trockene Hände von Santaverde.",
+  "why": "Für alle, deren Hände im Winter rissig werden: Gartenfans, Pflegekräfte, Handwerkerinnen.",
+  "note": "Preis ist bei Santaverde gerade reduziert, deshalb hier ohne Preis."
+ },
+ {
+  "id": "santaverde-nourishing-duo",
+  "brand": "santaverde",
+  "name": "Nourishing Duo",
+  "kind": "produkt",
+  "url": "https://www.santaverde.de/products/nourishing-set",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "mama",
+   "partnerin",
+   "freunde"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "bottle",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Pflege-Duo für trockene Haut von Santaverde.",
+  "why": "Reichhaltige Pflege für die kalten Monate, schön genug verpackt zum Verschenken.",
+  "note": "Preis ist bei Santaverde gerade reduziert, deshalb hier ohne Preis."
+ },
+ {
+  "id": "santaverde-age-protect-duo",
+  "brand": "santaverde",
+  "name": "Age Protect Duo",
+  "kind": "produkt",
+  "url": "https://www.santaverde.de/products/age-protect-duo",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "mama",
+   "partnerin"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "bottle",
+  "image": "",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "urlCheckedAt": "2026-11-12",
+  "what": "Ein Pflege-Duo von Santaverde für reifere Haut.",
+  "why": "Für Frauen, die viel Wert auf ihre Pflege legen und Naturkosmetik bevorzugen.",
+  "note": "Preis ist bei Santaverde gerade reduziert, deshalb hier ohne Preis."
  }
 ]

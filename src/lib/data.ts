@@ -20,6 +20,8 @@ export const homeFaq = homeFaqJson.faq as string[][];
 export const brands = brandsJson as Brand[];
 
 // RELEASE=1 (npm run build:release): Nur geprüfte Produkte gehen live. Ohne RELEASE (Vorschau) sind Entwürfe sichtbar und markiert.
+// Mindestzahl geprüfter Geschenke, damit ein Raum in der Live-Version erscheint
+export const MIN_PICKS = 6;
 export const RELEASE = process.env.RELEASE === '1';
 export const products = (productsJson as Product[]).filter((p) => !RELEASE || p.status === 'geprueft');
 export const draftCount = (productsJson as Product[]).filter((p) => p.status !== 'geprueft').length;
@@ -62,7 +64,7 @@ function autoPicks(g: Guide) {
 export const guides = (guidesJson as Guide[]).map((g) => {
   const picks = [...g.picks.filter((pk) => productById(pk.product)), ...autoPicks(g)] as { product: string; why?: string }[];
   return { ...g, picks };
-}).filter((g) => !RELEASE || g.picks.length > 0); // Live-Version: Räume ohne geprüftes Geschenk bleiben zu, bis sie gefüllt sind
+}).filter((g) => !RELEASE || g.auto || g.picks.length >= MIN_PICKS); // Live-Version: dünne Räume bleiben zu, bis sie gefüllt sind
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug)!;
 export const guidesOf = (id: string) => guides.filter((g) => g.picks.some((pk) => pk.product === id));
 export const groupLabel: Record<string, string> = { empfaenger: 'Für wen?', budget: 'Nach Budget', thema: 'Nach Thema' };
