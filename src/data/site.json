@@ -10,7 +10,8 @@
   "name": "Daniel Schindler",
   "address": "Calle German Pinzon 40, 07680 Manacor (Illes Balears), Spanien",
   "nif": "Y0124272V",
-  "idType": "NIE"
+  "idType": "NIF (NIE)",
+  "status": "Selbstständig (autónomo) in Spanien"
  },
  "contactEmail": "post@weihnachtsmann.store",
  "_contactEmail_readme": "Einzige Stelle für die Kontakt-E-Mail (Impressum, Datenschutz, Über uns, Werbehinweis). Läuft als Cloudflare-E-Mail-Weiterleitung.",

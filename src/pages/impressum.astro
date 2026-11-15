@@ -12,7 +12,8 @@ const o = site.owner;
       {o.name}<br />
       {o.address.split(', ').map((l) => <Fragment>{l}<br /></Fragment>)}
     </address>
-    <p>{o.idType}: {o.nif}</p>
+    {o.status && <p>{o.status}</p>}
+    <p>Steuernummer {o.idType}: {o.nif}</p>
     <h2>Kontakt</h2>
     <p>E-Mail: <a href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a></p>
     <h2>Verantwortlich für den Inhalt</h2>
