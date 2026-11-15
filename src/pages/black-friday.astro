@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import { deals, dateDE, brandBySlug, goBrandPath, brands } from '../lib/data';
+const list = (deals.deals as any[]).filter((d) => d.source && d.checkedAt && brands.some((b) => b.slug === d.brand));
+---
+<Base title="Black Friday und Cyber Monday 2026: nur echte Aktionen" description="Black Friday am 27. November und Cyber Monday am 30. November 2026: Aktionen von Herstellern und Manufakturen, nur wenn sie im Shop der Marke live und geprüft sind.">
+  <div class="wrap narrow" style="padding-bottom:3rem">
+    <p class="crumbs crumbs-dark"><a href="/">Startseite</a> › Black Friday</p>
+    <h1>Black Friday und Cyber Monday 2026</h1>
+    <p class="lead">Black Friday ist am {dateDE(deals.blackFriday)}, Cyber Monday am {dateDE(deals.cyberMonday)}. Hier stehen nur Aktionen, die wir im Shop der Marke gesehen haben, mit Quelle und Prüfdatum.</p>
+    <p class="notice"><b>Unsere Regel</b><span>Keine erfundenen Rabatte und keine Streichpreise ohne Beleg. Steht hier nichts, haben wir noch keine Aktion geprüft.</span></p>
+
+    {list.length ? (
+      <ul class="brandlist" style="grid-template-columns:1fr">
+        {list.map((d) => { const b = brandBySlug(d.brand); return (
+          <li class="brandcard">
+            <h2>{b.name}</h2>
+            <p>{d.text}</p>
+            <p class="small">{d.until ? `Gültig bis ${dateDE(d.until)} · ` : ''}Geprüft am {dateDE(d.checkedAt)} · <a href={d.source} rel="nofollow noopener" target="_blank">Quelle</a></p>
+            <a class="btn btn-red btn-small" href={goBrandPath(b)} target="_blank" rel="sponsored nofollow noopener">Zu {b.name} ↗</a>
+          </li>
+        ); })}
+      </ul>
+    ) : (
+      <div class="fact">
+        <h2 style="margin-top:0">Noch keine geprüften Aktionen</h2>
+        <p>Sobald Marken aus unseren Geschenkwelten ihre Aktionen starten, tragen wir sie hier ein. Zuletzt geprüft am {dateDE(deals.lastUpdated)}.</p>
+        <p><a class="btn btn-green btn-small" href="/welten/">Zu den Geschenkwelten</a></p>
+      </div>
+    )}
+
+    <h2>So kaufst du am Black Friday klug ein</h2>
+    <ul class="tips">
+      <li>Notiere dir vorher, was du schenken willst, zum Beispiel in der <a href="/meine-geschenkliste/">Geschenkliste</a>. So kaufst du nur, was du ohnehin gesucht hast.</li>
+      <li>Vergleiche mit dem Preis der letzten Wochen. In der EU muss bei Rabatten der niedrigste Preis der letzten 30 Tage als Vergleich dienen.</li>
+      <li>Rückgabefristen und Versandkosten stehen im Shop der Marke.</li>
+    </ul>
+  </div>
+</Base>
