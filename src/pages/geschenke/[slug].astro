@@ -2,24 +2,26 @@
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import { products, brandBySlug, priceLabel, goPath, goBrandPath, guidesOf, isDraft, isAd, RELEASE, kindLabel, countryLabel, finder } from '../../lib/data';
-import { abs } from '../../lib/agent';
+import { abs, productFaq, fullName } from '../../lib/agent';
 export function getStaticPaths() { return products.map((p) => ({ params: { slug: p.id }, props: { p } })); }
 const { p } = Astro.props;
 const b = brandBySlug(p.brand);
 const pl = priceLabel(p);
 const rooms = guidesOf(p.id);
 const rec = p.recipients.map((k) => finder.recipients.find((r) => r.key === k)?.label).filter(Boolean);
-const title = `${p.name} von ${b.name}`;
+const title = fullName(p.name, b.name);
 const desc = `${p.what} ${p.why}`.slice(0, 158);
+const faq = productFaq(p);
 // Product-Schema nur mit geprüftem Preis, sonst gäbe es ein Angebot ohne belegten Preis.
 const schema: object[] = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: 'Startseite', item: abs('/') },
   ...(rooms[0] ? [{ '@type': 'ListItem', position: 2, name: rooms[0].h1, item: abs(`/welten/${rooms[0].slug}/`) }] : []),
   { '@type': 'ListItem', position: rooms[0] ? 3 : 2, name: title, item: abs(`/geschenke/${p.id}/`) } ] }];
+schema.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
 if (pl.verified && typeof p.price === 'number') schema.push({ '@context': 'https://schema.org', '@type': 'Product', name: p.name, brand: { '@type': 'Brand', name: b.name }, description: p.what,
   offers: { '@type': 'Offer', price: p.price, priceCurrency: 'EUR', url: abs(`/geschenke/${p.id}/`), seller: { '@type': 'Organization', name: b.name } } });
 ---
-<Base title={title} description={desc} schema={schema} ogType="product">
+<Base title={title} description={desc} schema={schema} ogType="product" markdown={`/geschenke/${p.id}.md`}>
   <div class="wrap">
     <p class="crumbs crumbs-dark"><a href="/">Startseite</a>{rooms[0] && <Fragment> › <a href={`/welten/${rooms[0].slug}/`}>{rooms[0].room}</a></Fragment>} › {p.name}</p>
     <article class="product">
@@ -59,6 +61,8 @@ if (pl.verified && typeof p.price === 'number') schema.push({ '@context': 'https
           {rec.length > 0 && <Fragment><dt>Passt für</dt><dd>{rec.join(', ')}</dd></Fragment>}
           {p.kind === 'sammlung' && <Fragment><dt>Hinweis</dt><dd>Das ist eine Auswahl aus dem Sortiment der Marke, kein einzelnes Produkt.</dd></Fragment>}
         </dl>
+        <h2>Fragen und Antworten</h2>
+        <div class="faq">{faq.map(([q, a]) => <details><summary>{q}</summary><p>{a}</p></details>)}</div>
         {rooms.length > 0 && (
           <Fragment>
             <h2>In diesen Räumen</h2>

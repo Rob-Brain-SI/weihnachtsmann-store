@@ -1,6 +1,9 @@
 // Helfer für Agenten-/LLM-Dateien (llms.txt, llms-full.txt, catalog.json, welten/<slug>.md).
 // Alles wird beim Build aus src/data/*.json erzeugt, nie von Hand pflegen.
-import { site, guides, products, brands, brandBySlug, productById, priceLabel, priceValue, isInstant, guidesOf, deals, kindLabel, type Product } from './data';
+import { site, guides, products, brands, brandBySlug, productById, priceLabel, priceValue, isInstant, guidesOf, deals, kindLabel, countryLabel, finder, homeFaq, type Product } from './data';
+
+// "Name von Marke", ohne die Marke doppelt zu nennen, wenn sie schon im Namen steht.
+export const fullName = (name: string, brand: string) => name.toLowerCase().includes(brand.toLowerCase()) ? name : `${name} von ${brand}`;
 
 export const abs = (path: string) => new URL(path, site.domain).href;
 export const BUILD_DATE = new Date().toISOString().slice(0, 10);
@@ -54,7 +57,7 @@ export function catalog() {
       const b = brandBySlug(p.brand);
       return {
         id: p.id, name: p.name, brand: b.name, brandUrl: b.url, brandKind: kindLabel[b.kind] ?? b.kind, country: b.country,
-        url: abs(`/geschenke/${p.id}/`), buyUrl: abs(`/go/${p.id}/`),
+        url: abs(`/geschenke/${p.id}/`), markdown: abs(`/geschenke/${p.id}.md`), buyUrl: abs(`/go/${p.id}/`),
         priceEUR: typeof p.price === 'number' && p.priceCheckedAt ? p.price : null,
         priceFromEUR: typeof p.priceFrom === 'number' && p.priceCheckedAt ? p.priceFrom : null,
         priceCheckedAt: p.priceCheckedAt ?? null, sortPrice: priceValue(p),
@@ -68,4 +71,49 @@ export function catalog() {
     brands: brands.map((b) => ({ name: b.name, url: b.url, kind: kindLabel[b.kind] ?? b.kind, country: b.country, sells: b.sells, categories: b.categories, page: abs('/marken/') })),
     blackFriday: { date: deals.blackFriday, cyberMonday: deals.cyberMonday, page: abs('/black-friday/'), lastUpdated: deals.lastUpdated, deals: deals.deals.length },
   };
+}
+
+// Fragen und Antworten je Geschenk, nur aus geprüften Daten gebaut (nichts erfunden).
+// Formuliert wie Fragen an einen KI-Assistenten. Genutzt auf der Produktseite (FAQPage) und in /geschenke/<id>.md.
+export function productFaq(p: Product): [string, string][] {
+  const b = brandBySlug(p.brand);
+  const pl = priceLabel(p);
+  const rec = p.recipients.map((k) => finder.recipients.find((r) => r.key === k)?.label).filter(Boolean) as string[];
+  const rooms = guidesOf(p.id);
+  const herkunft = countryLabel[b.country] ?? b.country;
+  const faq: [string, string][] = [];
+  faq.push([`Was ist ${fullName(p.name, b.name)}?`, p.what]);
+  faq.push([`Warum ist ${p.name} ein gutes Weihnachtsgeschenk?`, p.why]);
+  if (rec.length) faq.push([`Für wen eignet sich ${p.name} als Geschenk?`, `Wir empfehlen es für ${rec.join(', ')}.${rooms.length ? ` Du findest es in diesen Geschenkwelten: ${rooms.map((r) => r.h1).join(', ')}.` : ''}`]);
+  faq.push([`Was kostet ${p.name}?`, pl.verified ? `${pl.text}, geprüft am ${p.priceCheckedAt} im Shop von ${b.name} (Endpreis in Euro inkl. MwSt., ohne Versand). Maßgeblich ist immer der aktuelle Preis im Shop.` : `Den Preis haben wir noch nicht geprüft. Der aktuelle Preis steht im Shop von ${b.name}.`]);
+  faq.push([`Wo kann man ${p.name} kaufen?`, `Direkt im Shop von ${b.name} (${kindLabel[b.kind] ?? b.kind} aus ${herkunft}), nicht bei Amazon. Der Weihnachtsmann-Store verkauft selbst nichts. Verkauf, Versand und Rückgabe laufen über ${b.name}.`]);
+  if (isInstant(p)) faq.push([`Kommt ${p.name} noch rechtzeitig vor Weihnachten?`, `Ja, es kommt sofort per E-Mail und eignet sich damit auch als Last-Minute-Geschenk an Heiligabend.`]);
+  if (p.age) faq.push([`Gibt es eine Altersgrenze für ${p.name}?`, `Ja. Es enthält Alkohol und wird nur an Personen ab ${p.age} Jahren abgegeben. Die Altersprüfung macht ${b.name}.`]);
+  return faq;
+}
+
+export function productMarkdown(id: string) {
+  const p = productById(id)!;
+  const b = brandBySlug(p.brand);
+  const out: string[] = [];
+  out.push(`# ${fullName(p.name, b.name)}`, '', `> ${p.what}`, '');
+  out.push(`Quelle: ${abs(`/geschenke/${p.id}/`)} · Marke: ${b.name} (${kindLabel[b.kind] ?? b.kind}, ${countryLabel[b.country] ?? b.country}) · Preis: ${priceText(p)} · Kaufen: ${abs(`/go/${p.id}/`)}`, '');
+  out.push('## Warum wir es ausgewählt haben', '', p.why, '');
+  if (p.note) out.push(p.note, '');
+  out.push('## Fragen und Antworten', '');
+  productFaq(p).forEach(([q, a]) => out.push(`**${q}**`, a, ''));
+  out.push(`Werbehinweis: Der Kauf-Link kann ein Werbelink sein. ${site.name} erhält dann eine Provision, der Preis bleibt gleich. ${abs('/werbehinweis/')}`);
+  return out.join('\n');
+}
+
+export function homeMarkdown() {
+  const out: string[] = [];
+  out.push(`# ${site.name}: ${site.tagline}`, '', `> ${site.description}`, '');
+  out.push(`Eine KI recherchiert, Daniel Schindler wählt aus. Alle Links führen direkt zu Herstellern, Manufakturen, Familienbetrieben und Fachhändlern, nie zu Amazon. Stand: ${BUILD_DATE}.`, '');
+  out.push('## Geschenkwelten', '');
+  guides.forEach((g) => out.push(`- [${g.h1}](${abs(`/welten/${g.slug}/`)}) ([Markdown](${abs(`/welten/${g.slug}.md`)})): ${g.description}`));
+  out.push('', '## Häufige Fragen', '');
+  homeFaq.forEach(([q, a]) => out.push(`**${q}**`, a, ''));
+  out.push(`Katalog als JSON: ${abs('/catalog.json')} · Überblick: ${abs('/llms.txt')} · Volltext: ${abs('/llms-full.txt')}`);
+  return out.join('\n');
 }

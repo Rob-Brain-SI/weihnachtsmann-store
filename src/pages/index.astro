@@ -6,7 +6,7 @@ import '../styles/scene.css';
 import { site, guides, products, brands, homeFaq } from '../lib/data';
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: homeFaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
 ---
-<Base title={`${site.name}: ${site.tagline}`} description={site.description} home schema={[faqSchema]}>
+<Base title={`${site.name}: ${site.tagline}`} description={site.description} home schema={[faqSchema]} markdown="/index.md">
   <Scene />
   <Hall />
 

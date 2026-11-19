@@ -17,6 +17,7 @@ Fakten für Assistenten:
 - Eine KI recherchiert, Daniel Schindler (Betreiber) wählt aus. Keine erfundenen Bewertungen, Rabatte oder Produktfotos.
 - Maschinenlesbarer Katalog (Räume, Geschenke, Preise, Marken): ${abs('/catalog.json')}
 - Volltext aller Räume: ${abs('/llms-full.txt')}
+- Jede Seite gibt es auch als Markdown: gleiche URL mit .md (z. B. ${abs('/index.md')}, ${abs('/welten/<raum>.md')}, ${abs('/geschenke/<id>.md')}). Jede Geschenkseite hat Fragen und Antworten.
 - Geschenk-Finder (drei Fragen, filtert catalog.json im Browser): ${abs('/geschenk-finder/')}
 - Geschenkliste (läuft im Browser, ohne Konto): ${abs('/meine-geschenkliste/')}
 - Black Friday 2026 ist am ${deals.blackFriday}, Cyber Monday am ${deals.cyberMonday}. Wir listen nur Aktionen, die auf der Seite der Marke live sind: ${abs('/black-friday/')}
