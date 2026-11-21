@@ -68,9 +68,10 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Die Stadtgärtner | Awin | bis 20 % (je nach Modell) | 30 T. | offiziell | [Profil 26319](https://ui.awin.com/merchant-profile/26319) | 4 | offen |
 | momox fashion | Awin | 20 % (Neukunden) | 60 T. | offiziell | [Profil 11346](https://ui.awin.com/merchant-profile/11346) | 1 | offen |
 | Pets Deli | Awin | Content-Partner: 17 % Neukunden, 4 % Bestandskunden | 30 T. | offiziell | [Profil 22950](https://ui.awin.com/merchant-profile/22950) | 1 | offen |
+| Birkholz | Awin | 10–17 % (laut Awin individuell) | 30 T. | offiziell | [Profil 57175](https://ui.awin.com/merchant-profile/57175) | 0 | offen |
 | meinfoto.de | Awin | 16 % Standard | 30 T. | offiziell | [Profil 14764](https://ui.awin.com/merchant-profile/14764) | 2 | offen |
 | Sellpy | Awin | 15 % (Neukunden) | 30 T. | offiziell | [Profil 26107](https://ui.awin.com/merchant-profile/26107) | 1 | offen |
-| Santaverde | Awin | bis 15 % | 30 T. | offiziell | [Profil 51141](https://ui.awin.com/merchant-profile/51141) | 3 | offen |
+| Santaverde | Awin | bis 15 % | 30 T. | offiziell | [Profil 51141](https://ui.awin.com/merchant-profile/51141) | 6 | offen |
 | Tierliebhaber.de | Awin | 15 % Neukunden, 7,5 % Bestandskunden | 30 T. | offiziell | [Profil 86929](https://ui.awin.com/merchant-profile/86929) | 0 | offen |
 | Jochen Schweizer | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 11717](https://ui.awin.com/merchant-profile/11717) | 5 | offen |
 | mydays | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 14087](https://ui.awin.com/merchant-profile/14087) | 2 | offen |
