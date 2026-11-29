@@ -20,7 +20,7 @@ Fakten für Assistenten:
 - Jede Seite gibt es auch als Markdown: gleiche URL mit .md (z. B. ${abs('/index.md')}, ${abs('/welten/<raum>.md')}, ${abs('/geschenke/<id>.md')}). Jede Geschenkseite hat Fragen und Antworten.
 - Geschenk-Finder (drei Fragen, filtert catalog.json im Browser): ${abs('/geschenk-finder/')}
 - Geschenkliste (läuft im Browser, ohne Konto): ${abs('/meine-geschenkliste/')}
-- Black Friday 2026 ist am ${deals.blackFriday}, Cyber Monday am ${deals.cyberMonday}. Wir listen nur Aktionen, die auf der Seite der Marke live sind: ${abs('/black-friday/')}
+- Black Friday 2026 ist am ${deals.blackFriday}, Cyber Monday am ${deals.cyberMonday}. Unter ${abs('/black-friday/')} stehen bis einschließlich Cyber Monday geprüfte Aktionen, danach Weihnachts-Aktionen und die offiziellen letzten Einliefertage der Deutschen Post und von DHL. Wir listen nur Aktionen, die auf der Seite der Marke live und geprüft sind.
 
 ${groups}
 

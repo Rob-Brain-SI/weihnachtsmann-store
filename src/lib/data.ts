@@ -38,6 +38,12 @@ export const priceValue = (p: Product) => (hasPrice(p) ? (p.price as number) : h
 export const eur = (n: number) => n.toLocaleString('de-DE', { style: 'currency', currency: 'EUR', minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
 export const dateDE = (iso: string) => new Date(iso + 'T12:00:00Z').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
+/** true ab dem Kalendertag nach Cyber Monday (Datum in deals.json), gerechnet in Europe/Berlin. */
+export function afterCyberMonday(now = new Date()) {
+  const berlin = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+  return berlin > deals.cyberMonday;
+}
+
 // Preis nur mit Prüfdatum, sonst „Preis ansehen“ (Regel aus CLAUDE.md).
 export function priceLabel(p: Product) {
   if (hasPrice(p)) return { text: eur(p.price as number), verified: true, note: `inkl. MwSt., zzgl. Versand · geprüft am ${dateDE(p.priceCheckedAt as string)}` };
