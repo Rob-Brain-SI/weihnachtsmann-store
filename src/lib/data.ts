@@ -38,6 +38,12 @@ export const priceValue = (p: Product) => (hasPrice(p) ? (p.price as number) : h
 export const eur = (n: number) => n.toLocaleString('de-DE', { style: 'currency', currency: 'EUR', minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 });
 export const dateDE = (iso: string) => new Date(iso + 'T12:00:00Z').toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
+/** true ab dem Kalendertag nach Cyber Monday (Datum in deals.json), gerechnet in Europe/Berlin. */
+export function afterCyberMonday(now = new Date()) {
+  const berlin = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+  return berlin > deals.cyberMonday;
+}
+
 // Preis nur mit Prüfdatum, sonst „Preis ansehen“ (Regel aus CLAUDE.md).
 export function priceLabel(p: Product) {
   if (hasPrice(p)) return { text: eur(p.price as number), verified: true, note: `inkl. MwSt., zzgl. Versand · geprüft am ${dateDE(p.priceCheckedAt as string)}` };
@@ -49,7 +55,7 @@ export function priceLabel(p: Product) {
 function autoPicks(g: Guide) {
   if (!g.auto) return [];
   const manual = new Set(g.picks.map((pk) => pk.product));
-  return products
+  const priced = products
     .filter((p) => !manual.has(p.id))
     .filter((p) => {
       const v = priceValue(p);
@@ -58,7 +64,11 @@ function autoPicks(g: Guide) {
       if (g.auto!.instant && !p.instant) return false;
       return true;
     })
-    .sort((a, b) => (priceValue(a) ?? 1e9) - (priceValue(b) ?? 1e9))
+    .sort((a, b) => (priceValue(a) ?? 1e9) - (priceValue(b) ?? 1e9));
+  // Herb World hat viele Farb- und Größenvarianten. In den automatischen Räumen reichen zwei, sonst verdrängen sie die anderen Marken.
+  let herb = 0;
+  return priced
+    .filter((p) => p.brand !== 'herb-world' || herb++ < 2)
     .map((p) => ({ product: p.id, why: '' }));
 }
 export const guides = (guidesJson as Guide[]).map((g) => {

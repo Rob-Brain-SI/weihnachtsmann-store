@@ -101,6 +101,9 @@
   ],
   "picks": [
    {
+    "product": "herb-business-bag-cognac"
+   },
+   {
     "product": "zwilling-pro-kochmesser"
    },
    {
@@ -151,7 +154,7 @@
     "Ja. Erlebnis-Gutscheine kommen per E-Mail und lassen sich sofort ausdrucken. Du findest sie im Raum „Das Postamt“."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-11-29",
   "short": "Für Papa"
  },
  {
@@ -174,6 +177,9 @@
    "Hier stehen Geschenke für gemeinsame Zeit, Stücke mit Geschichte und Dinge, die sie sich selbst nicht gönnt."
   ],
   "picks": [
+   {
+    "product": "herb-elan-blanc"
+   },
    {
     "product": "mydays-wertgutschein"
    },
@@ -231,7 +237,7 @@
     "Direkt bei den Marken auf dieser Seite. Wir verlinken Hersteller, Manufakturen und Fachhändler, nie Amazon."
    ]
   ],
-  "updated": "2026-11-12",
+  "updated": "2026-11-29",
   "short": "Für sie"
  },
  {
@@ -254,6 +260,9 @@
    "Vom Erlebnis über das gute Messer bis zu generalüberholter Technik: alles direkt bei der Marke oder einem Fachhändler."
   ],
   "picks": [
+   {
+    "product": "herb-st-barth-watch"
+   },
    {
     "product": "jochen-schweizer-wertgutschein"
    },
@@ -311,7 +320,7 @@
     "Gewürzsets, guter Kaffee oder Schokolade. Sobald Preise geprüft sind, findest du passende Geschenke automatisch im Raum „Der Gabentisch“."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-11-29",
   "short": "Für ihn"
  },
  {
@@ -695,6 +704,78 @@
    },
    {
     "product": "emmy-pepe-konfigurator"
+   },
+   {
+    "product": "haustierkost-barf-komfort-plus-huhn"
+   },
+   {
+    "product": "haustierkost-barf-komfort-plus-rind"
+   },
+   {
+    "product": "haustierkost-rinderpansen-gruen"
+   },
+   {
+    "product": "haustierkost-rindermuskelfleisch-extra"
+   },
+   {
+    "product": "lucky-pets-barf-pulver"
+   },
+   {
+    "product": "lucky-pets-magenpulver"
+   },
+   {
+    "product": "lucky-pets-gelenktabletten"
+   },
+   {
+    "product": "lucky-pets-zahnpflege-pulver"
+   },
+   {
+    "product": "terra-canis-classic-kennenlernpaket-m"
+   },
+   {
+    "product": "terra-canis-getreidefrei-kennenlernpaket-m"
+   },
+   {
+    "product": "terra-canis-kaudose"
+   },
+   {
+    "product": "terra-canis-wintermaerchen-ente"
+   },
+   {
+    "product": "alsa-nature-weihnachts-schlemmerpaket"
+   },
+   {
+    "product": "alsa-nature-xmas-dosen-menue-mix"
+   },
+   {
+    "product": "alsa-nature-festtags-selection"
+   },
+   {
+    "product": "alsa-nature-rinder-ofenkruste"
+   },
+   {
+    "product": "fressnapf-nutriment-frischemenue-probierpaket"
+   },
+   {
+    "product": "fressnapf-real-nature-wilderness-pure-chicken"
+   },
+   {
+    "product": "fressnapf-premiere-fish-kauknochen"
+   },
+   {
+    "product": "fressnapf-multifit-native-huehnerbrustfilets"
+   },
+   {
+    "product": "koelle-zoo-lottis-pferdekauknochen"
+   },
+   {
+    "product": "koelle-zoo-lottis-ochsenziemer"
+   },
+   {
+    "product": "koelle-zoo-lottis-pferdewuerfel"
+   },
+   {
+    "product": "koelle-zoo-lottis-entenbrust"
    }
   ],
   "tips": [
@@ -714,7 +795,7 @@
     "Bei Herstellern und Fachhändlern für Tierbedarf. Wir verlinken direkt in deren Shops."
    ]
   ],
-  "updated": "2026-11-12",
+  "updated": "2026-11-29",
   "short": "Für Hund & Katze"
  },
  {
@@ -980,6 +1061,12 @@
    },
    {
     "product": "emmy-pepe-tauleinen-halsbaender"
+   },
+   {
+    "product": "zotter-handgeschoepfte-schokolade"
+   },
+   {
+    "product": "tipp-kick-superstar"
    }
   ],
   "tips": [
@@ -999,7 +1086,7 @@
     "Das ist je nach Betrieb verschieden. Die Bestellfrist steht im jeweiligen Shop. Wir nennen Fristen nur mit Quelle."
    ]
   ],
-  "updated": "2026-11-12",
+  "updated": "2026-11-21",
   "short": "Manufaktur & Handwerk"
  },
  {
@@ -1450,6 +1537,9 @@
   ],
   "picks": [
    {
+    "product": "herb-phone-executive"
+   },
+   {
     "product": "jochen-schweizer-wertgutschein"
    },
    {
@@ -1506,7 +1596,7 @@
     "Vieles aus Manufakturen und von Herstellern, die nur im eigenen Shop verkaufen. Genau solche Geschenke sammelt diese Seite."
    ]
   ],
-  "updated": "2026-11-12",
+  "updated": "2026-11-29",
   "short": "Für alle, die alles haben"
  }
 ]

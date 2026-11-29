@@ -12,6 +12,7 @@ const rec = p.recipients.map((k) => finder.recipients.find((r) => r.key === k)?.
 const title = fullName(p.name, b.name);
 const desc = `${p.what} ${p.why}`.slice(0, 158);
 const faq = productFaq(p);
+const mood = (p.image || '').startsWith('/images/mood/');
 // Product-Schema nur mit geprüftem Preis, sonst gäbe es ein Angebot ohne belegten Preis.
 const schema: object[] = [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
   { '@type': 'ListItem', position: 1, name: 'Startseite', item: abs('/') },
@@ -26,7 +27,8 @@ if (pl.verified && typeof p.price === 'number') schema.push({ '@context': 'https
     <p class="crumbs crumbs-dark"><a href="/">Startseite</a>{rooms[0] && <Fragment> › <a href={`/welten/${rooms[0].slug}/`}>{rooms[0].room}</a></Fragment>} › {p.name}</p>
     <article class="product">
       <div class:list={['pick-art', `art-${p.art || 'gift'}`]}>
-        {p.image ? <img src={p.image} alt={`${p.name} von ${b.name}`} /> : <Icon name={p.art || 'gift'} />}
+        {p.image ? <img src={p.image} alt={mood ? `Symbolbild, kein Foto von ${p.name}` : `${p.name} von ${b.name}`} /> : <Icon name={p.art || 'gift'} />}
+        {mood && <span class="pick-art-symbol">Symbolbild</span>}
         <span class="pick-art-brand">{b.name}</span>
       </div>
       <div>
@@ -35,7 +37,7 @@ if (pl.verified && typeof p.price === 'number') schema.push({ '@context': 'https
           {p.instant && <span class="tag tag-instant">Sofort per E-Mail</span>}
           {!RELEASE && isDraft(p) && <span class="tag tag-draft">Entwurf</span>}
         </h1>
-        {!p.image && <p class="small">Das Bild ist ein Symbolbild, kein Foto des Produkts.</p>}
+        {(!p.image || mood) && <p class="small">Das Bild ist ein Symbolbild, kein Foto des Produkts.</p>}
 
         <h2>Was es ist</h2>
         <p>{p.what}</p>

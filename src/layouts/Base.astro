@@ -3,7 +3,7 @@
 import '@fontsource-variable/fraunces/full.css';
 import '@fontsource-variable/figtree/index.css';
 import '../styles/global.css';
-import { site, RELEASE, draftCount } from '../lib/data';
+import { site, RELEASE, draftCount, afterCyberMonday } from '../lib/data';
 import { abs } from '../lib/agent';
 
 interface Props { title: string; description?: string; home?: boolean; noindex?: boolean; schema?: object[]; markdown?: string; ogType?: string }
@@ -14,7 +14,7 @@ const path = Astro.url.pathname;
 const nav = [
   { href: '/welten/', label: 'Geschenkwelten' },
   { href: '/geschenk-finder/', label: 'Geschenk-Finder' },
-  { href: '/black-friday/', label: 'Black Friday' },
+  { href: '/black-friday/', label: afterCyberMonday() ? 'Lieferfristen' : 'Black Friday' },
 ];
 const org = { '@context': 'https://schema.org', '@type': 'Organization', name: site.name, url: site.domain, email: site.contactEmail, founder: { '@type': 'Person', name: site.owner.name } };
 const web = { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, alternateName: ['weihnachtsmann.store', 'Weihnachtsmann Store'], url: site.domain, inLanguage: 'de', description: site.description };
@@ -76,7 +76,7 @@ const web = { '@context': 'https://schema.org', '@type': 'WebSite', name: site.n
             <li><a href="/geschenk-finder/">Geschenk-Finder</a></li>
             <li><a href="/meine-geschenkliste/">Meine Geschenkliste</a></li>
             <li><a href="/marken/">Alle Marken</a></li>
-            <li><a href="/black-friday/">Black Friday</a></li>
+            <li><a href="/black-friday/">{afterCyberMonday() ? "Lieferfristen" : "Black Friday"}</a></li>
           </ul>
         </div>
         <div>

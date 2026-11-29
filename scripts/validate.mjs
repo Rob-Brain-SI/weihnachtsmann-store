@@ -21,7 +21,12 @@ for (const b of brands) {
   if (!b.sells) err(`Marke ${b.slug}: sells fehlt`);
   const a = b.affiliate || {};
   if (!['not-applied', 'applied', 'approved', 'rejected', 'none'].includes(a.status)) err(`Marke ${b.slug}: affiliate.status ungültig`);
-  if (a.status === 'approved' && !a.deeplink && !(a.network === 'awin' && a.programId && site.affiliate.awinId)) warn(`Marke ${b.slug}: zugelassen, aber kein Werbelink baubar (deeplink oder awinId fehlt)`);
+  if (a.status === 'approved' && a.network === 'uppromote' && !String(a.deeplink || '').includes('sca_ref=')) err(`Marke ${b.slug}: UpPromote braucht einen direkten Ref-Link mit sca_ref`);
+  if (a.status === 'approved' && a.network === 'uppromote' && a.deeplink) {
+    const dest = brandDest(b, site);
+    if (new URL(dest).href !== new URL(a.deeplink).href) err(`Marke ${b.slug}: Markenlink muss exakt der Ref-Link sein (${dest})`);
+  }
+  if (a.status === 'approved' && !a.deeplink && !(a.network === 'awin' && a.programId && site.affiliate.awinId) && a.network !== 'uppromote') warn(`Marke ${b.slug}: zugelassen, aber kein Werbelink baubar (deeplink oder awinId fehlt)`);
 }
 
 // Produkte
@@ -45,6 +50,17 @@ for (const p of products) {
   if (p.image && !/^\/images\//.test(p.image)) err(`${w}: image muss unter /images/ liegen (kein Hotlinking)`);
   if (p.status === 'geprueft' && !isDate(p.urlCheckedAt)) err(`${w}: geprueft braucht urlCheckedAt (Link im Shop der Marke geprüft)`);
   if (p.instant && !(p.interests || []).includes('sofort')) warn(`${w}: instant=true, aber Interesse "sofort" fehlt`);
+  const brand = brands.find((b) => b.slug === p.brand);
+  const aff = brand?.affiliate || {};
+  if (aff.status === 'approved' && aff.network === 'uppromote') {
+    const dest = productDest(p, brand, site);
+    const want = new URL(aff.deeplink).searchParams.get('sca_ref');
+    let got = null;
+    try { got = new URL(dest); } catch { /* dest bleibt ungültig */ }
+    const shop = new URL(p.url);
+    if (!got || got.searchParams.get('sca_ref') !== want || got.hostname !== shop.hostname || got.pathname !== shop.pathname)
+      err(`${w}: UpPromote-Link muss die Produkt-URL mit sca_ref sein (${dest})`);
+  }
 }
 
 // Räume

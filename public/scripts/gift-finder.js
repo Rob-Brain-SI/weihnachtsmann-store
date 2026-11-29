@@ -72,7 +72,8 @@
     var known = typeof p.priceEUR === 'number' || typeof p.priceFromEUR === 'number';
     var txt = typeof p.priceEUR === 'number' ? eur(p.priceEUR) : (typeof p.priceFromEUR === 'number' ? 'ab ' + eur(p.priceFromEUR) : 'Preis ansehen');
     var detail = path(p.url), buy = path(p.buyUrl);
-    var art = p.image ? '<img src="' + esc(path(p.image)) + '" alt="" loading="lazy" decoding="async">' : icon(p.art || 'gift');
+    var mood = p.image && String(p.image).indexOf('/images/mood/') === 0;
+    var art = p.image ? '<img src="' + esc(path(p.image)) + '" alt="" loading="lazy" decoding="async">' + (mood ? '<span class="pick-art-symbol">Symbolbild</span>' : '') : icon(p.art || 'gift');
     return '<li class="pick"><a class="pick-art art-' + esc(p.art || 'gift') + '" href="' + esc(detail) + '" tabindex="-1" aria-hidden="true">' + art +
       '<span class="pick-art-brand">' + esc(p.brand) + '</span><span class="pick-flag">' +
       (p.instantDelivery ? '<span class="tag tag-instant">Sofort per E-Mail</span>' : '') + (p.minimumAge ? '<span class="tag tag-age">ab ' + esc(p.minimumAge) + '</span>' : '') +

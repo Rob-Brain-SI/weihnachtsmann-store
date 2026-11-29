@@ -15,7 +15,8 @@ jobs:
       - uses: actions/checkout@v4
         with: { ref: aufbau }
       - uses: actions/setup-node@v4
-        with: { node-version: 22 }
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
       - run: npm run preischeck
       - name: Pull Request mit dem Bericht
         env: { GH_TOKEN: '${{ github.token }}' }

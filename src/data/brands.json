@@ -867,5 +867,303 @@
    "status": "not-applied",
    "note": "Laut Awin familiengeführte Parfum-Manufaktur, Made in Germany. Produkte noch nicht im Shop geprüft."
   }
+ },
+ {
+  "slug": "fressnapf",
+  "name": "Fressnapf",
+  "url": "https://www.fressnapf.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Fachmarkt für Heimtierbedarf mit großem Sortiment, auch Bio- und Naturfutter",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "14757",
+   "rate": "8 % Neukunden, 4 % Bestandskunden (ohne Gutschein)",
+   "cookieDays": 60,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/14757",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "zooplus",
+  "name": "zooplus",
+  "url": "https://www.zooplus.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Online-Händler für Heimtierbedarf mit großem BARF-Sortiment",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "11330",
+   "rate": "3 % erste drei Bestellungen, danach 1 %",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/11330",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "koelle-zoo",
+  "name": "Kölle Zoo",
+  "url": "https://www.koelle-zoo.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Zoofachhändler mit kuratiertem Premium-Sortiment und BARF-Shops",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "17093",
+   "rate": "ungeprüft",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/17093",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "haustierkost",
+  "name": "Haustierkost",
+  "url": "https://www.haustierkost.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Natürliche Tiernahrung und BARF für Hunde und Katzen, ohne künstliche Zusätze",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "106515",
+   "rate": "ungeprüft",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/106515",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "barfgold",
+  "name": "BARFGOLD",
+  "url": "https://www.barfgold.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "BARF-Spezialist: Frischfleisch, Knochen, Gemüse und Komplettmenüs",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "115050",
+   "rate": "bis 10 %",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/115050",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "nutriment",
+  "name": "Nutriment",
+  "url": "https://www.nutriment.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "BARF und Frischemenüs für Hunde und Katzen",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "124736",
+   "rate": "ungeprüft",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/124736",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "terra-canis",
+  "name": "Terra Canis",
+  "url": "https://www.terracanis.com",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Tierfutter für Hunde und Katzen in Lebensmittelqualität",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "11353",
+   "rate": "bis 11 %",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/11353",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "hund-unterwegs",
+  "name": "Hund unterwegs",
+  "url": "https://www.hund-unterwegs.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Onlineshop für Hund und Mensch, natürliche Ernährung",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "22115",
+   "rate": "10 %",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/22115",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "hundpur",
+  "name": "Hundpur",
+  "url": "https://www.hundpur.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Natürliche Ergänzungsmittel für Hunde, Made in Germany",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "26937",
+   "rate": "ungeprüft",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/26937",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "alphazoo",
+  "name": "ALPHAZOO",
+  "url": "https://www.alphazoo.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Natürliche Pflege- und Ergänzungsprodukte für Hunde und Katzen aus Dortmund",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "22411",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/22411",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "alsa-hundewelt",
+  "name": "alsa-hundewelt",
+  "url": "https://www.alsa-hundewelt.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Premium-Onlineshop für Hunde, artgerechte und natürliche Ernährung seit 1997",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "13683",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/13683",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "bosch-tiernahrung",
+  "name": "bosch Tiernahrung",
+  "url": "https://www.bosch-tiernahrung.de",
+  "country": "DE",
+  "kind": "familienbetrieb",
+  "sells": "Trockenfutter und Snacks für Hund und Katze, familiengeführt seit über 65 Jahren",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "84955",
+   "rate": "ungeprüft",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/84955",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "lucky-pets",
+  "name": "Lucky Pets",
+  "url": "https://www.luckypets.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Ergänzungsfuttermittel für Hunde aus Deutschland, etwa BARF-Mineralpulver, Magenpulver, Gelenktabletten und Zahnpflege-Pulver",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "129697",
+   "rate": "20 % Neukunden, 7 % Bestandskunden",
+   "cookieDays": 30,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/129697",
+   "checkedAt": "2026-11-21",
+   "status": "not-applied"
+  }
+ },
+ {
+  "slug": "herb-world",
+  "name": "Herb World",
+  "url": "https://herbworld.com",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Uhren, Sonnenbrillen, Taschen, Armbänder, Eau de Parfum und Accessoires",
+  "categories": [
+   "Uhren",
+   "Accessoires"
+  ],
+  "affiliate": {
+   "network": "uppromote",
+   "programId": "",
+   "rate": "",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97",
+   "checkedAt": "2026-11-29",
+   "status": "approved",
+   "approvedAt": "2026-11-29",
+   "deeplink": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97",
+   "note": "Direkter Ref-Link, kein Awin. Produkt-URLs bekommen denselben sca_ref."
+  }
  }
 ]
