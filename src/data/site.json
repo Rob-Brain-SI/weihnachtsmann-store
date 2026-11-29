@@ -23,7 +23,7 @@
  },
  "affiliate": {
   "_readme": "Publisher-IDs erst nach der Zulassung eintragen. Solange ein Wert leer ist, verlinkt /go/ direkt auf die Marke (ohne Tracking).",
-  "awinId": "",
+  "awinId": "3156872",
   "adcellId": ""
  },
  "hero": {

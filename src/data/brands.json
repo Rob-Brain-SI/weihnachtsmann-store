@@ -1165,5 +1165,28 @@
    "deeplink": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97",
    "note": "Direkter Ref-Link, kein Awin. Produkt-URLs bekommen denselben sca_ref."
   }
+ },
+ {
+  "slug": "bellerei",
+  "name": "bellerei",
+  "url": "https://www.bellerei-shop.com",
+  "country": "AT",
+  "kind": "familienbetrieb",
+  "sells": "Gepolsterte Hundegeschirre, Leinen und Halsbänder, Versand aus Michelndorf in Niederösterreich",
+  "categories": [
+   "Haustiere"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "56633",
+   "rate": "",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/56633",
+   "checkedAt": "2026-11-29",
+   "status": "approved",
+   "approvedAt": "2026-11-29",
+   "note": "Zusage an Daniel. Publisher-ID 3156872 steht in site.json. bellerei.de antwortet von hier nicht, der Shop ist bellerei-shop.com."
+  }
  }
 ]
