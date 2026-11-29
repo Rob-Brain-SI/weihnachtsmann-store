@@ -55,7 +55,7 @@ export function priceLabel(p: Product) {
 function autoPicks(g: Guide) {
   if (!g.auto) return [];
   const manual = new Set(g.picks.map((pk) => pk.product));
-  return products
+  const priced = products
     .filter((p) => !manual.has(p.id))
     .filter((p) => {
       const v = priceValue(p);
@@ -64,7 +64,11 @@ function autoPicks(g: Guide) {
       if (g.auto!.instant && !p.instant) return false;
       return true;
     })
-    .sort((a, b) => (priceValue(a) ?? 1e9) - (priceValue(b) ?? 1e9))
+    .sort((a, b) => (priceValue(a) ?? 1e9) - (priceValue(b) ?? 1e9));
+  // Herb World hat viele Farb- und Größenvarianten. In den automatischen Räumen reichen zwei, sonst verdrängen sie die anderen Marken.
+  let herb = 0;
+  return priced
+    .filter((p) => p.brand !== 'herb-world' || herb++ < 2)
     .map((p) => ({ product: p.id, why: '' }));
 }
 export const guides = (guidesJson as Guide[]).map((g) => {

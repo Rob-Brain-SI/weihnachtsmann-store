@@ -101,6 +101,9 @@
   ],
   "picks": [
    {
+    "product": "herb-business-bag-cognac"
+   },
+   {
     "product": "zwilling-pro-kochmesser"
    },
    {
@@ -151,7 +154,7 @@
     "Ja. Erlebnis-Gutscheine kommen per E-Mail und lassen sich sofort ausdrucken. Du findest sie im Raum „Das Postamt“."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-11-29",
   "short": "Für Papa"
  },
  {
@@ -174,6 +177,9 @@
    "Hier stehen Geschenke für gemeinsame Zeit, Stücke mit Geschichte und Dinge, die sie sich selbst nicht gönnt."
   ],
   "picks": [
+   {
+    "product": "herb-elan-blanc"
+   },
    {
     "product": "mydays-wertgutschein"
    },
@@ -231,7 +237,7 @@
     "Direkt bei den Marken auf dieser Seite. Wir verlinken Hersteller, Manufakturen und Fachhändler, nie Amazon."
    ]
   ],
-  "updated": "2026-11-12",
+  "updated": "2026-11-29",
   "short": "Für sie"
  },
  {
@@ -254,6 +260,9 @@
    "Vom Erlebnis über das gute Messer bis zu generalüberholter Technik: alles direkt bei der Marke oder einem Fachhändler."
   ],
   "picks": [
+   {
+    "product": "herb-st-barth-watch"
+   },
    {
     "product": "jochen-schweizer-wertgutschein"
    },
@@ -311,7 +320,7 @@
     "Gewürzsets, guter Kaffee oder Schokolade. Sobald Preise geprüft sind, findest du passende Geschenke automatisch im Raum „Der Gabentisch“."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-11-29",
   "short": "Für ihn"
  },
  {
@@ -1528,6 +1537,9 @@
   ],
   "picks": [
    {
+    "product": "herb-phone-executive"
+   },
+   {
     "product": "jochen-schweizer-wertgutschein"
    },
    {
@@ -1584,7 +1596,7 @@
     "Vieles aus Manufakturen und von Herstellern, die nur im eigenen Shop verkaufen. Genau solche Geschenke sammelt diese Seite."
    ]
   ],
-  "updated": "2026-11-12",
+  "updated": "2026-11-29",
   "short": "Für alle, die alles haben"
  }
 ]

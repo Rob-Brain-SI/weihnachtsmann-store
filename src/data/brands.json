@@ -1140,5 +1140,30 @@
    "checkedAt": "2026-11-21",
    "status": "not-applied"
   }
+ },
+ {
+  "slug": "herb-world",
+  "name": "Herb World",
+  "url": "https://herbworld.com",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Uhren, Sonnenbrillen, Taschen, Armbänder, Eau de Parfum und Accessoires",
+  "categories": [
+   "Uhren",
+   "Accessoires"
+  ],
+  "affiliate": {
+   "network": "uppromote",
+   "programId": "",
+   "rate": "",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97",
+   "checkedAt": "2026-11-29",
+   "status": "approved",
+   "approvedAt": "2026-11-29",
+   "deeplink": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97",
+   "note": "Direkter Ref-Link, kein Awin. Produkt-URLs bekommen denselben sca_ref."
+  }
  }
 ]

@@ -4,7 +4,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { read, root } from './lib.mjs';
 const brands = read('brands'), products = read('products');
 const file = new URL('docs/BEWERBUNGEN.md', root);
-const net = { awin: 'Awin', adcell: 'Adcell', webgains: 'Webgains', tradedoubler: 'Tradedoubler', belboon: 'belboon', '': 'kein Programm gefunden' };
+const net = { awin: 'Awin', adcell: 'Adcell', webgains: 'Webgains', tradedoubler: 'Tradedoubler', belboon: 'belboon', uppromote: 'UpPromote', '': 'kein Programm gefunden' };
 const rank = (b) => { const a = b.affiliate; const m = /(\d+(?:,\d+)?)\s*%/.exec(a.rate || ''); return (a.network === 'awin' ? 0 : a.network ? 1 : 2) * 100 - (m ? parseFloat(m[1].replace(',', '.')) : 0); };
 const status = { 'not-applied': 'offen', applied: 'beworben', approved: 'zugelassen', rejected: 'abgelehnt', none: 'kein Programm' };
 const rows = [...brands].sort((a, b) => rank(a) - rank(b)).map((b) => {

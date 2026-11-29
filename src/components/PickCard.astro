@@ -7,10 +7,12 @@ const { product: p, why, heading: H = 'h3' } = Astro.props;
 const b = brandBySlug(p.brand);
 const pl = priceLabel(p);
 const detail = `/geschenke/${p.id}/`;
+const mood = (p.image || '').startsWith('/images/mood/');
 ---
 <li class="pick">
   <a class:list={['pick-art', `art-${p.art || 'gift'}`]} href={detail} tabindex="-1" aria-hidden="true">
     {p.image ? <img src={p.image} alt="" loading="lazy" decoding="async" /> : <Icon name={p.art || 'gift'} />}
+    {mood && <span class="pick-art-symbol">Symbolbild</span>}
     <span class="pick-art-brand">{b.name}</span>
     <span class="pick-flag">
       {p.instant && <span class="tag tag-instant">Sofort per E-Mail</span>}
