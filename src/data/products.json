@@ -4447,5 +4447,116 @@
   "what": "Ein Telefonhörer zum Anstecken, im Shop von Herb World als Phone Executive Edition geführt. Kein Smartphone.",
   "why": "Für jemanden, der schon alles hat und auf dem Schreibtisch ein auffälliges Stück sucht, das niemand braucht.",
   "urlCheckedAt": "2026-11-29"
+ },
+ {
+  "id": "bellerei-y-hundegeschirr",
+  "brand": "bellerei",
+  "name": "Y-Hundegeschirr mit Brust- und Rückenring",
+  "kind": "produkt",
+  "url": "https://www.bellerei-shop.com/produkt/hundegeschirr/",
+  "price": null,
+  "priceFrom": 48,
+  "priceCheckedAt": "2026-11-29",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "/images/mood/hund.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gepolstertes Y-Geschirr von bellerei mit einem Ring vorne und einem am Rücken. Die Größen richten sich nach dem Bauchumfang, von 36 bis 85 cm.",
+  "why": "Für einen Hund, der an der Leine zieht: vorn hängt die kurze Leine zum Üben, hinten die lange Leine. 48 Euro ist der Preis für Schwarz in der kleinsten Größe, größere Größen kosten mehr.",
+  "urlCheckedAt": "2026-11-29",
+  "note": "Koralle ist im Shop reduziert. Diesen Preis tragen wir nicht ein."
+ },
+ {
+  "id": "bellerei-geschirr-schleppleine-set",
+  "brand": "bellerei",
+  "name": "Set aus Y-Geschirr und 5-m-Schleppleine",
+  "kind": "produkt",
+  "url": "https://www.bellerei-shop.com/produkt/bellerei-kombi-set-hundegeschirr-mit-brustring-5-m-schleppleine/",
+  "price": 70,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-11-29",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "/images/mood/hund.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Y-Geschirr und eine fünf Meter lange Schleppleine im Set. Größe und Farbe wählst du im Shop, der Setpreis bleibt gleich.",
+  "why": "Wenn Geschirr und lange Leine noch fehlen. Ab 70 Euro verschickt bellerei versandkostenfrei.",
+  "urlCheckedAt": "2026-11-29"
+ },
+ {
+  "id": "bellerei-hundeleine-3m",
+  "brand": "bellerei",
+  "name": "Hundeleine, 3 Meter",
+  "kind": "produkt",
+  "url": "https://www.bellerei-shop.com/produkt/hundeleine-3-meter/",
+  "price": 22.65,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-11-29",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "/images/mood/hund.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Drei Meter lange Leine von bellerei. Der Shop beschreibt sie als wasserfest beschichtet.",
+  "why": "Die Leine für den normalen Spaziergang, kürzer als eine Schleppleine.",
+  "urlCheckedAt": "2026-11-29"
+ },
+ {
+  "id": "bellerei-schleppleine-5m",
+  "brand": "bellerei",
+  "name": "Schleppleine, 5 Meter",
+  "kind": "produkt",
+  "url": "https://www.bellerei-shop.com/produkt/schleppleine/",
+  "price": 27.6,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-11-29",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "/images/mood/hund.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Fünf Meter lange Leine von bellerei. Der Shop beschreibt sie als wasserfest beschichtet.",
+  "why": "Fürs Rückruftraining, wenn der Hund mehr Leine braucht als auf dem Gehweg.",
+  "urlCheckedAt": "2026-11-29"
+ },
+ {
+  "id": "bellerei-zugstopp-halsband",
+  "brand": "bellerei",
+  "name": "Gepolstertes Zugstopp-Halsband",
+  "kind": "produkt",
+  "url": "https://www.bellerei-shop.com/produkt/zugstopp-halsband-gepolstert/",
+  "price": null,
+  "priceFrom": 15,
+  "priceCheckedAt": "2026-11-29",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [],
+  "art": "paw",
+  "image": "/images/mood/hund.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gepolstertes Halsband mit Zugstopp von bellerei, in den Größen S, M und L.",
+  "why": "Als Ergänzung zum Geschirr. 15 Euro ist der Preis für Größe S, M und L kosten mehr.",
+  "urlCheckedAt": "2026-11-29"
  }
 ]

@@ -105,6 +105,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | ALPHAZOO | Awin | ungeprüft | ? | offiziell | [Profil 22411](https://ui.awin.com/merchant-profile/22411) | 0 | offen |
 | alsa-hundewelt | Awin | ungeprüft | ? | offiziell | [Profil 13683](https://ui.awin.com/merchant-profile/13683) | 4 | offen |
 | bosch Tiernahrung | Awin | ungeprüft | 30 T. | offiziell | [Profil 84955](https://ui.awin.com/merchant-profile/84955) | 0 | offen |
+| bellerei | Awin | ungeprüft | ? | offiziell | [Profil 56633](https://ui.awin.com/merchant-profile/56633) | 5 | zugelassen |
 | Holzkern | Adcell | 10 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/holzkern) | 1 | offen |
 | Lebkuchen-Schmidt | Webgains | 8 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/lebkuchen-schmidt-de) | 1 | offen |
 | WUNSCHGUTSCHEIN | Adcell | ungeprüft | 30 T. | drittquelle | [Quelle](https://affi.io/m/wunschgutschein) | 1 | offen |
