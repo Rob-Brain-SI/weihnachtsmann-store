@@ -33,11 +33,11 @@ test('ohne awinId gibt es auch bei approved keinen Awin-Link', () => {
 test('UpPromote bleibt der direkte Ref-Link und wird nicht über Awin gewickelt', () => {
   const herb = {
     url: 'https://herbworld.com',
-    affiliate: { network: 'uppromote', status: 'approved', deeplink: 'https://herbworld.com/?sca_ref=12262920.5y6wNtKB97' },
+    affiliate: { network: 'uppromote', status: 'approved', deeplink: 'https://herbworld.com/?sca_ref=12262920.5y6wNtKB97&sca_source=weihnachtsmann' },
   };
   const url = 'https://herbworld.com/products/st-barth';
   const dest = productDest({ url }, herb, site);
-  assert.equal(dest, 'https://herbworld.com/products/st-barth?sca_ref=12262920.5y6wNtKB97');
+  assert.equal(dest, 'https://herbworld.com/products/st-barth?sca_ref=12262920.5y6wNtKB97&sca_source=weihnachtsmann');
   assert.equal(dest.includes('awin1.com'), false);
 });
 
@@ -61,5 +61,5 @@ test('die echten Daten wickeln nur zugelassene Marken', () => {
     }
   }
   const herb = products.find((p) => p.id === 'herb-st-barth-watch');
-  assert.equal(productDest(herb, bySlug.get('herb-world'), live), 'https://herbworld.com/products/st-barth?sca_ref=12262920.5y6wNtKB97');
+  assert.equal(productDest(herb, bySlug.get('herb-world'), live), 'https://herbworld.com/products/st-barth?sca_ref=12262920.5y6wNtKB97&sca_source=weihnachtsmann');
 });

@@ -66,13 +66,13 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Marke | Netzwerk | Provision | Cookie | Datenlage | Link | Geschenke | Stand |
 |---|---|---|---|---|---|---|---|
 | Die Stadtgärtner | Awin | bis 20 % (je nach Modell) | 30 T. | offiziell | [Profil 26319](https://ui.awin.com/merchant-profile/26319) | 4 | offen |
-| momox fashion | Awin | 20 % (Neukunden) | 60 T. | offiziell | [Profil 11346](https://ui.awin.com/merchant-profile/11346) | 1 | offen |
+| momox fashion | Awin | 20 % (Neukunden) | 60 T. | offiziell | [Profil 11346](https://ui.awin.com/merchant-profile/11346) | 1 | zugelassen |
 | Lucky Pets | Awin | 20 % Neukunden, 7 % Bestandskunden | 30 T. | offiziell | [Profil 129697](https://ui.awin.com/merchant-profile/129697) | 4 | offen |
 | Pets Deli | Awin | Content-Partner: 17 % Neukunden, 4 % Bestandskunden | 30 T. | offiziell | [Profil 22950](https://ui.awin.com/merchant-profile/22950) | 1 | offen |
 | Birkholz | Awin | 10–17 % (laut Awin individuell) | 30 T. | offiziell | [Profil 57175](https://ui.awin.com/merchant-profile/57175) | 0 | offen |
 | meinfoto.de | Awin | 16 % Standard | 30 T. | offiziell | [Profil 14764](https://ui.awin.com/merchant-profile/14764) | 2 | offen |
 | Sellpy | Awin | 15 % (Neukunden) | 30 T. | offiziell | [Profil 26107](https://ui.awin.com/merchant-profile/26107) | 1 | offen |
-| Santaverde | Awin | bis 15 % | 30 T. | offiziell | [Profil 51141](https://ui.awin.com/merchant-profile/51141) | 6 | offen |
+| Santaverde | Awin | bis 15 % | 30 T. | offiziell | [Profil 51141](https://ui.awin.com/merchant-profile/51141) | 6 | zugelassen |
 | Tierliebhaber.de | Awin | 15 % Neukunden, 7,5 % Bestandskunden | 30 T. | offiziell | [Profil 86929](https://ui.awin.com/merchant-profile/86929) | 0 | offen |
 | Jochen Schweizer | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 11717](https://ui.awin.com/merchant-profile/11717) | 5 | offen |
 | mydays | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 14087](https://ui.awin.com/merchant-profile/14087) | 2 | offen |
@@ -86,7 +86,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Ankerkraut | Awin | 8 % | 30 T. | offiziell | [Profil 127917](https://ui.awin.com/merchant-profile/127917) | 4 | offen |
 | ZWILLING | Awin | 8 % (6,4 % mit Gutschein) | 60 T. | offiziell | [Profil 14525](https://ui.awin.com/merchant-profile/14525) | 2 | offen |
 | Avocadostore | Awin | 8 % | 30 T. | offiziell | [Profil 19075](https://ui.awin.com/merchant-profile/19075) | 1 | offen |
-| Fressnapf | Awin | 8 % Neukunden, 4 % Bestandskunden (ohne Gutschein) | 60 T. | offiziell | [Profil 14757](https://ui.awin.com/merchant-profile/14757) | 4 | offen |
+| Fressnapf | Awin | 8 % Neukunden, 4 % Bestandskunden (ohne Gutschein) | 60 T. | offiziell | [Profil 14757](https://ui.awin.com/merchant-profile/14757) | 4 | zugelassen |
 | Dog’s Hundemarke | Awin | 4–6,75 % | 30 T. | offiziell | [Profil 122624](https://ui.awin.com/merchant-profile/122624) | 1 | offen |
 | Emmy & Pepe | Awin | 4–6,75 % | 30 T. | offiziell | [Profil 118687](https://ui.awin.com/merchant-profile/118687) | 2 | offen |
 | HABA | Awin | 6 % | 30 T. | offiziell | [Profil 26709](https://ui.awin.com/merchant-profile/26709) | 5 | offen |
@@ -111,7 +111,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | WUNSCHGUTSCHEIN | Adcell | ungeprüft | 30 T. | drittquelle | [Quelle](https://affi.io/m/wunschgutschein) | 1 | offen |
 | TeeGschwendner | Adcell | ungeprüft | ? | drittquelle | [Quelle](https://www.affilitizer.com/programs/teegschwendner.de) | 3 | offen |
 | Tractive | Adcell | ungeprüft | ? | offiziell | [Quelle](https://tractive.com/de/pa/affiliate) | 1 | offen |
-| Herb World | UpPromote | ungeprüft | ? | offiziell | [Quelle](https://herbworld.com/?sca_ref=12262920.5y6wNtKB97) | 61 | zugelassen |
+| Herb World | UpPromote | ungeprüft | ? | offiziell | [Quelle](https://herbworld.com/?sca_ref=12262920.5y6wNtKB97&sca_source=weihnachtsmann) | 61 | zugelassen |
 | YourSurprise | Netzwerk offen | 10 % (Drittquelle) | ? | drittquelle | [Quelle](https://affi.io/m/yoursurprise) | 3 | offen |
 | tonies | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 3 | offen |
 | Steiff | kein Programm gefunden | ungeprüft | ? | unbekannt | – | 5 | offen |
