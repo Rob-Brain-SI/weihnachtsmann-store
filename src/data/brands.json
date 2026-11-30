@@ -400,7 +400,8 @@
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/11346",
    "checkedAt": "2026-11-11",
-   "status": "not-applied"
+   "status": "approved",
+   "approvedAt": "2026-11-30"
   }
  },
  {
@@ -510,7 +511,8 @@
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/51141",
    "checkedAt": "2026-11-11",
-   "status": "not-applied"
+   "status": "approved",
+   "approvedAt": "2026-11-30"
   }
  },
  {
@@ -886,7 +888,8 @@
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/14757",
    "checkedAt": "2026-11-21",
-   "status": "not-applied"
+   "status": "approved",
+   "approvedAt": "2026-11-30"
   }
  },
  {
@@ -1158,11 +1161,11 @@
    "rate": "",
    "cookieDays": null,
    "sourceType": "offiziell",
-   "source": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97",
+   "source": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97&sca_source=weihnachtsmann",
    "checkedAt": "2026-11-29",
    "status": "approved",
    "approvedAt": "2026-11-29",
-   "deeplink": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97",
+   "deeplink": "https://herbworld.com/?sca_ref=12262920.5y6wNtKB97&sca_source=weihnachtsmann",
    "note": "Direkter Ref-Link, kein Awin. Produkt-URLs bekommen denselben sca_ref."
   }
  },
