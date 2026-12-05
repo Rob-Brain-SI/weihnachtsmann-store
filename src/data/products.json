@@ -4558,5 +4558,92 @@
   "what": "Gepolstertes Halsband mit Zugstopp von bellerei, in den Größen S, M und L.",
   "why": "Als Ergänzung zum Geschirr. 15 Euro ist der Preis für Größe S, M und L kosten mehr.",
   "urlCheckedAt": "2026-11-29"
+ },
+ {
+  "id": "allerfeinst-omas-wintergeheimnis",
+  "brand": "allerfeinst",
+  "name": "Omas Wintergeheimnis, 100 g",
+  "kind": "produkt",
+  "url": "https://www.allerfeinst-shop.de/zum-backen/omas-wintergeheimnis-lebkuchengewuerz-lebkuchengewuerzmischung-fuer-lebkuchen-backwaren-waffeln-saucen-punsch-100g.html",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "mama",
+   "papa",
+   "freunde",
+   "kollegen"
+  ],
+  "interests": [
+   "genuss",
+   "kochen"
+  ],
+  "art": "spice",
+  "image": "/images/mood/gewuerze.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gewürzmischung von allerFeinst für Lebkuchen und anderes Gebäck, 100 Gramm.",
+  "why": "Für jemanden, der im Advent selbst backt und das Gewürz nicht selbst zusammenstellen will.",
+  "urlCheckedAt": "2026-12-05",
+  "note": "Im Shop am 5.12.2026: 9,99 Euro, daneben eine UVP von 12,99 Euro. Den reduzierten Preis tragen wir nicht ein."
+ },
+ {
+  "id": "allerfeinst-opas-weihnachts-suende",
+  "brand": "allerfeinst",
+  "name": "Opas Weihnachts-Sünde, 100 g",
+  "kind": "produkt",
+  "url": "https://www.allerfeinst-shop.de/zum-backen/opas-weihnachts-suende-spekulatiusgewuerz-spekulatiusgewuerzmischung-fuer-spekulatius-plaetzchen-waffeln-kekse-saucen-100g.html",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "mama",
+   "papa",
+   "freunde",
+   "kollegen"
+  ],
+  "interests": [
+   "genuss",
+   "kochen"
+  ],
+  "art": "spice",
+  "image": "/images/mood/gewuerze.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gewürzmischung von allerFeinst für Spekulatius und Plätzchen, 100 Gramm.",
+  "why": "Die zweite Wintermischung, wenn Lebkuchen und Spekulatius nicht dasselbe Gewürz sein sollen.",
+  "urlCheckedAt": "2026-12-05",
+  "note": "Im Shop am 5.12.2026: 9,99 Euro, daneben eine UVP von 12,99 Euro. Den reduzierten Preis tragen wir nicht ein."
+ },
+ {
+  "id": "allerfeinst-apfelkuchen-gewuerz",
+  "brand": "allerfeinst",
+  "name": "Apfelkuchen-Gewürz, 100 g",
+  "kind": "produkt",
+  "url": "https://www.allerfeinst-shop.de/zum-backen/apfelkuchen-gewuerz-ohne-zuckerzusatz-fuer-apfel-kuchen-gewuerzkuchen-oatmeal-porridge-und-mehr-100g.html",
+  "price": null,
+  "priceFrom": null,
+  "priceCheckedAt": null,
+  "recipients": [
+   "mama",
+   "papa",
+   "freunde",
+   "kollegen"
+  ],
+  "interests": [
+   "genuss",
+   "kochen"
+  ],
+  "art": "spice",
+  "image": "/images/mood/gewuerze.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gewürzmischung von allerFeinst für Apfelkuchen und Ähnliches, 100 Gramm. Der Shop schreibt, sie sei ohne Zuckerzusatz.",
+  "why": "Für Menschen, die Kuchen backen und das Gewürz nicht selbst mischen wollen.",
+  "urlCheckedAt": "2026-12-05",
+  "note": "Im Shop am 5.12.2026: 8,99 Euro, daneben eine UVP von 9,99 Euro. Den reduzierten Preis tragen wir nicht ein."
  }
 ]
