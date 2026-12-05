@@ -1217,5 +1217,95 @@
    "approvedAt": "2026-12-05",
    "note": "Shop-Domain allerfeinst-shop.de. allerfeinst.com verlinkt dorthin."
   }
+ },
+ {
+  "slug": "rockbros",
+  "name": "ROCKBROS",
+  "url": "https://rockbrosbike.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Fahrradzubehör, vertrieben von der Rockbros Sport GmbH in Heidelberg",
+  "categories": [
+   "Sport"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "122456",
+   "rate": "",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/122456",
+   "checkedAt": "2026-12-05",
+   "status": "approved",
+   "approvedAt": "2026-12-05"
+  }
+ },
+ {
+  "slug": "lunzo",
+  "name": "Lunzo",
+  "url": "https://www.lunzo.de",
+  "country": "CZ",
+  "kind": "marktplatz",
+  "sells": "Online-Marktplatz mit Lieferung nach Deutschland",
+  "categories": [
+   "Marktplatz"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "69786",
+   "rate": "",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/69786",
+   "checkedAt": "2026-12-05",
+   "status": "approved",
+   "approvedAt": "2026-12-05",
+   "note": "Lunzo DE. Lunzo AT (MID 114104) nicht extra angelegt."
+  }
+ },
+ {
+  "slug": "pfotenklee",
+  "name": "Pfotenklee",
+  "url": "https://pfotenklee.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Geschenkgutscheine für Tiererlebnisse, als PDF",
+  "categories": [
+   "Haustiere",
+   "Gutscheine"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "131171",
+   "rate": "",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/131171",
+   "checkedAt": "2026-12-05",
+   "status": "approved",
+   "approvedAt": "2026-12-05"
+  }
+ },
+ {
+  "slug": "simbye",
+  "name": "Simbye",
+  "url": "https://simbye.com/de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Reise-eSIMs, auf der deutschen Seite in Euro",
+  "categories": [
+   "Reisen"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "107814",
+   "rate": "",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/107814",
+   "checkedAt": "2026-12-05",
+   "status": "approved",
+   "approvedAt": "2026-12-05"
+  }
  }
 ]

@@ -107,6 +107,10 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | bosch Tiernahrung | Awin | ungeprüft | 30 T. | offiziell | [Profil 84955](https://ui.awin.com/merchant-profile/84955) | 0 | offen |
 | bellerei | Awin | ungeprüft | ? | offiziell | [Profil 56633](https://ui.awin.com/merchant-profile/56633) | 5 | zugelassen |
 | allerFeinst | Awin | ungeprüft | ? | offiziell | [Profil 68710](https://ui.awin.com/merchant-profile/68710) | 3 | zugelassen |
+| ROCKBROS | Awin | ungeprüft | ? | offiziell | [Profil 122456](https://ui.awin.com/merchant-profile/122456) | 4 | zugelassen |
+| Lunzo | Awin | ungeprüft | ? | offiziell | [Profil 69786](https://ui.awin.com/merchant-profile/69786) | 3 | zugelassen |
+| Pfotenklee | Awin | ungeprüft | ? | offiziell | [Profil 131171](https://ui.awin.com/merchant-profile/131171) | 2 | zugelassen |
+| Simbye | Awin | ungeprüft | ? | offiziell | [Profil 107814](https://ui.awin.com/merchant-profile/107814) | 2 | zugelassen |
 | Holzkern | Adcell | 10 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/holzkern) | 1 | offen |
 | Lebkuchen-Schmidt | Webgains | 8 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/lebkuchen-schmidt-de) | 1 | offen |
 | WUNSCHGUTSCHEIN | Adcell | ungeprüft | 30 T. | drittquelle | [Quelle](https://affi.io/m/wunschgutschein) | 1 | offen |

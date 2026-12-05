@@ -4645,5 +4645,277 @@
   "why": "Für Menschen, die Kuchen backen und das Gewürz nicht selbst mischen wollen.",
   "urlCheckedAt": "2026-12-05",
   "note": "Im Shop am 5.12.2026: 8,99 Euro, daneben eine UVP von 9,99 Euro. Den reduzierten Preis tragen wir nicht ein."
+ },
+ {
+  "id": "rockbros-fahrradgriffe",
+  "brand": "rockbros",
+  "name": "Ergonomische Fahrradgriffe",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/rockbros-fahrradgriffe-ergonomisch-handballenauflage",
+  "price": 19.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "teenager"
+  ],
+  "interests": [],
+  "art": "tool",
+  "image": "/images/mood/reise.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Fahrradgriffe von ROCKBROS mit breiter Auflage für den Handballen, für Lenker mit 22,2 mm.",
+  "why": "Für jemanden, der täglich radelt und nach längeren Strecken taube Hände hat.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-mini-ratschenwerkzeug",
+  "brand": "rockbros",
+  "name": "Mini-Ratschenwerkzeug",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/rockbros-mini-ratschenwerkzeug-bitaufbewahrung",
+  "price": 25.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "teenager"
+  ],
+  "interests": [],
+  "art": "tool",
+  "image": "/images/mood/reise.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Kleines Ratschenwerkzeug von ROCKBROS mit Umschaltung und Fach für Bits.",
+  "why": "Passt in die Satteltasche, wenn unterwegs eine Schraube locker ist.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-kettennieter",
+  "brand": "rockbros",
+  "name": "Kettennieter für 6 bis 13 Gänge",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/rockbros-kettennieter-6-13-fach",
+  "price": 18.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner"
+  ],
+  "interests": [],
+  "art": "tool",
+  "image": "/images/mood/reise.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Werkzeug von ROCKBROS, um eine Fahrradkette mit 6 bis 13 Gängen zu öffnen oder zu schließen.",
+  "why": "Für Leute, die ihre Kette selbst kürzen, statt dafür in die Werkstatt zu fahren.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-fleece-gesichtsmaske",
+  "brand": "rockbros",
+  "name": "Fleece-Gesichtsmaske",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/rockbros-fleece-gesichtsmaske-nackenschutz",
+  "price": 9.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "teenager"
+  ],
+  "interests": [],
+  "art": "gift",
+  "image": "/images/mood/reise.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Warme Gesichtsmaske aus Fleece von ROCKBROS, mit Nackenschutz.",
+  "why": "Ein kleines Winterstück für den Weg mit dem Rad, wenn Schal und Mütze schon da sind.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "lunzo-keramikmesserset",
+  "brand": "lunzo",
+  "name": "Keramikmesserset mit Schäler",
+  "kind": "produkt",
+  "url": "https://www.lunzo.de/keramikmesserset-4-messer-und-schaler-keramikklingen-8-bis-15-5-cm-ergonomische-kunststoffgriffe-antihaftbeschichtung",
+  "price": 44.06,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "mama"
+  ],
+  "interests": [
+   "kochen"
+  ],
+  "art": "knife",
+  "image": "/images/mood/kueche.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Set aus vier Messern und einem Schäler mit Keramikklingen, angeboten auf dem Marktplatz Lunzo. Die Klingen sind laut Seite 8 bis 15,5 cm lang.",
+  "why": "Für jemanden, der in der Küche ein leichtes Messer sucht. Verkauf und Versand laufen über Lunzo, nicht über uns.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "lunzo-thermos-lunchboxen",
+  "brand": "lunzo",
+  "name": "Thermos-Lunchboxen, 400 und 600 ml",
+  "kind": "produkt",
+  "url": "https://www.lunzo.de/set-aus-400-ml-und-600-ml-thermos-lunchboxen-edelstahl-isolierbehalter-auslaufsicher-mikrowellengeeignet-kinderbox-mit-teddybar-und-besteck",
+  "price": 48.86,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "kinder",
+   "mama",
+   "papa"
+  ],
+  "interests": [
+   "kochen"
+  ],
+  "art": "tool",
+  "image": "/images/mood/kueche.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Zwei Isolierbehälter, 400 und 600 Milliliter, auf dem Marktplatz Lunzo. Die Seite nennt Edelstahl und Besteck dazu.",
+  "why": "Für das Schulbrot oder die Arbeit, wenn die Dose warm oder kalt bleiben soll.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "lunzo-druck-weinoeffner",
+  "brand": "lunzo",
+  "name": "Druck-Weinöffner mit Pumpe",
+  "kind": "produkt",
+  "url": "https://www.lunzo.de/druck-weinoffner-mit-pumpe-und-nadel-schwarzer-luftkorkenzieher-vakuum-flaschenoffnung-schnelle-verwendung-muhelos-kein-zerbrockeln",
+  "price": 21.79,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "freunde"
+  ],
+  "interests": [
+   "genuss"
+  ],
+  "art": "tool",
+  "image": "/images/mood/kueche.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Flaschenöffner mit Pumpe und Nadel, angeboten auf dem Marktplatz Lunzo.",
+  "why": "Für jemanden, der Flaschen öffnet und keinen klassischen Korkenzieher mag. Die Flasche selbst ist nicht dabei.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "pfotenklee-gutschein-25",
+  "brand": "pfotenklee",
+  "name": "Geschenkgutschein, 25 Euro",
+  "kind": "produkt",
+  "url": "https://pfotenklee.de/",
+  "price": 25,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [
+   "sofort"
+  ],
+  "art": "paw",
+  "image": "/images/mood/hund.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Digitaler Gutschein von Pfotenklee über 25 Euro. Die Seite bietet ihn als PDF an, einlösbar bei Partnern für Tiererlebnisse.",
+  "why": "Wenn du das Tier nicht kennst und die Menschen selbst den Hundeschul- oder Pflege-Termin aussuchen sollen.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "pfotenklee-gutschein-50",
+  "brand": "pfotenklee",
+  "name": "Geschenkgutschein, 50 Euro",
+  "kind": "produkt",
+  "url": "https://pfotenklee.de/",
+  "price": 50,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [
+   "sofort"
+  ],
+  "art": "paw",
+  "image": "/images/mood/hund.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Digitaler Gutschein von Pfotenklee über 50 Euro, auf derselben Seite wie die anderen Beträge, als PDF.",
+  "why": "Der mittlere Betrag auf der Seite, wenn 25 Euro zu knapp wirken.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "simbye-esim-deutschland",
+  "brand": "simbye",
+  "name": "Reise-eSIM Deutschland",
+  "kind": "produkt",
+  "url": "https://simbye.com/de/products/esim-germany",
+  "price": null,
+  "priceFrom": 1.95,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "partner",
+   "freunde",
+   "teenager"
+  ],
+  "interests": [
+   "sofort"
+  ],
+  "art": "phone",
+  "image": "/images/mood/reise.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Digitale SIM von Simbye für Deutschland. Das kleinste Paket auf der Seite ist 1 GB für 7 Tage.",
+  "why": "Für jemanden, der in Deutschland unterwegs ist und kein neues Plastik-SIM-Karte braucht. Größere Pakete kosten mehr.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "simbye-esim-europa",
+  "brand": "simbye",
+  "name": "Reise-eSIM Europa",
+  "kind": "produkt",
+  "url": "https://simbye.com/de/products/esim-europe",
+  "price": null,
+  "priceFrom": 24.95,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "partner",
+   "freunde"
+  ],
+  "interests": [
+   "sofort"
+  ],
+  "art": "phone",
+  "image": "/images/mood/reise.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Digitale SIM von Simbye für Europa. Das günstigste Paket auf der Seite ist unbegrenztes Datenvolumen für 7 Tage.",
+  "why": "Für eine Reise über die Grenze, wenn das Heimatnetz teuer wird. Längere Pakete kosten mehr.",
+  "urlCheckedAt": "2026-12-05"
  }
 ]

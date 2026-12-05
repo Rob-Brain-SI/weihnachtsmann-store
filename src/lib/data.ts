@@ -92,4 +92,4 @@ export const isAd = (b: Brand) => b.affiliate?.status === 'approved';
 export const kindLabel: Record<string, string> = {
   hersteller: 'Hersteller', manufaktur: 'Manufaktur', familienbetrieb: 'Familienbetrieb', fachhaendler: 'Fachhändler', marktplatz: 'Marktplatz', secondhand: 'Second-Hand-Händler',
 };
-export const countryLabel: Record<string, string> = { DE: 'Deutschland', AT: 'Österreich', CH: 'Schweiz', NL: 'Niederlande' };
+export const countryLabel: Record<string, string> = { DE: 'Deutschland', AT: 'Österreich', CH: 'Schweiz', NL: 'Niederlande', CZ: 'Tschechien' };
