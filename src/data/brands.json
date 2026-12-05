@@ -623,7 +623,8 @@
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/116381",
    "checkedAt": "2026-11-11",
-   "status": "not-applied"
+   "status": "approved",
+   "approvedAt": "2026-12-05"
   }
  },
  {
@@ -1192,6 +1193,29 @@
    "status": "approved",
    "approvedAt": "2026-11-29",
    "note": "Zusage an Daniel. Publisher-ID 3156872 steht in site.json. bellerei.de antwortet von hier nicht, der Shop ist bellerei-shop.com."
+  }
+ },
+ {
+  "slug": "allerfeinst",
+  "name": "allerFeinst",
+  "url": "https://www.allerfeinst-shop.de",
+  "country": "DE",
+  "kind": "hersteller",
+  "sells": "Gewürzmischungen, abgefüllt in Kierspe",
+  "categories": [
+   "Feinkost"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "68710",
+   "rate": "",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/68710",
+   "checkedAt": "2026-12-05",
+   "status": "approved",
+   "approvedAt": "2026-12-05",
+   "note": "Shop-Domain allerfeinst-shop.de. allerfeinst.com verlinkt dorthin."
   }
  }
 ]

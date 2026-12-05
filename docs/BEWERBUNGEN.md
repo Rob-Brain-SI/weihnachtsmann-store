@@ -79,7 +79,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Terra Canis | Awin | bis 11 % | 30 T. | offiziell | [Profil 11353](https://ui.awin.com/merchant-profile/11353) | 4 | offen |
 | medimops | Awin | 10 % Neukunden, 5 % Bestandskunden | 60 T. | offiziell | [Profil 11364](https://ui.awin.com/merchant-profile/11364) | 1 | offen |
 | PersonalNOVEL | Awin | bis 10 % | 60 T. | offiziell | [Profil 13559](https://ui.awin.com/merchant-profile/13559) | 2 | zugelassen |
-| TIPP-KICK | Awin | bis 10 % | 30 T. | offiziell | [Profil 116381](https://ui.awin.com/merchant-profile/116381) | 2 | offen |
+| TIPP-KICK | Awin | bis 10 % | 30 T. | offiziell | [Profil 116381](https://ui.awin.com/merchant-profile/116381) | 2 | zugelassen |
 | Knuffelwuff | Awin | 10 % | 30 T. | offiziell | [Profil 114938](https://ui.awin.com/merchant-profile/114938) | 2 | offen |
 | BARFGOLD | Awin | bis 10 % | ? | offiziell | [Profil 115050](https://ui.awin.com/merchant-profile/115050) | 0 | offen |
 | Hund unterwegs | Awin | 10 % | 30 T. | offiziell | [Profil 22115](https://ui.awin.com/merchant-profile/22115) | 0 | offen |
@@ -106,6 +106,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | alsa-hundewelt | Awin | ungeprüft | ? | offiziell | [Profil 13683](https://ui.awin.com/merchant-profile/13683) | 4 | offen |
 | bosch Tiernahrung | Awin | ungeprüft | 30 T. | offiziell | [Profil 84955](https://ui.awin.com/merchant-profile/84955) | 0 | offen |
 | bellerei | Awin | ungeprüft | ? | offiziell | [Profil 56633](https://ui.awin.com/merchant-profile/56633) | 5 | zugelassen |
+| allerFeinst | Awin | ungeprüft | ? | offiziell | [Profil 68710](https://ui.awin.com/merchant-profile/68710) | 3 | zugelassen |
 | Holzkern | Adcell | 10 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/holzkern) | 1 | offen |
 | Lebkuchen-Schmidt | Webgains | 8 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/lebkuchen-schmidt-de) | 1 | offen |
 | WUNSCHGUTSCHEIN | Adcell | ungeprüft | 30 T. | drittquelle | [Quelle](https://affi.io/m/wunschgutschein) | 1 | offen |
