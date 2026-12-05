@@ -45,7 +45,7 @@
     function score(p) { var n = 0; s.i.forEach(function (k) { if (has(p.interests, k)) n++; }); return n; }
     function order(list) {
       return list.map(function (p, n) { return { p: p, k: -score(p) * 10 + (p.sortPrice == null ? 1 : 0) + (seed ? rand(seed * 1000 + n) * 4 : n / 10000) }; })
-        .sort(function (a, b) { return a.k - b.k; }).map(function (x) { return x.p; });
+        .sort(function (a, b) { var af = (b.p.affiliate ? 1 : 0) - (a.p.affiliate ? 1 : 0); return af || a.k - b.k; }).map(function (x) { return x.p; });
     }
     var all = catalog.products, out = [], seen = {}, brandCount = {}, relaxed = false, noBudget = false;
     /* Stufen: alles passt → ohne Interessen → ohne Budget (nur wenn kein Budget-Treffer). Der Empfänger wird nie aufgeweicht. */

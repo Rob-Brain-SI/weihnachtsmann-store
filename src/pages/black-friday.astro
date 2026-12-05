@@ -1,24 +1,15 @@
 ---
 import Base from '../layouts/Base.astro';
-import { deals, dateDE, brandBySlug, goBrandPath, brands, afterCyberMonday } from '../lib/data';
+import { deals, dateDE, brandBySlug, goBrandPath, brands } from '../lib/data';
 const list = (deals.deals as any[]).filter((d) => d.source && d.checkedAt && brands.some((b) => b.slug === d.brand));
-const later = afterCyberMonday();
-const title = later
-  ? 'Weihnachts-Aktionen und Lieferfristen 2026'
-  : 'Black Friday und Cyber Monday 2026: nur echte Aktionen';
-const description = later
-  ? 'Geprüfte Weihnachts-Aktionen, sofern im Shop der Marke gesehen, und die offiziellen letzten Einliefertage der Deutschen Post und von DHL vor Heiligabend 2026.'
-  : 'Black Friday am 27. November und Cyber Monday am 30. November 2026: Aktionen von Herstellern und Manufakturen, nur wenn sie im Shop der Marke live und geprüft sind.';
+const title = 'Weihnachts-Aktionen und Lieferfristen 2026';
+const description = 'Geprüfte Weihnachts-Aktionen, sofern im Shop der Marke gesehen, und die offiziellen letzten Einliefertage der Deutschen Post und von DHL vor Heiligabend 2026.';
 ---
 <Base {title} {description}>
   <div class="wrap narrow" style="padding-bottom:3rem">
-    <p class="crumbs crumbs-dark"><a href="/">Startseite</a> › {later ? 'Weihnachts-Aktionen' : 'Black Friday'}</p>
-    <h1>{later ? 'Weihnachts-Aktionen und Lieferfristen 2026' : 'Black Friday und Cyber Monday 2026'}</h1>
-    {later ? (
-      <p class="lead">Black Friday war am {dateDE(deals.blackFriday)}, Cyber Monday am {dateDE(deals.cyberMonday)}. Diese Adresse bleibt. Hier stehen weiter nur Aktionen, die wir im Shop der Marke gesehen haben, mit Quelle und Prüfdatum – und die letzten Einliefertage, wenn das Geschenk noch vor Heiligabend ankommen soll.</p>
-    ) : (
-      <p class="lead">Black Friday ist am {dateDE(deals.blackFriday)}, Cyber Monday am {dateDE(deals.cyberMonday)}. Hier stehen nur Aktionen, die wir im Shop der Marke gesehen haben, mit Quelle und Prüfdatum.</p>
-    )}
+    <p class="crumbs crumbs-dark"><a href="/">Startseite</a> › Weihnachts-Aktionen</p>
+    <h1>Weihnachts-Aktionen und Lieferfristen 2026</h1>
+    <p class="lead">Hier stehen nur Aktionen, die wir im Shop der Marke gesehen haben, mit Quelle und Prüfdatum, und die letzten Einliefertage, wenn das Geschenk noch vor Heiligabend ankommen soll.</p>
     <p class="notice"><b>Unsere Regel</b><span>Keine erfundenen Rabatte und keine Streichpreise ohne Beleg. Steht bei den Aktionen nichts, haben wir noch keine Aktion geprüft.</span></p>
 
     {list.length ? (
@@ -34,7 +25,7 @@ const description = later
       </ul>
     ) : (
       <div class="fact">
-        <h2 style="margin-top:0">{later ? 'Keine geprüften Aktionen gerade' : 'Noch keine geprüften Aktionen'}</h2>
+        <h2 style="margin-top:0">Keine geprüften Aktionen gerade</h2>
         <p>Sobald Marken aus unseren Geschenkwelten eine nachvollziehbare Aktion haben, tragen wir sie hier ein. Zuletzt geprüft am {dateDE(deals.lastUpdated)}.</p>
         <p><a class="btn btn-green btn-small" href="/welten/">Zu den Geschenkwelten</a></p>
       </div>
@@ -51,7 +42,7 @@ const description = later
     </ul>
     <p>Wenn die Post oder der Shop es zeitlich nicht mehr schaffen: In <a href="/welten/last-minute-gutscheine/">Das Postamt</a> liegen Gutscheine, die oft noch per E-Mail ankommen.</p>
 
-    <h2>{later ? 'Worauf du beim Bestellen achten kannst' : 'So kaufst du am Black Friday klug ein'}</h2>
+    <h2>Worauf du beim Bestellen achten kannst</h2>
     <ul class="tips">
       <li>Notiere dir vorher, was du schenken willst, zum Beispiel in der <a href="/meine-geschenkliste/">Geschenkliste</a>. So kaufst du nur, was du ohnehin gesucht hast.</li>
       <li>Vergleiche mit dem Preis der letzten Wochen. In der EU muss bei Rabatten der niedrigste Preis der letzten 30 Tage als Vergleich dienen.</li>

@@ -1,6 +1,6 @@
 // /llms.txt: Kurzüberblick für KI-Assistenten und Agenten (https://llmstxt.org). Wird beim Build erzeugt.
 import type { APIRoute } from 'astro';
-import { site, guides, products, brands, homeFaq, groupLabel, deals } from '../lib/data';
+import { site, guides, products, brands, homeFaq, groupLabel } from '../lib/data';
 import { abs, BUILD_DATE } from '../lib/agent';
 export const GET: APIRoute = () => {
   const line = (g: any) => `- [${g.h1}](${abs(`/welten/${g.slug}/`)}): ${g.description} (Raum „${g.room}“, Markdown: ${abs(`/welten/${g.slug}.md`)})`;
@@ -20,7 +20,7 @@ Fakten für Assistenten:
 - Jede Seite gibt es auch als Markdown: gleiche URL mit .md (z. B. ${abs('/index.md')}, ${abs('/welten/<raum>.md')}, ${abs('/geschenke/<id>.md')}). Jede Geschenkseite hat Fragen und Antworten.
 - Geschenk-Finder (drei Fragen, filtert catalog.json im Browser): ${abs('/geschenk-finder/')}
 - Geschenkliste (läuft im Browser, ohne Konto): ${abs('/meine-geschenkliste/')}
-- Black Friday 2026 ist am ${deals.blackFriday}, Cyber Monday am ${deals.cyberMonday}. Unter ${abs('/black-friday/')} stehen bis einschließlich Cyber Monday geprüfte Aktionen, danach Weihnachts-Aktionen und die offiziellen letzten Einliefertage der Deutschen Post und von DHL. Wir listen nur Aktionen, die auf der Seite der Marke live und geprüft sind.
+- Unter ${abs('/black-friday/')} stehen Weihnachts-Aktionen, sofern wir sie im Shop gesehen haben, und die letzten Einliefertage der Deutschen Post und von DHL vor Heiligabend.
 
 ${groups}
 

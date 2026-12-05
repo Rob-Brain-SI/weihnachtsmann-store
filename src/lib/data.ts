@@ -71,8 +71,10 @@ function autoPicks(g: Guide) {
     .filter((p) => p.brand !== 'herb-world' || herb++ < 2)
     .map((p) => ({ product: p.id, why: '' }));
 }
+const affiliateRank = (id: string) => (brandBySlug(productById(id)!.brand).affiliate?.status === 'approved' ? 0 : 1);
 export const guides = (guidesJson as Guide[]).map((g) => {
   const picks = [...g.picks.filter((pk) => productById(pk.product)), ...autoPicks(g)] as { product: string; why?: string }[];
+  picks.sort((a, b) => affiliateRank(a.product) - affiliateRank(b.product));
   return { ...g, picks };
 }).filter((g) => !RELEASE || g.auto || g.picks.length >= MIN_PICKS); // Live-Version: dünne Räume bleiben zu, bis sie gefüllt sind
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug)!;
