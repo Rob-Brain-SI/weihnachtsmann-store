@@ -1,6 +1,6 @@
 // Helfer für Agenten-/LLM-Dateien (llms.txt, llms-full.txt, catalog.json, welten/<slug>.md).
 // Alles wird beim Build aus src/data/*.json erzeugt, nie von Hand pflegen.
-import { site, guides, products, brands, brandBySlug, productById, priceLabel, priceValue, isInstant, guidesOf, deals, kindLabel, countryLabel, finder, homeFaq, type Product } from './data';
+import { site, guides, products, brands, brandBySlug, productById, priceLabel, priceValue, isInstant, isAd, guidesOf, deals, kindLabel, countryLabel, finder, homeFaq, type Product } from './data';
 
 // "Name von Marke", ohne die Marke doppelt zu nennen, wenn sie schon im Namen steht.
 export const fullName = (name: string, brand: string) => name.toLowerCase().includes(brand.toLowerCase()) ? name : `${name} von ${brand}`;
@@ -63,7 +63,7 @@ export function catalog() {
         priceCheckedAt: p.priceCheckedAt ?? null, sortPrice: priceValue(p),
         instantDelivery: isInstant(p), minimumAge: p.age ?? null, collection: p.kind === 'sammlung',
         recipients: p.recipients, interests: p.interests, categories: b.categories,
-        description: p.what, whyGift: p.why, art: p.art || 'gift', image: p.image ? abs(p.image) : null,
+        description: p.what, whyGift: p.why, art: p.art || 'gift', image: p.image ? abs(p.image) : null, affiliate: isAd(b),
         draft: p.status !== 'geprueft',
         guides: guidesOf(p.id).map((g) => g.slug),
       };

@@ -2,13 +2,50 @@
 import Base from '../layouts/Base.astro';
 import Scene from '../components/Scene.astro';
 import Hall from '../components/Hall.astro';
+import PickCard from '../components/PickCard.astro';
 import '../styles/scene.css';
-import { site, guides, products, brands, homeFaq } from '../lib/data';
+import { site, products, brands, homeFaq, brandBySlug, isAd, priceValue } from '../lib/data';
+const affordable = (max: number) => products
+  .filter((p) => { const v = priceValue(p); return v != null && v <= max; })
+  .sort((a, b) => Number(isAd(brandBySlug(b.brand))) - Number(isAd(brandBySlug(a.brand))) || (priceValue(a)! - priceValue(b)!))
+  .slice(0, 4);
+const under25 = affordable(25);
+const under50 = affordable(50).filter((p) => !under25.some((x) => x.id === p.id)).slice(0, 4);
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: homeFaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
 ---
 <Base title={`${site.name}: ${site.tagline}`} description={site.description} home schema={[faqSchema]} markdown="/index.md">
   <Scene />
+  <div class="countdown" data-season>
+    <p data-show-before="2026-12-07"><strong>Nikolaus.</strong> Kleine Geschenke unter 25 Euro: <a href="/welten/geschenke-unter-25-euro/">zur Wichtelkammer</a></p>
+    <p data-show-from="2026-12-07" hidden>Die Post wird knapp. <a href="/black-friday/">Letzte Einliefertage vor Heiligabend</a></p>
+  </div>
+  <script is:inline>
+    (function () {
+      var q = new URLSearchParams(location.search).get('now');
+      var now = q ? new Date(q) : new Date();
+      if (isNaN(now.getTime())) now = new Date();
+      var day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' }).format(now);
+      document.querySelectorAll('[data-show-before]').forEach(function (el) { el.hidden = day >= el.getAttribute('data-show-before'); });
+      document.querySelectorAll('[data-show-from]').forEach(function (el) { el.hidden = day < el.getAttribute('data-show-from'); });
+    })();
+  </script>
   <Hall />
+
+  <section class="section">
+    <div class="wrap">
+      <h2>Geschenke unter 25 Euro</h2>
+      <p class="lead">Für Nikolaus, Wichteln und die Nachbarin. Nur Preise, die wir im Shop geprüft haben.</p>
+      <ul class="picks">
+        {under25.map((p) => <PickCard product={p} heading="h3" />)}
+      </ul>
+      <p><a class="btn btn-green" href="/welten/geschenke-unter-25-euro/">Alle unter 25 Euro</a></p>
+      <h2>Geschenke unter 50 Euro</h2>
+      <ul class="picks">
+        {under50.map((p) => <PickCard product={p} heading="h3" />)}
+      </ul>
+      <p><a class="btn btn-outline" href="/welten/geschenke-unter-50-euro/">Alle unter 50 Euro</a></p>
+    </div>
+  </section>
 
   <section class="section section-night">
     <div class="wrap">

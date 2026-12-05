@@ -78,7 +78,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | mydays | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 14087](https://ui.awin.com/merchant-profile/14087) | 2 | offen |
 | Terra Canis | Awin | bis 11 % | 30 T. | offiziell | [Profil 11353](https://ui.awin.com/merchant-profile/11353) | 4 | offen |
 | medimops | Awin | 10 % Neukunden, 5 % Bestandskunden | 60 T. | offiziell | [Profil 11364](https://ui.awin.com/merchant-profile/11364) | 1 | offen |
-| PersonalNOVEL | Awin | bis 10 % | 60 T. | offiziell | [Profil 13559](https://ui.awin.com/merchant-profile/13559) | 2 | offen |
+| PersonalNOVEL | Awin | bis 10 % | 60 T. | offiziell | [Profil 13559](https://ui.awin.com/merchant-profile/13559) | 2 | zugelassen |
 | TIPP-KICK | Awin | bis 10 % | 30 T. | offiziell | [Profil 116381](https://ui.awin.com/merchant-profile/116381) | 2 | offen |
 | Knuffelwuff | Awin | 10 % | 30 T. | offiziell | [Profil 114938](https://ui.awin.com/merchant-profile/114938) | 2 | offen |
 | BARFGOLD | Awin | bis 10 % | ? | offiziell | [Profil 115050](https://ui.awin.com/merchant-profile/115050) | 0 | offen |
@@ -95,7 +95,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | rebuy | Awin | ca. 4 % (Elektronik, Neukunden) | 30 T. | offiziell | [Profil 14000](https://ui.awin.com/merchant-profile/14000) | 1 | offen |
 | zooplus | Awin | 3 % erste drei Bestellungen, danach 1 % | 30 T. | offiziell | [Profil 11330](https://ui.awin.com/merchant-profile/11330) | 0 | offen |
 | Wunderwunsch | Awin | ungeprüft | 30 T. | offiziell | [Profil 128307](https://ui.awin.com/merchant-profile/128307) | 1 | offen |
-| Coffee Circle | Awin | ungeprüft | 60 T. | offiziell | [Profil 14018](https://ui.awin.com/merchant-profile/14018) | 5 | offen |
+| Coffee Circle | Awin | ungeprüft | 60 T. | offiziell | [Profil 14018](https://ui.awin.com/merchant-profile/14018) | 5 | zugelassen |
 | Back Market | Awin | ungeprüft | 30 T. | offiziell | [Profil 25209](https://ui.awin.com/merchant-profile/25209) | 3 | offen |
 | PALOPA | Awin | ungeprüft | ? | offiziell | [Profil 128497](https://ui.awin.com/merchant-profile/128497) | 0 | offen |
 | Kölle Zoo | Awin | ungeprüft | 30 T. | offiziell | [Profil 17093](https://ui.awin.com/merchant-profile/17093) | 4 | offen |
