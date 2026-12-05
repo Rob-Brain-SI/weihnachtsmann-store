@@ -83,7 +83,8 @@
       '<p class="pick-why">' + esc(p.whyGift) + '</p>' +
       '<p class="pick-price"><span class="price' + (known ? '' : ' price-see') + '">' + esc(txt) + '</span>' +
       (known && p.priceCheckedAt ? '<span class="price-note">inkl. MwSt., zzgl. Versand · geprüft am ' + esc(fmtDate(p.priceCheckedAt)) + '</span>' : '') + '</p>' +
-      '<div class="pick-actions"><a class="btn btn-red btn-small" href="' + esc(buy) + '" rel="sponsored nofollow noopener" target="_blank">Bei ' + esc(p.brand) + ' ansehen <span aria-hidden="true">↗</span></a>' +
+      '<div class="pick-actions"><a class="btn btn-red btn-small" href="' + esc(buy) + '" rel="sponsored nofollow noopener" target="_blank">Weiter zu ' + esc(p.brand) + ' <span aria-hidden="true">↗</span></a>' +
+      '<p class="buy-note">Kauf direkt bei ' + esc(p.brand) + '. Wir verkaufen nichts.</p>' +
       '<button type="button" class="btn btn-outline btn-small add-to-list" data-pid="' + esc(p.id) + '" data-name="' + esc(p.name) + '" data-brand="' + esc(p.brand) + '"' +
       ' data-price="' + (typeof p.priceEUR === 'number' ? p.priceEUR : '') + '" data-from="' + (typeof p.priceFromEUR === 'number' ? p.priceFromEUR : '') + '" data-href="' + esc(buy) + '">♥ Merken</button>' +
       '</div></div></li>';

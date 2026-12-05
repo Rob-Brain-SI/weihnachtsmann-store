@@ -9,8 +9,12 @@ const affordable = (max: number) => products
   .filter((p) => { const v = priceValue(p); return v != null && v <= max; })
   .sort((a, b) => Number(isAd(brandBySlug(b.brand))) - Number(isAd(brandBySlug(a.brand))) || (priceValue(a)! - priceValue(b)!))
   .slice(0, 4);
-const under25 = affordable(25);
-const under50 = affordable(50).filter((p) => !under25.some((x) => x.id === p.id)).slice(0, 4);
+const onlyAff = (list: typeof products) => {
+  const aff = list.filter((p) => isAd(brandBySlug(p.brand)));
+  return aff.length >= 4 ? aff : list;
+};
+const under25 = onlyAff(affordable(25));
+const under50 = onlyAff(affordable(50).filter((p) => !under25.some((x) => x.id === p.id))).slice(0, 4);
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: homeFaq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) };
 ---
 <Base title={`${site.name}: ${site.tagline}`} description={site.description} home schema={[faqSchema]} markdown="/index.md">
@@ -44,6 +48,18 @@ const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEn
         {under50.map((p) => <PickCard product={p} heading="h3" />)}
       </ul>
       <p><a class="btn btn-outline" href="/welten/geschenke-unter-50-euro/">Alle unter 50 Euro</a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap narrow">
+      <h2>So funktioniert's</h2>
+      <ol class="tips">
+        <li>Wir stellen Geschenkideen zusammen und schreiben dazu, warum sie passen.</li>
+        <li>Du klickst auf „Weiter zu …“ und landest im Shop der Marke.</li>
+        <li>Gekauft, bezahlt und verschickt wird nur dort. Wir verkaufen nichts.</li>
+        <li>Manche Links sind Werbelinks. Der Preis für dich bleibt gleich. <a href="/werbehinweis/">Werbehinweis</a></li>
+      </ol>
     </div>
   </section>
 

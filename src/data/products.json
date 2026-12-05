@@ -27,7 +27,8 @@
   "status": "geprueft",
   "what": "Ein Gutschein über einen frei wählbaren Betrag ab 20 Euro. Die beschenkte Person sucht sich ihr Erlebnis selbst aus.",
   "why": "Passt, wenn du weißt, dass jemand etwas erleben möchte, aber nicht was. Kommt laut Jochen Schweizer als PDF per E-Mail und gilt drei Jahre ab Ende des Kaufjahres.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "mydays-wertgutschein",
@@ -57,7 +58,8 @@
   "status": "geprueft",
   "what": "Ein Gutschein über einen frei wählbaren Betrag ab 20 Euro für Erlebnisse von Wellness bis Kurzreise.",
   "why": "Eine gute Wahl für gemeinsame Zeit. Kommt laut mydays als PDF per E-Mail zum Ausdrucken und gilt drei Jahre ab Ende des Kaufjahres.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "wunschgutschein",
@@ -86,7 +88,8 @@
   "what": "Ein Gutschein mit festem Wert von 15 bis 200 Euro, den die beschenkte Person bei einem Partnershop ihrer Wahl einlöst.",
   "why": "Die Notlösung, die nicht nach Notlösung aussieht: laut Anbieter sofort als PDF druckbar oder per E-Mail, drei Jahre gültig ab Ende des Kaufjahres.",
   "note": "Prüfe vor dem Kauf die Liste der Partnershops beim Anbieter. Sie kann sich ändern.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "tonies-toniebox-starterset",
@@ -111,7 +114,8 @@
   "status": "geprueft",
   "what": "Die Hörbox für Kinder zusammen mit ersten Hörfiguren, in verschiedenen Farben und Themen.",
   "why": "Kinder bedienen sie allein und ohne Bildschirm. Ein großes Geschenk, an dem sich Großeltern und Paten gut beteiligen können.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "haba-obstgarten",
@@ -134,7 +138,8 @@
   "age": null,
   "status": "entwurf",
   "what": "Ein Würfelspiel, bei dem alle zusammen gegen den Raben spielen und Obst von den Bäumen ernten.",
-  "why": "Ein Klassiker, bei dem niemand allein verliert. Gut als erstes Regelspiel für Kindergartenkinder."
+  "why": "Ein Klassiker, bei dem niemand allein verliert. Gut als erstes Regelspiel für Kindergartenkinder.",
+  "hidden": true
  },
  {
   "id": "haba-erster-obstgarten",
@@ -158,7 +163,8 @@
   "status": "geprueft",
   "what": "Ein Farbwürfelspiel für Kinder ab 2 Jahren, bei dem alle zusammen gegen den Raben spielen.",
   "why": "Ein Klassiker als erstes Brettspiel. Weil alle gemeinsam gewinnen oder verlieren, gibt es weniger Tränen.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "steiff-teddybaer",
@@ -185,7 +191,8 @@
   "status": "geprueft",
   "what": "Teddybären und Kuscheltiere der Marke mit dem Knopf im Ohr, vom Babyspielzeug bis zum Sammlerstück.",
   "why": "Ein Geschenk, das oft Jahrzehnte bleibt. Für Babys gibt es eigene, waschbare Linien, für Großeltern die Sammlerbären.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "wunderwunsch-personalisierte-weihnachtsgeschenke",
@@ -211,7 +218,8 @@
   "status": "geprueft",
   "what": "Geschenke mit Namen oder Gravur, viele davon für Kinder und Familien.",
   "why": "Ein Name macht aus einem schönen Ding ein eigenes. Rechne die Zeit für die Anfertigung ein.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "lebkuchen-schmidt-festtagstruhe",
@@ -238,7 +246,8 @@
   "status": "geprueft",
   "what": "Eine Geschenktruhe von Lebkuchen-Schmidt aus Nürnberg mit 13 Spezialitäten, darunter Lebkuchen und weiteres Weihnachtsgebäck.",
   "why": "Die Truhe wird in vielen Familien aufgehoben und gesammelt. Ein sicheres Geschenk für Oma und Opa.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "zotter-handgeschoepfte-schokolade",
@@ -267,7 +276,8 @@
   "status": "geprueft",
   "what": "Gefüllte Schokoladentafeln in vielen, teils ungewöhnlichen Sorten, von der Bohne bis zur Tafel im eigenen Haus hergestellt.",
   "why": "Klein, bezahlbar und nie langweilig. Einige Tafeln ergeben zusammen ein Geschenk, das man im Supermarkt nicht findet.",
-  "urlCheckedAt": "2026-11-11"
+  "urlCheckedAt": "2026-11-11",
+  "hidden": true
  },
  {
   "id": "ankerkraut-geschenkset",
@@ -294,7 +304,8 @@
   "status": "geprueft",
   "what": "Mehrere Gewürzmischungen im Korkenglas, als Set zu einem Thema wie Grillen, Pasta oder Frühstück.",
   "why": "Für alle, die gern grillen oder kochen und schon jedes Gerät haben. Gewürze werden immer verbraucht.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "coffee-circle-probierset",
@@ -316,7 +327,7 @@
    "nachhaltig"
   ],
   "art": "coffee",
-  "image": "/images/mood/kaffee.jpg",
+  "image": "/images/shops/coffee-circle-probierset.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -350,7 +361,8 @@
   "status": "geprueft",
   "what": "Im Trommelröster geröstete Kaffees, dazu Tee und Schokolade aus der eigenen Manufaktur.",
   "why": "Für Menschen, die Kaffee ernst nehmen. Kaffee und Schokolade lassen sich gut zu einem kleinen Paket kombinieren.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "zwilling-pro-kochmesser",
@@ -377,7 +389,8 @@
   "status": "geprueft",
   "what": "Kochmesser in mehreren Serien und Größen direkt vom Hersteller aus Solingen.",
   "why": "Ein gutes Messer benutzt man jeden Tag und jahrelang. Für alle, die gern kochen und noch mit stumpfen Klingen arbeiten.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "manufactum-geschenke",
@@ -405,7 +418,8 @@
   "status": "geprueft",
   "what": "Werkzeug, Küchenhelfer, Schreibwaren und Kleidung, ausgewählt nach Haltbarkeit und Reparierbarkeit.",
   "why": "Für Menschen, die lieber ein gutes Ding besitzen als fünf mittelmäßige. Vieles kommt aus kleinen Betrieben.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "avocadostore-geschenke",
@@ -431,7 +445,8 @@
   "age": null,
   "status": "entwurf",
   "what": "Ein Marktplatz, auf dem jede Marke ein Auswahlverfahren durchläuft und zu jedem Produkt die Nachhaltigkeitskriterien stehen.",
-  "why": "Wenn dir wichtig ist, woher ein Geschenk kommt, sparst du dir hier die eigene Recherche."
+  "why": "Wenn dir wichtig ist, woher ein Geschenk kommt, sparst du dir hier die eigene Recherche.",
+  "hidden": true
  },
  {
   "id": "die-stadtgaertner-anzuchtset",
@@ -458,7 +473,8 @@
   "status": "geprueft",
   "what": "Ein kleines Set mit Saatgut, Erde und Töpfchen, aus dem Kräuter, Blumen oder ein Bäumchen wachsen.",
   "why": "Ein Geschenk, das im Januar anfängt. Braucht keinen Garten, nur ein helles Fenster.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "sellpy-second-hand-mode",
@@ -484,7 +500,8 @@
   "age": null,
   "status": "entwurf",
   "what": "Gebrauchte Kleidung und Accessoires, einzeln geprüft und fotografiert.",
-  "why": "Für Einzelstücke, die es neu nicht mehr gibt. Am besten nach der Lieblingsmarke der Person suchen."
+  "why": "Für Einzelstücke, die es neu nicht mehr gibt. Am besten nach der Lieblingsmarke der Person suchen.",
+  "hidden": true
  },
  {
   "id": "momox-fashion-markenmode",
@@ -508,9 +525,10 @@
   "image": "/images/mood/secondhand.jpg",
   "instant": false,
   "age": null,
-  "status": "entwurf",
-  "what": "Geprüfte Kleidung bekannter Marken zum Gebrauchtpreis.",
-  "why": "So wird ein Stück einer teuren Marke bezahlbar. Auf den angegebenen Zustand achten."
+  "status": "geprueft",
+  "what": "Geprüfte Kleidung bekannter Marken zum Gebrauchtpreis, im Shop von momox fashion.",
+  "why": "Für ein Einzelstück, das es neu nicht mehr gibt. Einen festen Preis gibt es nicht, den siehst du beim jeweiligen Teil.",
+  "urlCheckedAt": "2026-12-05"
  },
  {
   "id": "medimops-gebrauchte-buecher",
@@ -537,7 +555,8 @@
   "age": null,
   "status": "entwurf",
   "what": "Gebrauchte Bücher, Filme und Spiele mit Zustandsangabe.",
-  "why": "Für den Stapel statt des einen Buchs: mehrere Bände einer Reihe oder alles von einer Lieblingsautorin."
+  "why": "Für den Stapel statt des einen Buchs: mehrere Bände einer Reihe oder alles von einer Lieblingsautorin.",
+  "hidden": true
  },
  {
   "id": "refurbed-smartphones",
@@ -565,7 +584,8 @@
   "status": "geprueft",
   "what": "Generalüberholte Smartphones vieler Marken. refurbed nennt mindestens 12 Monate Garantie.",
   "why": "Für Teenager oft das Wunschgeschenk. Refurbished schont das Budget und Ressourcen.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "back-market-kopfhoerer",
@@ -592,7 +612,8 @@
   "status": "geprueft",
   "what": "Generalüberholte Kopfhörer und Lautsprecher. Back Market nennt 12 Monate Garantie.",
   "why": "Markenkopfhörer sind neu teuer. Generalüberholt bekommst du oft das bessere Modell fürs gleiche Geld.",
-  "urlCheckedAt": "2026-11-11"
+  "urlCheckedAt": "2026-11-11",
+  "hidden": true
  },
  {
   "id": "rebuy-konsolen-und-games",
@@ -619,7 +640,8 @@
   "age": null,
   "status": "entwurf",
   "what": "Geprüfte gebrauchte Spielkonsolen, Controller und Spiele mit Garantie.",
-  "why": "Spiele verlieren nichts, wenn sie schon einmal gespielt wurden. Bei Spielen auf die Altersfreigabe achten."
+  "why": "Spiele verlieren nichts, wenn sie schon einmal gespielt wurden. Bei Spielen auf die Altersfreigabe achten.",
+  "hidden": true
  },
  {
   "id": "santaverde-gesichtspflege",
@@ -667,7 +689,7 @@
    "personalisiert"
   ],
   "art": "book",
-  "image": "/images/mood/buch.jpg",
+  "image": "/images/shops/personalnovel-roman.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -701,7 +723,8 @@
   "status": "geprueft",
   "what": "Eine Pralinenschachtel, deren Verpackung du mit einem Foto und einem Text gestaltest.",
   "why": "Persönlich, ohne viel Aufwand. Ein Enkelfoto auf der Schachtel macht aus Pralinen ein Geschenk für Oma.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "pets-deli-snacks",
@@ -724,7 +747,8 @@
   "age": null,
   "status": "entwurf",
   "what": "Snacks und Kauartikel für Hunde und Katzen.",
-  "why": "Das Tier packt mit aus. Vorher klären, ob es Unverträglichkeiten gibt."
+  "why": "Das Tier packt mit aus. Vorher klären, ob es Unverträglichkeiten gibt.",
+  "hidden": true
  },
  {
   "id": "holzkern-holzuhr",
@@ -750,7 +774,8 @@
   "status": "geprueft",
   "what": "Armbanduhren, bei denen Gehäuse oder Band aus Holz oder Stein bestehen. Jede Maserung ist anders.",
   "why": "Ein Schmuckstück, das auffällt, ohne laut zu sein. Jede Uhr sieht ein wenig anders aus.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "zotter-trinkschoko-kollektion-12",
@@ -777,7 +802,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-11",
   "what": "Zwölf Sorten Trinkschokolade von Zotter in einer Schachtel.",
-  "why": "Ein Wintergeschenk, das sich über viele Abende verteilt. Gut für alle, die es gern warm und süß mögen."
+  "why": "Ein Wintergeschenk, das sich über viele Abende verteilt. Gut für alle, die es gern warm und süß mögen.",
+  "hidden": true
  },
  {
   "id": "zotter-minis-kollektion-12",
@@ -805,7 +831,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-11",
   "what": "Zwölf kleine gefüllte Schokoladen von Zotter, jede in einer anderen Sorte.",
-  "why": "Zum Kennenlernen der Marke: Man probiert sich durch und findet dabei seine Lieblingssorte."
+  "why": "Zum Kennenlernen der Marke: Man probiert sich durch und findet dabei seine Lieblingssorte.",
+  "hidden": true
  },
  {
   "id": "zotter-02-alles-liebe",
@@ -832,7 +859,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-11",
   "what": "Ein kleines Schokoladen-Geschenkset von Zotter mit dem Gruß „Alles Liebe“.",
-  "why": "Eine Aufmerksamkeit für wenig Geld, die trotzdem nicht aus dem Supermarkt kommt."
+  "why": "Eine Aufmerksamkeit für wenig Geld, die trotzdem nicht aus dem Supermarkt kommt.",
+  "hidden": true
  },
  {
   "id": "ankerkraut-merry-spicemas-gewuerz-box",
@@ -860,7 +888,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine Geschenkbox mit Gewürzen von Ankerkraut im Weihnachtsdesign.",
-  "why": "Für Leute, die gern kochen: wird benutzt, statt im Regal zu stehen."
+  "why": "Für Leute, die gern kochen: wird benutzt, statt im Regal zu stehen.",
+  "hidden": true
  },
  {
   "id": "ankerkraut-herzhafte-xmas-geschenk-box",
@@ -887,7 +916,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine größere Geschenkbox mit herzhaften Gewürzmischungen von Ankerkraut.",
-  "why": "Passt zu allen, die im Winter schmoren, braten und am Wochenende lange in der Küche stehen."
+  "why": "Passt zu allen, die im Winter schmoren, braten und am Wochenende lange in der Küche stehen.",
+  "hidden": true
  },
  {
   "id": "ankerkraut-suesse-xmas-geschenk-box",
@@ -915,7 +945,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine Geschenkbox mit süßen Gewürzen von Ankerkraut für Gebäck, Getränke und Desserts.",
-  "why": "Für alle, die in der Adventszeit backen. Die Gewürze reichen weit über Weihnachten hinaus."
+  "why": "Für alle, die in der Adventszeit backen. Die Gewürze reichen weit über Weihnachten hinaus.",
+  "hidden": true
  },
  {
   "id": "coffee-circle-espresso-probierset",
@@ -936,7 +967,7 @@
    "genuss"
   ],
   "art": "coffee",
-  "image": "/images/mood/kaffee.jpg",
+  "image": "/images/shops/coffee-circle-espresso-probierset.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -964,7 +995,7 @@
    "kochen"
   ],
   "art": "coffee",
-  "image": "/images/mood/kaffee.jpg",
+  "image": "/images/shops/coffee-circle-aeropress-go.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -991,7 +1022,7 @@
    "genuss"
   ],
   "art": "coffee",
-  "image": "/images/mood/kaffee.jpg",
+  "image": "/images/shops/coffee-circle-filterkaffee-tasse.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -1019,7 +1050,7 @@
    "kochen"
   ],
   "art": "coffee",
-  "image": "/images/mood/kaffee.jpg",
+  "image": "/images/shops/coffee-circle-french-press-kaffee-set.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -1052,7 +1083,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Anzuchtset im Becher, aus dem ein Lebkuchenbaum wachsen soll.",
-  "why": "Ein Wichtelgeschenk mit Geschichte: Es kostet wenig und beschäftigt den Beschenkten bis ins Frühjahr."
+  "why": "Ein Wichtelgeschenk mit Geschichte: Es kostet wenig und beschäftigt den Beschenkten bis ins Frühjahr.",
+  "hidden": true
  },
  {
   "id": "die-stadtgaertner-weihnachtsbaum-aus-dem-becher",
@@ -1079,7 +1111,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Anzuchtset im Becher für einen eigenen Weihnachtsbaum. Der Name verrät, dass man Geduld braucht.",
-  "why": "Der Witz steckt in der Jahreszahl. Für Menschen mit Humor, Balkon und langem Atem."
+  "why": "Der Witz steckt in der Jahreszahl. Für Menschen mit Humor, Balkon und langem Atem.",
+  "hidden": true
  },
  {
   "id": "die-stadtgaertner-blumenmurmeln-weihnachtsdesign",
@@ -1104,7 +1137,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Zwölf weihnachtlich bedruckte Tütchen mit je fünf Blumenmurmeln.",
-  "why": "Ein Kauf, zwölf kleine Geschenke: für das ganze Team, die Nachbarn oder den Verein."
+  "why": "Ein Kauf, zwölf kleine Geschenke: für das ganze Team, die Nachbarn oder den Verein.",
+  "hidden": true
  },
  {
   "id": "santaverde-aloe-vera-duo",
@@ -1124,7 +1158,7 @@
    "wellness"
   ],
   "art": "bottle",
-  "image": "/images/mood/pflege.jpg",
+  "image": "/images/shops/santaverde-aloe-vera-duo.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -1151,7 +1185,7 @@
    "wellness"
   ],
   "art": "bottle",
-  "image": "/images/mood/pflege.jpg",
+  "image": "/images/shops/santaverde-hand-renewal-duo.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -1182,7 +1216,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Angelspiel für Kinder ab 2 Jahren.",
-  "why": "Fördert die Geschicklichkeit und kommt ohne Lesen und lange Regeln aus."
+  "why": "Fördert die Geschicklichkeit und kommt ohne Lesen und lange Regeln aus.",
+  "hidden": true
  },
  {
   "id": "haba-cars-meine-erste-rennbahn",
@@ -1207,7 +1242,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine erste Rennbahn für kleine Kinder mit zwei Autos.",
-  "why": "Ein Geschenk, an dem Geschwister gemeinsam spielen können."
+  "why": "Ein Geschenk, an dem Geschwister gemeinsam spielen können.",
+  "hidden": true
  },
  {
   "id": "haba-creative-play-3-in-1",
@@ -1231,7 +1267,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Spielmöbel, das Küche, Kaufladen und Werkstatt in einem ist.",
-  "why": "Das große Geschenk unter dem Baum: drei Rollenspiele auf der Fläche von einem."
+  "why": "Das große Geschenk unter dem Baum: drei Rollenspiele auf der Fläche von einem.",
+  "hidden": true
  },
  {
   "id": "tonies-in-der-weihnachtsbaeckerei",
@@ -1256,7 +1293,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine Hörfigur für die Toniebox mit Weihnachtsliedern von Rolf Zuckowski.",
-  "why": "Für Familien, die schon eine Toniebox haben: klein, bezahlbar und passend zur Jahreszeit."
+  "why": "Für Familien, die schon eine Toniebox haben: klein, bezahlbar und passend zur Jahreszeit.",
+  "hidden": true
  },
  {
   "id": "tonies-weihnachts-und-winterlieder",
@@ -1281,7 +1319,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine Hörfigur für die Toniebox mit Weihnachts- und Winterliedern der Lichterkinder.",
-  "why": "Ein Mitbringsel für Kinder mit Toniebox, das im Dezember täglich läuft."
+  "why": "Ein Mitbringsel für Kinder mit Toniebox, das im Dezember täglich läuft.",
+  "hidden": true
  },
  {
   "id": "steiff-charly-schlenker-teddybaer-30",
@@ -1306,7 +1345,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein weicher Teddybär von Steiff, 30 Zentimeter groß.",
-  "why": "Ein Teddy fürs Leben ist ein klassisches Geschenk von Großeltern und Paten."
+  "why": "Ein Teddy fürs Leben ist ein klassisches Geschenk von Großeltern und Paten.",
+  "hidden": true
  },
  {
   "id": "steiff-gilda-gans-greifling",
@@ -1330,7 +1370,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Greifling mit Rassel für Babys von Steiff.",
-  "why": "Ein kleines Geschenk zur ersten Weihnacht, das in die Babyhand passt."
+  "why": "Ein kleines Geschenk zur ersten Weihnacht, das in die Babyhand passt.",
+  "hidden": true
  },
  {
   "id": "steiff-my-first-steiff-hoppie-hase",
@@ -1354,7 +1395,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Kuschelhase aus der Reihe „My first Steiff“.",
-  "why": "Ein erstes Kuscheltier von einer Marke, die oft über Generationen weitergegeben wird."
+  "why": "Ein erstes Kuscheltier von einer Marke, die oft über Generationen weitergegeben wird.",
+  "hidden": true
  },
  {
   "id": "steiff-rudy-hund-weihnachten",
@@ -1379,7 +1421,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Plüschhund von Steiff in der Weihnachtsausführung.",
-  "why": "Für Kinder zum Kuscheln und für Erwachsene, die Steiff-Tiere sammeln."
+  "why": "Für Kinder zum Kuscheln und für Erwachsene, die Steiff-Tiere sammeln.",
+  "hidden": true
  },
  {
   "id": "zwilling-staub-cocotte-24-chocolate",
@@ -1406,7 +1449,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein runder Schmortopf aus Gusseisen mit 24 Zentimetern Durchmesser, verkauft im Shop von ZWILLING.",
-  "why": "Ein Topf für Schmorgerichte, Brot und Eintöpfe, der bei guter Pflege Jahrzehnte hält."
+  "why": "Ein Topf für Schmorgerichte, Brot und Eintöpfe, der bei guter Pflege Jahrzehnte hält.",
+  "hidden": true
  },
  {
   "id": "personalnovel-kinderbuch",
@@ -1459,7 +1503,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Glas Nuss-Nugat-Creme mit einem Etikett, das du selbst mit Namen gestaltest.",
-  "why": "Ein günstiges Geschenk mit Augenzwinkern für alle, die morgens zuerst zum Glas greifen."
+  "why": "Ein günstiges Geschenk mit Augenzwinkern für alle, die morgens zuerst zum Glas greifen.",
+  "hidden": true
  },
  {
   "id": "yoursurprise-schluesselanhaenger",
@@ -1487,7 +1532,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein rechteckiger Schlüsselanhänger, den du mit Foto oder Text gestalten lässt.",
-  "why": "Klein, persönlich und jeden Tag in der Hand. Gut als Beigabe zu einem größeren Geschenk."
+  "why": "Klein, persönlich und jeden Tag in der Hand. Gut als Beigabe zu einem größeren Geschenk.",
+  "hidden": true
  },
  {
   "id": "jochen-schweizer-geschenkbox-weihnachten-fuer-zwei",
@@ -1515,7 +1561,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine Geschenkbox von Jochen Schweizer für zwei Personen aus dem Weihnachtssortiment.",
-  "why": "Etwas zum Auspacken, hinter dem trotzdem gemeinsame Zeit steckt."
+  "why": "Etwas zum Auspacken, hinter dem trotzdem gemeinsame Zeit steckt.",
+  "hidden": true
  },
  {
   "id": "jochen-schweizer-fallschirm-tandemsprung",
@@ -1543,7 +1590,8 @@
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Gutschein für einen Fallschirmsprung im Tandem mit einem erfahrenen Springer.",
   "why": "Für Menschen, die schon alles haben, außer dieser Geschichte. Kläre vorher, ob der Wunsch wirklich besteht.",
-  "note": "Orte, Termine und Teilnahmebedingungen stehen bei Jochen Schweizer."
+  "note": "Orte, Termine und Teilnahmebedingungen stehen bei Jochen Schweizer.",
+  "hidden": true
  },
  {
   "id": "jochen-schweizer-drift-taxi-nuerburgring",
@@ -1571,7 +1619,8 @@
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Gutschein für eine Mitfahrt im Drift-Taxi am Nürburgring.",
   "why": "Für Autofans, die lieber mitfahren als zuschauen.",
-  "note": "Findet am Nürburgring statt. Anreise einplanen."
+  "note": "Findet am Nürburgring statt. Anreise einplanen.",
+  "hidden": true
  },
  {
   "id": "jochen-schweizer-iris-fotoshooting",
@@ -1600,7 +1649,8 @@
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Gutschein für ein Fotoshooting, bei dem die Iris des Auges groß fotografiert wird.",
   "why": "Ein ungewöhnliches Erlebnis für unter 50 Euro, das ein Bild für die Wand hinterlässt.",
-  "note": "Orte und Termine stehen bei Jochen Schweizer."
+  "note": "Orte und Termine stehen bei Jochen Schweizer.",
+  "hidden": true
  },
  {
   "id": "mydays-malkurs-paint-your-partner",
@@ -1628,7 +1678,8 @@
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Malkurs für zwei, bei dem ihr euch gegenseitig malt.",
   "why": "Ein Abend, über den man noch lange lacht, auch wenn das Bild es nicht an die Wand schafft.",
-  "note": "Orte und Termine stehen bei mydays."
+  "note": "Orte und Termine stehen bei mydays.",
+  "hidden": true
  },
  {
   "id": "manufactum-herrnhuter-stern-13cm",
@@ -1653,7 +1704,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein beleuchteter Weihnachtsstern mit 13 Zentimetern Durchmesser.",
-  "why": "Ein Stück Adventstradition, das jedes Jahr wieder aus dem Karton geholt wird."
+  "why": "Ein Stück Adventstradition, das jedes Jahr wieder aus dem Karton geholt wird.",
+  "hidden": true
  },
  {
   "id": "manufactum-zwitscherbox-birds",
@@ -1677,7 +1729,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine kleine Box für die Wand, die Vogelgezwitscher abspielt.",
-  "why": "Für Menschen, die angeblich nichts brauchen: Es überrascht und macht gute Laune."
+  "why": "Für Menschen, die angeblich nichts brauchen: Es überrascht und macht gute Laune.",
+  "hidden": true
  },
  {
   "id": "manufactum-hebelnussknacker-vollholz",
@@ -1701,7 +1754,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Nussknacker aus Holz mit Hebelmechanik.",
-  "why": "Ein Werkzeug für den Wohnzimmertisch, das zur Jahreszeit passt und lange hält."
+  "why": "Ein Werkzeug für den Wohnzimmertisch, das zur Jahreszeit passt und lange hält.",
+  "hidden": true
  },
  {
   "id": "manufactum-backgammonspiel-kirschbaumholz",
@@ -1728,7 +1782,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Backgammonspiel aus Kirschbaumholz.",
-  "why": "Ein Spiel für zwei, das schön genug ist, um offen liegen zu bleiben."
+  "why": "Ein Spiel für zwei, das schön genug ist, um offen liegen zu bleiben.",
+  "hidden": true
  },
  {
   "id": "manufactum-kaweco-sport-kolbenfueller",
@@ -1753,7 +1808,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein kompakter Füllfederhalter aus Aluminium mit Kolbenmechanik.",
-  "why": "Für Menschen, die noch mit der Hand schreiben: Notizbuch, Briefe, Tagebuch."
+  "why": "Für Menschen, die noch mit der Hand schreiben: Notizbuch, Briefe, Tagebuch.",
+  "hidden": true
  },
  {
   "id": "tipp-kick-superstar",
@@ -1834,7 +1890,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Loser Schwarztee mit Bergamotte, 100 Gramm.",
-  "why": "Ein Klassiker, mit dem man bei Teetrinkern selten danebenliegt. Gut als Beigabe zu einer schönen Tasse."
+  "why": "Ein Klassiker, mit dem man bei Teetrinkern selten danebenliegt. Gut als Beigabe zu einer schönen Tasse.",
+  "hidden": true
  },
  {
   "id": "teegschwendner-darjeeling-nr-9-first-flush",
@@ -1861,7 +1918,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Loser Darjeeling aus der ersten Pflückung des Jahres, 100 Gramm.",
-  "why": "Für Teetrinker, die es heller und feiner mögen als kräftigen Frühstückstee."
+  "why": "Für Teetrinker, die es heller und feiner mögen als kräftigen Frühstückstee.",
+  "hidden": true
  },
  {
   "id": "teegschwendner-weihnachtliche-teegeschenke",
@@ -1889,7 +1947,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Die Weihnachtsauswahl von TeeGschwendner: Tees, Sets und Zubehör zum Verschenken.",
-  "why": "Wenn du nicht weißt, welchen Tee jemand trinkt, findest du hier fertige Zusammenstellungen."
+  "why": "Wenn du nicht weißt, welchen Tee jemand trinkt, findest du hier fertige Zusammenstellungen.",
+  "hidden": true
  },
  {
   "id": "meinfoto-fotokalender",
@@ -1916,7 +1975,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Kalender für 2027 mit deinen eigenen Fotos.",
-  "why": "Für Oma und Opa oft das liebste Geschenk: zwölf Monate Enkelbilder an der Wand. Rechne Zeit für Gestaltung und Druck ein."
+  "why": "Für Oma und Opa oft das liebste Geschenk: zwölf Monate Enkelbilder an der Wand. Rechne Zeit für Gestaltung und Druck ein.",
+  "hidden": true
  },
  {
   "id": "meinfoto-kuscheldecke",
@@ -1943,7 +2003,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine Decke, die mit deinem eigenen Foto bedruckt wird.",
-  "why": "Persönlich und nützlich zugleich. Wähle ein Foto mit guter Auflösung, damit der Druck scharf wird."
+  "why": "Persönlich und nützlich zugleich. Wähle ein Foto mit guter Auflösung, damit der Druck scharf wird.",
+  "hidden": true
  },
  {
   "id": "refurbed-kopfhoerer",
@@ -1972,7 +2033,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Generalüberholte Kopfhörer vieler Marken. refurbed nennt mindestens 12 Monate Garantie.",
-  "why": "Gute Kopfhörer stehen auf vielen Wunschzetteln. Refurbished wird es bezahlbar."
+  "why": "Gute Kopfhörer stehen auf vielen Wunschzetteln. Refurbished wird es bezahlbar.",
+  "hidden": true
  },
  {
   "id": "refurbed-tablets",
@@ -2001,7 +2063,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Generalüberholte Tablets vieler Marken. refurbed nennt mindestens 12 Monate Garantie.",
-  "why": "Für Videoanrufe mit den Enkeln, zum Lesen oder für die Schule muss es kein Neugerät sein."
+  "why": "Für Videoanrufe mit den Enkeln, zum Lesen oder für die Schule muss es kein Neugerät sein.",
+  "hidden": true
  },
  {
   "id": "back-market-konsolen",
@@ -2029,7 +2092,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-11",
   "what": "Generalüberholte Spielkonsolen und Zubehör. Back Market nennt 12 Monate Garantie.",
-  "why": "Die Konsole vom Wunschzettel, ohne den Neupreis zu zahlen."
+  "why": "Die Konsole vom Wunschzettel, ohne den Neupreis zu zahlen.",
+  "hidden": true
  },
  {
   "id": "back-market-geschenkideen",
@@ -2059,7 +2123,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Die Geschenkauswahl von Back Market: generalüberholte Technik nach Anlass und Budget sortiert.",
-  "why": "Ein guter Startpunkt, wenn es Technik sein soll, du aber noch kein bestimmtes Gerät im Kopf hast."
+  "why": "Ein guter Startpunkt, wenn es Technik sein soll, du aber noch kein bestimmtes Gerät im Kopf hast.",
+  "hidden": true
  },
  {
   "id": "tractive-gps-tracker",
@@ -2084,7 +2149,8 @@
   "what": "Ein kleiner GPS-Tracker fürs Halsband, mit dem du dein Tier in der App findest. Für den Betrieb braucht es ein Abo.",
   "why": "Für Freigänger-Katzen und Hunde mit Jagdtrieb. Das Abo gehört zum Geschenk dazu, rechne es mit ein.",
   "urlCheckedAt": "2026-11-29",
-  "note": "Abo ist nicht im Gerätepreis enthalten (laut Tractive). Preis im Shop ansehen."
+  "note": "Abo ist nicht im Gerätepreis enthalten (laut Tractive). Preis im Shop ansehen.",
+  "hidden": true
  },
  {
   "id": "dogs-hundemarke-gravur",
@@ -2108,7 +2174,8 @@
   "status": "geprueft",
   "what": "Eine Hundemarke aus Acryl, die du im Konfigurator mit Motiv, Name und Telefonnummer gestaltest. Laut Hersteller wasserfest, kratzfest, klappert nicht und wird in Bayern von Hand graviert.",
   "why": "Klein, persönlich und nützlich, falls der Hund mal ausbüxt.",
-  "urlCheckedAt": "2026-11-29"
+  "urlCheckedAt": "2026-11-29",
+  "hidden": true
  },
  {
   "id": "lucybalu-plateau-kratzbaum",
@@ -2130,7 +2197,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Kratzbaum von LucyBalu, gestaltet wie ein Möbelstück.",
-  "why": "Das Prunkstück für Katzenhalter mit Sinn für Einrichtung: Die Katze bekommt ihren Thron, das Wohnzimmer bleibt schön."
+  "why": "Das Prunkstück für Katzenhalter mit Sinn für Einrichtung: Die Katze bekommt ihren Thron, das Wohnzimmer bleibt schön.",
+  "hidden": true
  },
  {
   "id": "lucybalu-scratchpad",
@@ -2152,7 +2220,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Kratzbrett von LucyBalu für Wand oder Boden.",
-  "why": "Rettet das Sofa und sieht dabei aus wie Deko."
+  "why": "Rettet das Sofa und sieht dabei aus wie Deko.",
+  "hidden": true
  },
  {
   "id": "lucybalu-catwalk",
@@ -2174,7 +2243,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Kratzstamm aus der Designserie von LucyBalu.",
-  "why": "Für Wohnungskatzen, die klettern und kratzen wollen, ohne dass ein Plüschturm im Raum steht."
+  "why": "Für Wohnungskatzen, die klettern und kratzen wollen, ohne dass ein Plüschturm im Raum steht.",
+  "hidden": true
  },
  {
   "id": "lucybalu-papercave",
@@ -2196,7 +2266,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine Katzenhöhle aus Pappe, an der die Katze auch kratzen kann.",
-  "why": "Katzen lieben Kartons. Das hier ist der Karton in schön."
+  "why": "Katzen lieben Kartons. Das hier ist der Karton in schön.",
+  "hidden": true
  },
  {
   "id": "cloud7-sleepy-deluxe-teddy",
@@ -2218,7 +2289,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Hundebett mit Teddystoff von Cloud7 aus Berlin.",
-  "why": "Ein Bett, in das man sich am liebsten selbst legen würde. Für Hunde, die zur Familie gehören."
+  "why": "Ein Bett, in das man sich am liebsten selbst legen würde. Für Hunde, die zur Familie gehören.",
+  "hidden": true
  },
  {
   "id": "cloud7-alaska-aktiv-camo",
@@ -2240,7 +2312,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Wintermantel für Hunde von Cloud7.",
-  "why": "Für kurzhaarige Hunde und Frostspaziergänge, mit Stil statt Funktionsjacke von der Stange."
+  "why": "Für kurzhaarige Hunde und Frostspaziergänge, mit Stil statt Funktionsjacke von der Stange.",
+  "hidden": true
  },
  {
   "id": "cloud7-brooklyn-hahnentritt",
@@ -2262,7 +2335,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Hundemantel im Hahnentrittmuster von Cloud7.",
-  "why": "Der Mantel für den Stadthund, der gern gesehen wird."
+  "why": "Der Mantel für den Stadthund, der gern gesehen wird.",
+  "hidden": true
  },
  {
   "id": "cloud7-dublin-regenmantel",
@@ -2284,7 +2358,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Regenmantel für Hunde von Cloud7.",
-  "why": "Weniger nasser Hund im Flur. Ein Geschenk, über das sich vor allem die Menschen freuen."
+  "why": "Weniger nasser Hund im Flur. Ein Geschenk, über das sich vor allem die Menschen freuen.",
+  "hidden": true
  },
  {
   "id": "knuffelwuff-hundebett-leano",
@@ -2306,7 +2381,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein orthopädisches Hundebett aus Velours von Knuffelwuff.",
-  "why": "Für ältere oder große Hunde, deren Gelenke ein festes Polster brauchen."
+  "why": "Für ältere oder große Hunde, deren Gelenke ein festes Polster brauchen.",
+  "hidden": true
  },
  {
   "id": "knuffelwuff-schlafsack-cord",
@@ -2328,7 +2404,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Schlafsack für kleine Hunde zum Hineinkuscheln.",
-  "why": "Für Frostbeulen und Hunde, die sich gern unter der Decke verstecken."
+  "why": "Für Frostbeulen und Hunde, die sich gern unter der Decke verstecken.",
+  "hidden": true
  },
  {
   "id": "emmy-pepe-tauleinen-halsbaender",
@@ -2350,7 +2427,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Halsbänder und Leinen aus Tau, teils mit Perlen, von Emmy & Pepe aus der Nähe von Regensburg.",
-  "why": "Laut Emmy & Pepe komplett von Hand in der eigenen Werkstatt gefertigt. Ein Schmuckstück für den Hund."
+  "why": "Laut Emmy & Pepe komplett von Hand in der eigenen Werkstatt gefertigt. Ein Schmuckstück für den Hund.",
+  "hidden": true
  },
  {
   "id": "emmy-pepe-konfigurator",
@@ -2374,7 +2452,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Leinen und Halsbänder aus Biothane, die du online nach Farbe und Länge zusammenstellst.",
-  "why": "Ein Einzelstück für den eigenen Hund. Rechne Zeit für die Anfertigung ein."
+  "why": "Ein Einzelstück für den eigenen Hund. Rechne Zeit für die Anfertigung ein.",
+  "hidden": true
  },
  {
   "id": "santaverde-intensive-hand-nourishing-duo",
@@ -2394,7 +2473,7 @@
    "wellness"
   ],
   "art": "bottle",
-  "image": "/images/mood/pflege.jpg",
+  "image": "/images/shops/santaverde-intensive-hand-nourishing-duo.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -2421,7 +2500,7 @@
    "wellness"
   ],
   "art": "bottle",
-  "image": "/images/mood/pflege.jpg",
+  "image": "/images/shops/santaverde-nourishing-duo.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -2447,7 +2526,7 @@
    "wellness"
   ],
   "art": "bottle",
-  "image": "/images/mood/pflege.jpg",
+  "image": "/images/shops/santaverde-age-protect-duo.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -2476,7 +2555,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein tiefgekühltes, fertig gemischtes BARF-Menü mit Huhn, Innereien, Obst, Gemüse, Leinöl und Kräutern. Es gibt Packungen ab 250 g, außerdem 500 g und 1 kg.",
-  "why": "Passt, wenn du rohe Fütterung schenken willst, ohne dass jemand alles selbst abwiegen muss. Achtung: Der Shop versendet Tiefkühlware erst ab einer Mindestbestellmenge von 4 kg. Preis ab 2,29 € für 250 g, im Shop geprüft am 29. November 2026."
+  "why": "Passt, wenn du rohe Fütterung schenken willst, ohne dass jemand alles selbst abwiegen muss. Achtung: Der Shop versendet Tiefkühlware erst ab einer Mindestbestellmenge von 4 kg. Preis ab 2,29 € für 250 g, im Shop geprüft am 29. November 2026.",
+  "hidden": true
  },
  {
   "id": "haustierkost-barf-komfort-plus-rind",
@@ -2498,7 +2578,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein tiefgekühltes Fertig-BARF mit Rindfleisch, grünem Pansen, Innereien, Obst, Gemüse, Leinöl und Kräutern. Verschiedene Packungsgrößen ab 250 g.",
-  "why": "Die Rind-Variante zum fertigen BARF-Menü, wenn der Hund Rind gewohnt ist. Tiefkühlversand erst ab 4 kg. Am 29. November 2026 war bei den Packungen ein Vergleichspreis zu sehen, deshalb nennen wir hier keinen Preis."
+  "why": "Die Rind-Variante zum fertigen BARF-Menü, wenn der Hund Rind gewohnt ist. Tiefkühlversand erst ab 4 kg. Am 29. November 2026 war bei den Packungen ein Vergleichspreis zu sehen, deshalb nennen wir hier keinen Preis.",
+  "hidden": true
  },
  {
   "id": "haustierkost-rinderpansen-gruen",
@@ -2520,7 +2601,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Grünes Rinderpansen als tiefgekühltes Einzelfuttermittel in der 500-g-Packung, als Baustein für eine rohe Ration.",
-  "why": "Ein klassisches BARF-Stück, das sich gut mit Muskelfleisch kombinieren lässt. Auch hier gilt die Mindestmenge von 4 kg für den Tiefkühlversand. Im Shop war am 29. November 2026 ein Vergleichspreis angegeben, deshalb steht hier kein Preis."
+  "why": "Ein klassisches BARF-Stück, das sich gut mit Muskelfleisch kombinieren lässt. Auch hier gilt die Mindestmenge von 4 kg für den Tiefkühlversand. Im Shop war am 29. November 2026 ein Vergleichspreis angegeben, deshalb steht hier kein Preis.",
+  "hidden": true
  },
  {
   "id": "haustierkost-rindermuskelfleisch-extra",
@@ -2542,7 +2624,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Tiefgekühltes Rindermuskelfleisch als Einzelfuttermittel für Hunde und Katzen. Im Shop gibt es unter anderem 250 g und 500 g.",
-  "why": "Die Fleischbasis für selbst zusammengestellte rohe Rationen. Wieder Tiefkühlversand ab 4 kg. Am 29. November 2026 war ein Vergleichspreis zu sehen, deshalb nennen wir keinen Preis."
+  "why": "Die Fleischbasis für selbst zusammengestellte rohe Rationen. Wieder Tiefkühlversand ab 4 kg. Am 29. November 2026 war ein Vergleichspreis zu sehen, deshalb nennen wir keinen Preis.",
+  "hidden": true
  },
  {
   "id": "lucky-pets-barf-pulver",
@@ -2564,7 +2647,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-12-05",
   "what": "Eine 1-kg-Dose Ergänzungspulver zum Einstreuen ins rohe Fleisch. Laut Zutatenliste mit Hefe, Algenkalk und Seealgenmehl, hergestellt in Deutschland.",
-  "why": "Ein praktisches Mitbringsel, wenn jemand BARF selbst zusammenstellt und eine fertige Mineralergänzung schenken möchte. Am 29. November 2026 war die Einzeldose im Shop als Aktionspreis gekennzeichnet, deshalb nennen wir hier keinen Preis."
+  "why": "Ein praktisches Mitbringsel, wenn jemand BARF selbst zusammenstellt und eine fertige Mineralergänzung schenken möchte. Am 29. November 2026 war die Einzeldose im Shop als Aktionspreis gekennzeichnet, deshalb nennen wir hier keinen Preis.",
+  "hidden": true
  },
  {
   "id": "lucky-pets-magenpulver",
@@ -2586,7 +2670,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-12-05",
   "what": "Ein 275-g-Ergänzungspulver zum Untermischen ins Futter. Der Shop nennt unter anderem Möhrenmehl, Ulmenrinde, Wermut, Enzianwurzel und Bentonit.",
-  "why": "Eher etwas für Halter, die mit dem Magen ihres Hundes schon Erfahrungen gesammelt haben – und die vorher im Zweifel den Tierarzt fragen. Am 29. November 2026 war eine Aktionskennzeichnung zu sehen, deshalb steht hier kein Preis."
+  "why": "Eher etwas für Halter, die mit dem Magen ihres Hundes schon Erfahrungen gesammelt haben – und die vorher im Zweifel den Tierarzt fragen. Am 29. November 2026 war eine Aktionskennzeichnung zu sehen, deshalb steht hier kein Preis.",
+  "hidden": true
  },
  {
   "id": "lucky-pets-gelenktabletten",
@@ -2608,7 +2693,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-12-05",
   "what": "Ergänzungstabletten aus Deutschland in zwei Dosengrößen (150 g und 300 g). Die Rezeptur führt unter anderem Grünlippmuschel, Glucosamin, Chondroitin und MSM auf.",
-  "why": "Ein mögliches Geschenk, wenn der Hund älter wird oder viel bewegt wird. Ob es zum Tier passt, klärt ihr am besten mit dem Tierarzt. Am 29. November 2026 war eine Aktionskennzeichnung zu sehen, deshalb nennen wir keinen Preis."
+  "why": "Ein mögliches Geschenk, wenn der Hund älter wird oder viel bewegt wird. Ob es zum Tier passt, klärt ihr am besten mit dem Tierarzt. Am 29. November 2026 war eine Aktionskennzeichnung zu sehen, deshalb nennen wir keinen Preis.",
+  "hidden": true
  },
  {
   "id": "lucky-pets-zahnpflege-pulver",
@@ -2630,7 +2716,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-12-05",
   "what": "Ein 250-g-Pulver zum Untermischen ins Futter, ohne Zähneputzen. Laut Shop mit Petersilie, Apfeltrester, Süßholzwurzel, Pfefferminze, Thymian, Chlorella und Kieselgur.",
-  "why": "Eine einfache Ergänzung zur Zahnpflege im Alltag, kein Ersatz für den Tierarzt. Den aktuellen Preis siehst du im Shop; am 29. November 2026 war bei Lucky Pets eine Aktionskennzeichnung zu sehen."
+  "why": "Eine einfache Ergänzung zur Zahnpflege im Alltag, kein Ersatz für den Tierarzt. Den aktuellen Preis siehst du im Shop; am 29. November 2026 war bei Lucky Pets eine Aktionskennzeichnung zu sehen.",
+  "hidden": true
  },
  {
   "id": "terra-canis-classic-kennenlernpaket-m",
@@ -2652,7 +2739,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Probierpaket mit mehreren 400-g-Dosen der Classic-Linie: Nassmenüs aus der eigenen Produktion bei München, mit einem geringen Anteil glutenfreien Getreides, frischem Fleisch, Gemüse, Obst und Kräutern.",
-  "why": "Gut, wenn jemand Terra Canis erst einmal in mehreren Sorten testen möchte, bevor ein Vorrat bestellt wird. Am 29. November 2026 war das Paket im Shop rabattiert, deshalb nennen wir hier keinen Preis."
+  "why": "Gut, wenn jemand Terra Canis erst einmal in mehreren Sorten testen möchte, bevor ein Vorrat bestellt wird. Am 29. November 2026 war das Paket im Shop rabattiert, deshalb nennen wir hier keinen Preis.",
+  "hidden": true
  },
  {
   "id": "terra-canis-getreidefrei-kennenlernpaket-m",
@@ -2674,7 +2762,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Probierpaket mit mehreren 400-g-Dosen der getreidefreien Linie. Die Menüs kommen aus der Produktion bei München und kombinieren Fleisch und Innereien mit Gemüse, Obst und Kräutern, ohne Getreide in der Rezeptur.",
-  "why": "Die Alternative zum Classic-Paket, wenn der Hund getreidefrei gefüttert werden soll. Am 29. November 2026 war ein Aktionspreis zu sehen, deshalb steht hier kein Preis."
+  "why": "Die Alternative zum Classic-Paket, wenn der Hund getreidefrei gefüttert werden soll. Am 29. November 2026 war ein Aktionspreis zu sehen, deshalb steht hier kein Preis.",
+  "hidden": true
  },
  {
   "id": "terra-canis-kaudose",
@@ -2696,7 +2785,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein robustes Kauspielzeug in Dosenform aus Naturkautschuk, mit Hohlraum für Futter oder Snacks. Der Shop nennt 67 mm Durchmesser, 99 mm Länge und 175 g; gedacht für mittelgroße und große Hunde, nur unter Aufsicht.",
-  "why": "Ein kleines, nicht essbares Geschenk, das zum Beschäftigen und Füttern taugt. Preis 5,90 €, im Shop geprüft am 29. November 2026, ohne sichtbaren Streichpreis am Artikel selbst."
+  "why": "Ein kleines, nicht essbares Geschenk, das zum Beschäftigen und Füttern taugt. Preis 5,90 €, im Shop geprüft am 29. November 2026, ohne sichtbaren Streichpreis am Artikel selbst.",
+  "hidden": true
  },
  {
   "id": "terra-canis-wintermaerchen-ente",
@@ -2718,7 +2808,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein getreidefreies Wintermenü als Ergänzungsfuttermittel, limitierte Ausgabe 2026: Ente mit Kartoffel, Apfel und Rotkohl, gekocht in der Produktion bei München. Der Shop empfiehlt es nur ab und zu statt eines Alleinfutters.",
-  "why": "Ein festliches Nassmenü, wenn der Hund schon Terra Canis mag und du etwas Saisonales in den Napf legen willst. Den Preis prüfst du im Shop, weil am 29. November 2026 Aktionspreise im Sortiment standen."
+  "why": "Ein festliches Nassmenü, wenn der Hund schon Terra Canis mag und du etwas Saisonales in den Napf legen willst. Den Preis prüfst du im Shop, weil am 29. November 2026 Aktionspreise im Sortiment standen.",
+  "hidden": true
  },
  {
   "id": "alsa-nature-weihnachts-schlemmerpaket",
@@ -2740,7 +2831,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein festliches Paket mit alsa-nature-Futter und Snacks für den Hund in der Vorweihnachtszeit, direkt im Shop von alsa-hundewelt.",
-  "why": "Wenn du nicht nur eine einzelne Dose, sondern ein fertig zusammengestelltes Weihnachtspaket schenken willst. Preis 29,90 €, im Shop geprüft am 29. November 2026, ohne abweichenden Streichpreis am Artikel."
+  "why": "Wenn du nicht nur eine einzelne Dose, sondern ein fertig zusammengestelltes Weihnachtspaket schenken willst. Preis 29,90 €, im Shop geprüft am 29. November 2026, ohne abweichenden Streichpreis am Artikel.",
+  "hidden": true
  },
  {
   "id": "alsa-nature-xmas-dosen-menue-mix",
@@ -2762,7 +2854,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Mix aus mehreren festlichen Nassfutter-Dosen der alsa-nature-XMAS-Linie, zum Ausprobieren verschiedener Sorten.",
-  "why": "Kleiner als das Schlemmerpaket und damit ein überschaubares Geschenk für den Napf. Preis 16,95 €, geprüft am 29. November 2026."
+  "why": "Kleiner als das Schlemmerpaket und damit ein überschaubares Geschenk für den Napf. Preis 16,95 €, geprüft am 29. November 2026.",
+  "hidden": true
  },
  {
   "id": "alsa-nature-festtags-selection",
@@ -2784,7 +2877,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Eine kleinere Festtagsauswahl von alsa-nature, geeignet als Beilage zum Weihnachtsessen des Hundes oder als kleines Paket.",
-  "why": "Gut, wenn du unter 10 Euro bleiben und trotzdem etwas Saisonales schenken willst. Preis 9,95 €, geprüft am 29. November 2026."
+  "why": "Gut, wenn du unter 10 Euro bleiben und trotzdem etwas Saisonales schenken willst. Preis 9,95 €, geprüft am 29. November 2026.",
+  "hidden": true
  },
  {
   "id": "alsa-nature-rinder-ofenkruste",
@@ -2806,7 +2900,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Ein Kausnack aus Rind, als Ofenkruste von alsa-nature, zum langsamen Kauen.",
-  "why": "Ein schlichtes, nicht saisongebundenes Mitbringsel für zwischendurch. Preis 5,95 €, geprüft am 29. November 2026."
+  "why": "Ein schlichtes, nicht saisongebundenes Mitbringsel für zwischendurch. Preis 5,95 €, geprüft am 29. November 2026.",
+  "hidden": true
  },
  {
   "id": "fressnapf-nutriment-frischemenue-probierpaket",
@@ -2822,7 +2917,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/fressnapf-nutriment-frischemenue-probierpaket.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -2844,7 +2939,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/fressnapf-real-nature-wilderness-pure-chicken.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -2866,7 +2961,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/fressnapf-premiere-fish-kauknochen.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -2888,7 +2983,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/fressnapf-multifit-native-huehnerbrustfilets.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -2916,7 +3011,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Natürliche Kauknochen vom Pferd der Marke Lottis Häppchen, 100 g, im Shop von Kölle Zoo.",
-  "why": "Pferd ist für viele Hunde eine etwas andere Proteinquelle als Rind oder Huhn. Preis 8,99 €, aus der Produktseite gelesen am 29. November 2026."
+  "why": "Pferd ist für viele Hunde eine etwas andere Proteinquelle als Rind oder Huhn. Preis 8,99 €, aus der Produktseite gelesen am 29. November 2026.",
+  "hidden": true
  },
  {
   "id": "koelle-zoo-lottis-ochsenziemer",
@@ -2938,7 +3034,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Fünf Ochsenziemer à 12 cm von Lottis Häppchen, ein klassischer harter Kausnack aus Rind.",
-  "why": "Zum längeren Beschäftigen, gut als kleines Paket. Preis 14,99 €, geprüft am 29. November 2026."
+  "why": "Zum längeren Beschäftigen, gut als kleines Paket. Preis 14,99 €, geprüft am 29. November 2026.",
+  "hidden": true
  },
  {
   "id": "koelle-zoo-lottis-pferdewuerfel",
@@ -2960,7 +3057,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Getrocknete Pferdewürfel als Natur-Kausnack, 250 g, von Lottis Häppchen bei Kölle Zoo.",
-  "why": "Zum Portionsweise-Geben oder als Belohnung auf dem Spaziergang. Preis 17,99 €, geprüft am 29. November 2026."
+  "why": "Zum Portionsweise-Geben oder als Belohnung auf dem Spaziergang. Preis 17,99 €, geprüft am 29. November 2026.",
+  "hidden": true
  },
  {
   "id": "koelle-zoo-lottis-entenbrust",
@@ -2982,7 +3080,8 @@
   "status": "geprueft",
   "urlCheckedAt": "2026-11-29",
   "what": "Getrocknete Entenbrust als Natur-Kausnack, 250 g, von Lottis Häppchen bei Kölle Zoo.",
-  "why": "Ente als Alternative, wenn Rind oder Huhn nicht in Frage kommen. Preis 14,99 €, geprüft am 29. November 2026."
+  "why": "Ente als Alternative, wenn Rind oder Huhn nicht in Frage kommen. Preis 14,99 €, geprüft am 29. November 2026.",
+  "hidden": true
  },
  {
   "id": "herb-st-barth-watch",
@@ -3000,7 +3099,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-st-barth-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3024,7 +3123,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-ibiza-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3048,7 +3147,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-st-tropez-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3072,7 +3171,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-dubai-marina-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3096,7 +3195,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-st-barth-stainless-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3120,7 +3219,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-ibiza-stainless-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3144,7 +3243,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-st-tropez-stainless-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3168,7 +3267,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-dubai-marina-stainless-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3192,7 +3291,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-ascona-turquoise-black-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3216,7 +3315,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-ascona-turquoise-white-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3240,7 +3339,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-ascona-white-black-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3264,7 +3363,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-ascona-white-black-steel-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3288,7 +3387,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-ascona-turquoise-white-steel-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3312,7 +3411,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/uhr.jpg",
+  "image": "/images/shops/herb-ascona-turquoise-black-steel-watch.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3336,7 +3435,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-cognac.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3360,7 +3459,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-black.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3384,7 +3483,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-petrol.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3408,7 +3507,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-black-coffee.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3432,7 +3531,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-lavender.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3456,7 +3555,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-butter-yellow.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3480,7 +3579,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-dusty-blue.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3504,7 +3603,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-mint.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3528,7 +3627,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-etoupe.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3552,7 +3651,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-business-bag-ivory.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3576,7 +3675,7 @@
   ],
   "interests": [],
   "art": "hanger",
-  "image": "/images/mood/tasche.jpg",
+  "image": "/images/shops/herb-washbag.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3600,7 +3699,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-ibiza-focus-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3624,7 +3723,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-st-tropez-aura-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3648,7 +3747,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-ascona-instinct-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3672,7 +3771,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-ascona-momentum-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3696,7 +3795,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-ascona-passion-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3720,7 +3819,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-ibiza-vision-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3744,7 +3843,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-ibiza-hustle-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3768,7 +3867,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-st-tropez-spirit-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3792,7 +3891,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-st-tropez-patience-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3816,7 +3915,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-stainless-steel-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3840,7 +3939,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-stainless-steel-rosegold-bracelet.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3864,7 +3963,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-lincoln-chrome-flow-sunglasses.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3888,7 +3987,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-lincoln-amethyst-fade.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3912,7 +4011,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-lincoln-shadow-ash.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3936,7 +4035,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-lincoln-arctic-glow.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3960,7 +4059,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-lincoln-aurora-shine.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -3984,7 +4083,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-lincoln-midnight-core.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4008,7 +4107,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-trenton-silent-steel.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4032,7 +4131,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-trenton-tobacco-glow.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4056,7 +4155,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-trenton-ice-breeze.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4080,7 +4179,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/brille.jpg",
+  "image": "/images/shops/herb-glasses-case.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4104,7 +4203,7 @@
   ],
   "interests": [],
   "art": "bottle",
-  "image": "/images/mood/duft.jpg",
+  "image": "/images/shops/herb-elan-blanc.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4128,7 +4227,7 @@
   ],
   "interests": [],
   "art": "bottle",
-  "image": "/images/mood/duft-spiegel.jpg",
+  "image": "/images/shops/herb-moda-noir.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4152,7 +4251,7 @@
   ],
   "interests": [],
   "art": "bottle",
-  "image": "/images/mood/duft.jpg",
+  "image": "/images/shops/herb-parfum-tester-set.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4176,7 +4275,7 @@
   ],
   "interests": [],
   "art": "box",
-  "image": "/images/mood/uhrenbox.jpg",
+  "image": "/images/shops/herb-watchbox.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4200,7 +4299,7 @@
   ],
   "interests": [],
   "art": "box",
-  "image": "/images/mood/uhrenbox.jpg",
+  "image": "/images/shops/herb-watch-case.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4224,7 +4323,7 @@
   ],
   "interests": [],
   "art": "box",
-  "image": "/images/mood/uhrenbox.jpg",
+  "image": "/images/shops/herb-watch-jewellery-case.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4248,7 +4347,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-silicon-strap-black.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4272,7 +4371,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-silicon-strap-orange.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4296,7 +4395,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-silicon-strap-yellow.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4320,7 +4419,7 @@
   ],
   "interests": [],
   "art": "watch",
-  "image": "/images/mood/armband.jpg",
+  "image": "/images/shops/herb-silicon-strap-marine.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4344,7 +4443,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/herb-airwheel-black.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4368,7 +4467,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/herb-airwheel-silver.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4392,7 +4491,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/herb-airwheel-pink.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4416,7 +4515,7 @@
   ],
   "interests": [],
   "art": "coffee",
-  "image": "/images/mood/kaffee.jpg",
+  "image": "/images/shops/herb-irisgo-cup.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4440,7 +4539,7 @@
   ],
   "interests": [],
   "art": "phone",
-  "image": "/images/mood/technik.jpg",
+  "image": "/images/shops/herb-phone-executive.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4462,7 +4561,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/bellerei-y-hundegeschirr.webp",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4485,7 +4584,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/bellerei-geschirr-schleppleine-set.webp",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4507,7 +4606,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/bellerei-hundeleine-3m.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4529,7 +4628,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/bellerei-schleppleine-5m.webp",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4551,7 +4650,7 @@
   ],
   "interests": [],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/bellerei-zugstopp-halsband.webp",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4662,7 +4761,7 @@
   ],
   "interests": [],
   "art": "tool",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/rockbros-fahrradgriffe.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4686,7 +4785,7 @@
   ],
   "interests": [],
   "art": "tool",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/rockbros-mini-ratschenwerkzeug.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4709,7 +4808,7 @@
   ],
   "interests": [],
   "art": "tool",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/rockbros-kettennieter.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4733,7 +4832,7 @@
   ],
   "interests": [],
   "art": "gift",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/rockbros-fleece-gesichtsmaske.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4759,7 +4858,7 @@
    "kochen"
   ],
   "art": "knife",
-  "image": "/images/mood/kueche.jpg",
+  "image": "/images/shops/lunzo-keramikmesserset.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4785,7 +4884,7 @@
    "kochen"
   ],
   "art": "tool",
-  "image": "/images/mood/kueche.jpg",
+  "image": "/images/shops/lunzo-thermos-lunchboxen.png",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4811,7 +4910,7 @@
    "genuss"
   ],
   "art": "tool",
-  "image": "/images/mood/kueche.jpg",
+  "image": "/images/shops/lunzo-druck-weinoeffner.jpg",
   "instant": false,
   "age": null,
   "status": "geprueft",
@@ -4835,7 +4934,7 @@
    "sofort"
   ],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/pfotenklee-gutschein-25.jpg",
   "instant": true,
   "age": null,
   "status": "geprueft",
@@ -4859,7 +4958,7 @@
    "sofort"
   ],
   "art": "paw",
-  "image": "/images/mood/hund.jpg",
+  "image": "/images/shops/pfotenklee-gutschein-50.jpg",
   "instant": true,
   "age": null,
   "status": "geprueft",
@@ -4885,7 +4984,7 @@
    "sofort"
   ],
   "art": "phone",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/simbye-esim-deutschland.jpg",
   "instant": true,
   "age": null,
   "status": "geprueft",
@@ -4910,12 +5009,492 @@
    "sofort"
   ],
   "art": "phone",
-  "image": "/images/mood/reise.jpg",
+  "image": "/images/shops/simbye-esim-europa.jpg",
   "instant": true,
   "age": null,
   "status": "geprueft",
   "what": "Digitale SIM von Simbye für Europa. Das günstigste Paket auf der Seite ist unbegrenztes Datenvolumen für 7 Tage.",
   "why": "Für eine Reise über die Grenze, wenn das Heimatnetz teuer wird. Längere Pakete kosten mehr.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-fahrradklingel",
+  "brand": "rockbros",
+  "name": "Fahrradklingel, 90 dB",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/fahrradklingel-90db-retro-design",
+  "price": 23.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "teenager",
+   "kinder"
+  ],
+  "interests": [],
+  "art": "gift",
+  "image": "/images/shops/rockbros-fahrradklingel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Fahrradklingel von ROCKBROS. Der Shop nennt 90 dB und ein Retro-Design.",
+  "why": "Ein kleines, nützliches Stück für den Stadtverkehr, wenn die alte Klingel fehlt.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-kabelschloss",
+  "brand": "rockbros",
+  "name": "Fahrrad-Kabelschloss mit Zahlencode",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/fahrrad-kabelschloss-mit-zahlenkombination-und-ersatzschluessel",
+  "price": 23.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "teenager"
+  ],
+  "interests": [],
+  "art": "tool",
+  "image": "/images/shops/rockbros-kabelschloss.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Kabelschloss von ROCKBROS mit Zahlenkombination und Ersatzschlüssel.",
+  "why": "Für jemanden, der das Rad in der Stadt abstellt und kein schweres Bügelschloss mitschleppen will.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-freizeithelm",
+  "brand": "rockbros",
+  "name": "Stadt-Freizeithelm Breton",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/rockbros-stadt-freizeithelm-breton",
+  "price": 57.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "teenager"
+  ],
+  "interests": [],
+  "art": "gift",
+  "image": "/images/shops/rockbros-freizeithelm.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Fahrradhelm von ROCKBROS, im Shop als Stadt-Freizeithelm Breton geführt.",
+  "why": "Für den Alltag auf dem Rad, wenn noch kein Helm da ist, der gerne getragen wird.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-gepaecktraegertasche",
+  "brand": "rockbros",
+  "name": "Wasserdichte Gepäckträgertasche",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/road-to-sky-gepacktragertasche-wasserdicht-fahrradtasche-fur-gepacktrager",
+  "price": 86,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner"
+  ],
+  "interests": [],
+  "art": "gift",
+  "image": "/images/shops/rockbros-gepaecktraegertasche.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Tasche von ROCKBROS für den Gepäckträger. Der Shop beschreibt sie als wasserdicht.",
+  "why": "Für den Einkauf oder die Pendelstrecke, wenn ein Rucksack auf dem Rücken stört.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-carbon-sattel",
+  "brand": "rockbros",
+  "name": "Carbon-Fahrradsattel, 3D-gedruckt",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/3d-gedruckter-carbon-fahrradsattel",
+  "price": 149.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "partner",
+   "papa"
+  ],
+  "interests": [],
+  "art": "gift",
+  "image": "/images/shops/rockbros-carbon-sattel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Fahrradsattel von ROCKBROS. Der Shop nennt Carbon und 3D-Druck.",
+  "why": "Ein größeres Stück für jemanden, der viel sitzt und den alten Sattel satt hat.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "rockbros-bikepacking-system",
+  "brand": "rockbros",
+  "name": "Wasserdichtes Bikepacking-System",
+  "kind": "produkt",
+  "url": "https://rockbrosbike.de/products/all-in-one-wasserdichtes-bikepacking-system",
+  "price": 189.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "partner",
+   "papa"
+  ],
+  "interests": [],
+  "art": "gift",
+  "image": "/images/shops/rockbros-bikepacking-system.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Komplettes Taschensystem von ROCKBROS fürs Fahrrad. Der Shop beschreibt es als wasserdicht.",
+  "why": "Für eine mehrtägige Tour, wenn Gepäck nicht in den Rucksack soll.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "santaverde-skin-detox-pinsel",
+  "brand": "santaverde",
+  "name": "Skin Detox Pinsel",
+  "kind": "produkt",
+  "url": "https://www.santaverde.de/products/pinsel",
+  "price": 9.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "mama",
+   "partnerin",
+   "freunde"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "bottle",
+  "image": "/images/shops/santaverde-skin-detox-pinsel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Pinsel von Santaverde aus der Skin-Detox-Linie.",
+  "why": "Ein kleines Pflege-Stück, das zur Creme dazugelegt werden kann.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "santaverde-enzyme-peeling",
+  "brand": "santaverde",
+  "name": "Enzyme Peeling Powder",
+  "kind": "produkt",
+  "url": "https://www.santaverde.de/products/enzyme-peeling-powder",
+  "price": 24.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "mama",
+   "partnerin"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "bottle",
+  "image": "/images/shops/santaverde-enzyme-peeling.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Peeling-Pulver von Santaverde.",
+  "why": "Für jemanden, der Pflege schon hat und etwas zum gelegentlichen Peelen sucht.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "santaverde-giftset-hand-firming",
+  "brand": "santaverde",
+  "name": "Geschenkset Hand und Firming",
+  "kind": "produkt",
+  "url": "https://www.santaverde.de/products/gift-set-firming",
+  "price": 42,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "mama",
+   "partnerin",
+   "freunde"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "bottle",
+  "image": "/images/shops/santaverde-giftset-hand-firming.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Geschenkset von Santaverde mit Handpflege und einem Firming-Produkt.",
+  "why": "Wenn eine einzelne Creme zu wenig wirkt und ein Set schöner aussieht.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "santaverde-giftset-face-body",
+  "brand": "santaverde",
+  "name": "Geschenkset Face und Body",
+  "kind": "produkt",
+  "url": "https://www.santaverde.de/products/gift-set-body",
+  "price": 65,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "mama",
+   "partnerin"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "bottle",
+  "image": "/images/shops/santaverde-giftset-face-body.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Geschenkset von Santaverde für Gesicht und Körper.",
+  "why": "Ein größeres Pflegeset, wenn du Gesicht und Körper zusammen schenken willst.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "santaverde-xingu-geschenkbox",
+  "brand": "santaverde",
+  "name": "XINGU Geschenkbox",
+  "kind": "produkt",
+  "url": "https://www.santaverde.de/products/xingu-geschenkbox",
+  "price": 170,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "mama",
+   "partnerin"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "bottle",
+  "image": "/images/shops/santaverde-xingu-geschenkbox.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Geschenkbox der Linie XINGU von Santaverde.",
+  "why": "Das große Pflegeset, wenn eine einzelne Tube zu klein wäre.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "coffee-circle-holiday-roast-set",
+  "brand": "coffee-circle",
+  "name": "Holiday Roast Set",
+  "kind": "produkt",
+  "url": "https://www.coffeecircle.com/de/k/holiday-roast-set",
+  "price": 29.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "mama",
+   "partner",
+   "kollegen"
+  ],
+  "interests": [
+   "genuss"
+  ],
+  "art": "coffee",
+  "image": "/images/shops/coffee-circle-holiday-roast-set.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Set aus Espresso und Filterkaffee von Coffee Circle, als Holiday Roast Set im Shop.",
+  "why": "Für die Feiertage, wenn eine Sorte Kaffee zu wenig ist.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "coffee-circle-porlex-muehle",
+  "brand": "coffee-circle",
+  "name": "Porlex Handkaffeemühle Mini und Tall",
+  "kind": "produkt",
+  "url": "https://www.coffeecircle.com/de/p/porlex-mini-tall-hand-kaffeemuehle",
+  "price": 68.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "partner",
+   "freunde"
+  ],
+  "interests": [
+   "genuss",
+   "kochen"
+  ],
+  "art": "coffee",
+  "image": "/images/shops/coffee-circle-porlex-muehle.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Handmühle von Porlex im Shop von Coffee Circle, in den Größen Mini und Tall.",
+  "why": "Für jemanden, der Bohnen selbst mahlt, auch auf Reisen.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "coffee-circle-moccamaster",
+  "brand": "coffee-circle",
+  "name": "Moccamaster KBG Select",
+  "kind": "produkt",
+  "url": "https://www.coffeecircle.com/de/p/moccamaster-kbg-741-filterkaffeemaschine",
+  "price": 279,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "mama",
+   "partner"
+  ],
+  "interests": [
+   "genuss",
+   "kochen"
+  ],
+  "art": "coffee",
+  "image": "/images/shops/coffee-circle-moccamaster.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Filterkaffeemaschine Moccamaster KBG Select im Shop von Coffee Circle. Der zuerst genannte Preis auf der Seite ist 279 Euro.",
+  "why": "Das große Kaffeegeschenk, wenn die alte Maschine durch ist. Andere Ausführungen können davon abweichen.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "coffee-circle-gutschein",
+  "brand": "coffee-circle",
+  "name": "Geschenkgutschein",
+  "kind": "produkt",
+  "url": "https://www.coffeecircle.com/de/p/geschenkgutschein",
+  "price": null,
+  "priceFrom": 10,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "papa",
+   "mama",
+   "partner",
+   "kollegen",
+   "freunde"
+  ],
+  "interests": [
+   "genuss",
+   "sofort"
+  ],
+  "art": "coffee",
+  "image": "/images/shops/coffee-circle-gutschein.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gutschein von Coffee Circle. Auf der Seite stehen Beträge ab 10 Euro.",
+  "why": "Wenn du den Kaffee nicht selbst aussuchen willst. Die Person wählt im Shop.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "lunzo-tablet-s10-pro",
+  "brand": "lunzo",
+  "name": "Tablet S10 Pro",
+  "kind": "produkt",
+  "url": "https://www.lunzo.de/leistungsstarker-tablet-s10-pro-10-36-zoll-android-13-16-gb-ram-512-gb-speicher-2k-display-2560x1600-32-mp-kamera-mit-ki-zum-spielen",
+  "price": 213.93,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "teenager",
+   "partner",
+   "papa"
+  ],
+  "interests": [
+   "technik"
+  ],
+  "art": "phone",
+  "image": "/images/shops/lunzo-tablet-s10-pro.png",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Tablet auf dem Marktplatz Lunzo. Die Seite nennt 10,36 Zoll, Android 13 und 512 GB Speicher.",
+  "why": "Ein großes Technikgeschenk. Verkauf und Garantie laufen über Lunzo, nicht über uns.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "pfotenklee-gutschein-80",
+  "brand": "pfotenklee",
+  "name": "Geschenkgutschein, 80 Euro",
+  "kind": "produkt",
+  "url": "https://pfotenklee.de/",
+  "price": 80,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [
+   "sofort"
+  ],
+  "art": "paw",
+  "image": "/images/shops/pfotenklee-gutschein-80.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Digitaler Gutschein von Pfotenklee über 80 Euro. Auf der Seite stehen außerdem 25, 50 und 100 Euro. Du kannst eine Widmung dazuschreiben.",
+  "why": "Wenn Pflege oder ein Kurs mehr kosten als ein kleiner Betrag.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "pfotenklee-gutschein-100",
+  "brand": "pfotenklee",
+  "name": "Geschenkgutschein, 100 Euro",
+  "kind": "produkt",
+  "url": "https://pfotenklee.de/",
+  "price": 100,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "haustier"
+  ],
+  "interests": [
+   "sofort"
+  ],
+  "art": "paw",
+  "image": "/images/shops/pfotenklee-gutschein-100.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Digitaler Gutschein von Pfotenklee über 100 Euro, als PDF auf derselben Seite. Eine Widmung ist dort vorgesehen.",
+  "why": "Der größte Betrag, den die Seite als Auswahl nennt.",
+  "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "simbye-esim-deutschland-telefon",
+  "brand": "simbye",
+  "name": "eSIM Deutschland mit Telefonnummer",
+  "kind": "produkt",
+  "url": "https://simbye.com/de/products/esim-germany-calls",
+  "price": null,
+  "priceFrom": 29.95,
+  "priceCheckedAt": "2026-12-05",
+  "recipients": [
+   "partner",
+   "freunde",
+   "teenager"
+  ],
+  "interests": [
+   "sofort",
+   "technik"
+  ],
+  "art": "phone",
+  "image": "/images/shops/simbye-esim-deutschland-telefon.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Digitale SIM von Simbye für Deutschland, mit Anrufen und Telefonnummer. Das kleinste Paket auf der Seite kostet 29,95 Euro.",
+  "why": "Für jemanden, der unterwegs nicht nur Daten, sondern auch eine Nummer braucht.",
   "urlCheckedAt": "2026-12-05"
  }
 ]

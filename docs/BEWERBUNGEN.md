@@ -72,7 +72,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Birkholz | Awin | 10–17 % (laut Awin individuell) | 30 T. | offiziell | [Profil 57175](https://ui.awin.com/merchant-profile/57175) | 0 | offen |
 | meinfoto.de | Awin | 16 % Standard | 30 T. | offiziell | [Profil 14764](https://ui.awin.com/merchant-profile/14764) | 2 | offen |
 | Sellpy | Awin | 15 % (Neukunden) | 30 T. | offiziell | [Profil 26107](https://ui.awin.com/merchant-profile/26107) | 1 | offen |
-| Santaverde | Awin | bis 15 % | 30 T. | offiziell | [Profil 51141](https://ui.awin.com/merchant-profile/51141) | 6 | zugelassen |
+| Santaverde | Awin | bis 15 % | 30 T. | offiziell | [Profil 51141](https://ui.awin.com/merchant-profile/51141) | 11 | zugelassen |
 | Tierliebhaber.de | Awin | 15 % Neukunden, 7,5 % Bestandskunden | 30 T. | offiziell | [Profil 86929](https://ui.awin.com/merchant-profile/86929) | 0 | offen |
 | Jochen Schweizer | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 11717](https://ui.awin.com/merchant-profile/11717) | 5 | offen |
 | mydays | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 14087](https://ui.awin.com/merchant-profile/14087) | 2 | offen |
@@ -95,7 +95,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | rebuy | Awin | ca. 4 % (Elektronik, Neukunden) | 30 T. | offiziell | [Profil 14000](https://ui.awin.com/merchant-profile/14000) | 1 | offen |
 | zooplus | Awin | 3 % erste drei Bestellungen, danach 1 % | 30 T. | offiziell | [Profil 11330](https://ui.awin.com/merchant-profile/11330) | 0 | offen |
 | Wunderwunsch | Awin | ungeprüft | 30 T. | offiziell | [Profil 128307](https://ui.awin.com/merchant-profile/128307) | 1 | offen |
-| Coffee Circle | Awin | ungeprüft | 60 T. | offiziell | [Profil 14018](https://ui.awin.com/merchant-profile/14018) | 5 | zugelassen |
+| Coffee Circle | Awin | ungeprüft | 60 T. | offiziell | [Profil 14018](https://ui.awin.com/merchant-profile/14018) | 9 | zugelassen |
 | Back Market | Awin | ungeprüft | 30 T. | offiziell | [Profil 25209](https://ui.awin.com/merchant-profile/25209) | 3 | offen |
 | PALOPA | Awin | ungeprüft | ? | offiziell | [Profil 128497](https://ui.awin.com/merchant-profile/128497) | 0 | offen |
 | Kölle Zoo | Awin | ungeprüft | 30 T. | offiziell | [Profil 17093](https://ui.awin.com/merchant-profile/17093) | 4 | offen |
@@ -107,10 +107,10 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | bosch Tiernahrung | Awin | ungeprüft | 30 T. | offiziell | [Profil 84955](https://ui.awin.com/merchant-profile/84955) | 0 | offen |
 | bellerei | Awin | ungeprüft | ? | offiziell | [Profil 56633](https://ui.awin.com/merchant-profile/56633) | 5 | zugelassen |
 | allerFeinst | Awin | ungeprüft | ? | offiziell | [Profil 68710](https://ui.awin.com/merchant-profile/68710) | 3 | zugelassen |
-| ROCKBROS | Awin | ungeprüft | ? | offiziell | [Profil 122456](https://ui.awin.com/merchant-profile/122456) | 4 | zugelassen |
-| Lunzo | Awin | ungeprüft | ? | offiziell | [Profil 69786](https://ui.awin.com/merchant-profile/69786) | 3 | zugelassen |
-| Pfotenklee | Awin | ungeprüft | ? | offiziell | [Profil 131171](https://ui.awin.com/merchant-profile/131171) | 2 | zugelassen |
-| Simbye | Awin | ungeprüft | ? | offiziell | [Profil 107814](https://ui.awin.com/merchant-profile/107814) | 2 | zugelassen |
+| ROCKBROS | Awin | ungeprüft | ? | offiziell | [Profil 122456](https://ui.awin.com/merchant-profile/122456) | 10 | zugelassen |
+| Lunzo | Awin | ungeprüft | ? | offiziell | [Profil 69786](https://ui.awin.com/merchant-profile/69786) | 4 | zugelassen |
+| Pfotenklee | Awin | ungeprüft | ? | offiziell | [Profil 131171](https://ui.awin.com/merchant-profile/131171) | 4 | zugelassen |
+| Simbye | Awin | ungeprüft | ? | offiziell | [Profil 107814](https://ui.awin.com/merchant-profile/107814) | 3 | zugelassen |
 | Holzkern | Adcell | 10 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/holzkern) | 1 | offen |
 | Lebkuchen-Schmidt | Webgains | 8 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/lebkuchen-schmidt-de) | 1 | offen |
 | WUNSCHGUTSCHEIN | Adcell | ungeprüft | 30 T. | drittquelle | [Quelle](https://affi.io/m/wunschgutschein) | 1 | offen |

@@ -43,6 +43,8 @@ a:hover { color: var(--red); }
 @media (max-width: 560px) { .logo span { display: none; } .nav a { padding-inline: .55rem; font-size: .88rem; } }
 
 /* Countdown-Leiste */
+.sell-nothing { margin: 0; padding: .35rem 1rem .55rem; text-align: center; font-size: .82rem; color: #efe6d4; background: #081230; }
+.buy-note { flex: 1 0 100%; margin: .15rem 0 0; font-size: .78rem; color: var(--muted); }
 .countdown { background: var(--red); color: #fff; text-align: center; font-size: .92rem; padding: .4rem 1rem; }
 .countdown a { color: #fff; font-weight: 700; }
 .countdown[hidden] { display: none; }
