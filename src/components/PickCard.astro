@@ -29,7 +29,8 @@ const mood = (p.image || '').startsWith('/images/mood/');
       {pl.note && <span class="price-note">{pl.note}</span>}
     </p>
     <div class="pick-actions">
-      <a class="btn btn-red btn-small" href={goPath(p)} target="_blank" rel="sponsored nofollow noopener">Bei {b.name} ansehen <span aria-hidden="true">↗</span>{isAd(b) && <span class="ad">Anzeige</span>}</a>
+      <a class="btn btn-red btn-small" href={goPath(p)} target="_blank" rel="sponsored nofollow noopener">Weiter zu {b.name} <span aria-hidden="true">↗</span>{isAd(b) && <span class="ad">Anzeige</span>}</a>
+      <p class="buy-note">Kauf direkt bei {b.name}. Wir verkaufen nichts.</p>
       <button type="button" class="btn btn-outline btn-small add-to-list" data-pid={p.id} data-name={p.name} data-brand={b.name} data-price={pl.verified && typeof p.price === 'number' ? p.price : ''} data-from={pl.verified && typeof p.priceFrom === 'number' ? p.priceFrom : ''} data-href={goPath(p)}>♥ Merken</button>
     </div>
   </div>

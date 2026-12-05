@@ -10,7 +10,7 @@ import homeFaqJson from '../data/home-faq.json';
 import { affiliateUrl as _affiliateUrl, productDest, brandDest } from './links.mjs';
 
 export type Brand = (typeof brandsJson)[number] & { affiliate: Record<string, any> };
-export type Product = (typeof productsJson)[number] & { note?: string; affiliateUrl?: string };
+export type Product = (typeof productsJson)[number] & { note?: string; affiliateUrl?: string; hidden?: boolean };
 export type Guide = (typeof guidesJson)[number] & { auto?: { maxPrice?: number; minPrice?: number; instant?: boolean } };
 
 export const site = siteJson;
@@ -23,7 +23,7 @@ export const brands = brandsJson as Brand[];
 // Mindestzahl geprüfter Geschenke, damit ein Raum in der Live-Version erscheint
 export const MIN_PICKS = 6;
 export const RELEASE = process.env.RELEASE === '1';
-export const products = (productsJson as Product[]).filter((p) => !RELEASE || p.status === 'geprueft');
+export const products = (productsJson as Product[]).filter((p) => p.hidden !== true && (!RELEASE || p.status === 'geprueft'));
 export const draftCount = (productsJson as Product[]).filter((p) => p.status !== 'geprueft').length;
 
 export const brandBySlug = (slug: string) => brands.find((b) => b.slug === slug)!;
@@ -75,7 +75,10 @@ const affiliateRank = (id: string) => (brandBySlug(productById(id)!.brand).affil
 export const guides = (guidesJson as Guide[]).map((g) => {
   const picks = [...g.picks.filter((pk) => productById(pk.product)), ...autoPicks(g)] as { product: string; why?: string }[];
   picks.sort((a, b) => affiliateRank(a.product) - affiliateRank(b.product));
-  return { ...g, picks };
+  const affiliate = picks.filter((pk) => affiliateRank(pk.product) === 0);
+  // Stehen genug Werbelinks im Raum, bleiben die direkten Links unten weg.
+  const shown = affiliate.length >= 6 ? affiliate : picks;
+  return { ...g, picks: shown };
 }).filter((g) => !RELEASE || g.auto || g.picks.length >= MIN_PICKS); // Live-Version: dünne Räume bleiben zu, bis sie gefüllt sind
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug)!;
 export const guidesOf = (id: string) => guides.filter((g) => g.picks.some((pk) => pk.product === id));
@@ -92,4 +95,4 @@ export const isAd = (b: Brand) => b.affiliate?.status === 'approved';
 export const kindLabel: Record<string, string> = {
   hersteller: 'Hersteller', manufaktur: 'Manufaktur', familienbetrieb: 'Familienbetrieb', fachhaendler: 'Fachhändler', marktplatz: 'Marktplatz', secondhand: 'Second-Hand-Händler',
 };
-export const countryLabel: Record<string, string> = { DE: 'Deutschland', AT: 'Österreich', CH: 'Schweiz', NL: 'Niederlande' };
+export const countryLabel: Record<string, string> = { DE: 'Deutschland', AT: 'Österreich', CH: 'Schweiz', NL: 'Niederlande', CZ: 'Tschechien' };

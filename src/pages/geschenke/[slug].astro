@@ -52,7 +52,8 @@ if (pl.verified && typeof p.price === 'number') schema.push({ '@context': 'https
             {pl.note ? <span class="price-note">{pl.note}. Maßgeblich ist der Preis im Shop von {b.name}.</span> : <span class="price-note">Den Preis haben wir noch nicht geprüft. Du siehst ihn im Shop von {b.name}.</span>}
           </p>
           <div class="pick-actions">
-            <a class="btn btn-red" href={goPath(p)} target="_blank" rel="sponsored nofollow noopener">Bei {b.name} ansehen <span aria-hidden="true">↗</span>{isAd(b) && <span class="ad">Anzeige</span>}</a>
+            <a class="btn btn-red" href={goPath(p)} target="_blank" rel="sponsored nofollow noopener">Weiter zu {b.name} <span aria-hidden="true">↗</span>{isAd(b) && <span class="ad">Anzeige</span>}</a>
+            <p class="buy-note">Weiter zu {b.name}. Der Kauf läuft direkt im Shop des Händlers, nicht bei uns.</p>
             <button type="button" class="btn btn-outline add-to-list" data-pid={p.id} data-name={p.name} data-brand={b.name} data-price={pl.verified && typeof p.price === 'number' ? p.price : ''} data-from={pl.verified && typeof p.priceFrom === 'number' ? p.priceFrom : ''} data-href={goPath(p)}>♥ Auf die Geschenkliste</button>
           </div>
           <p class="small" style="margin:.8rem 0 0">Verkauf, Versand und Rückgabe laufen über {b.name}. Der Link kann ein Werbelink sein (<a href="/werbehinweis/">Werbehinweis</a>).</p>
