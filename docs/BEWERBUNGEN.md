@@ -77,7 +77,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Jochen Schweizer | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 11717](https://ui.awin.com/merchant-profile/11717) | 5 | offen |
 | mydays | Awin | 11 % (Content-Partner) | 30 T. | offiziell | [Profil 14087](https://ui.awin.com/merchant-profile/14087) | 2 | offen |
 | Terra Canis | Awin | bis 11 % | 30 T. | offiziell | [Profil 11353](https://ui.awin.com/merchant-profile/11353) | 4 | offen |
-| medimops | Awin | 10 % Neukunden, 5 % Bestandskunden | 60 T. | offiziell | [Profil 11364](https://ui.awin.com/merchant-profile/11364) | 1 | offen |
+| medimops | Awin | 10 % Neukunden, 5 % Bestandskunden | 60 T. | offiziell | [Profil 11364](https://ui.awin.com/merchant-profile/11364) | 5 | zugelassen |
 | PersonalNOVEL | Awin | bis 10 % | 60 T. | offiziell | [Profil 13559](https://ui.awin.com/merchant-profile/13559) | 2 | zugelassen |
 | TIPP-KICK | Awin | bis 10 % | 30 T. | offiziell | [Profil 116381](https://ui.awin.com/merchant-profile/116381) | 2 | zugelassen |
 | Knuffelwuff | Awin | 10 % | 30 T. | offiziell | [Profil 114938](https://ui.awin.com/merchant-profile/114938) | 2 | offen |
@@ -85,7 +85,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Hund unterwegs | Awin | 10 % | 30 T. | offiziell | [Profil 22115](https://ui.awin.com/merchant-profile/22115) | 0 | offen |
 | Ankerkraut | Awin | 8 % | 30 T. | offiziell | [Profil 127917](https://ui.awin.com/merchant-profile/127917) | 4 | offen |
 | ZWILLING | Awin | 8 % (6,4 % mit Gutschein) | 60 T. | offiziell | [Profil 14525](https://ui.awin.com/merchant-profile/14525) | 2 | offen |
-| Avocadostore | Awin | 8 % | 30 T. | offiziell | [Profil 19075](https://ui.awin.com/merchant-profile/19075) | 1 | offen |
+| Avocadostore | Awin | 8 % | 30 T. | offiziell | [Profil 19075](https://ui.awin.com/merchant-profile/19075) | 5 | zugelassen |
 | Fressnapf | Awin | 8 % Neukunden, 4 % Bestandskunden (ohne Gutschein) | 60 T. | offiziell | [Profil 14757](https://ui.awin.com/merchant-profile/14757) | 4 | zugelassen |
 | Dog’s Hundemarke | Awin | 4–6,75 % | 30 T. | offiziell | [Profil 122624](https://ui.awin.com/merchant-profile/122624) | 1 | offen |
 | Emmy & Pepe | Awin | 4–6,75 % | 30 T. | offiziell | [Profil 118687](https://ui.awin.com/merchant-profile/118687) | 2 | offen |
@@ -94,7 +94,7 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Zotter Schokolade | Awin | 2–4,25 % (laut Awin-Profil) | 30 T. | offiziell | [Profil 14396](https://ui.awin.com/merchant-profile/14396) | 4 | offen |
 | rebuy | Awin | ca. 4 % (Elektronik, Neukunden) | 30 T. | offiziell | [Profil 14000](https://ui.awin.com/merchant-profile/14000) | 1 | offen |
 | zooplus | Awin | 3 % erste drei Bestellungen, danach 1 % | 30 T. | offiziell | [Profil 11330](https://ui.awin.com/merchant-profile/11330) | 0 | offen |
-| Wunderwunsch | Awin | ungeprüft | 30 T. | offiziell | [Profil 128307](https://ui.awin.com/merchant-profile/128307) | 1 | offen |
+| Wunderwunsch | Awin | ungeprüft | 30 T. | offiziell | [Profil 128307](https://ui.awin.com/merchant-profile/128307) | 5 | zugelassen |
 | Coffee Circle | Awin | ungeprüft | 60 T. | offiziell | [Profil 14018](https://ui.awin.com/merchant-profile/14018) | 9 | zugelassen |
 | Back Market | Awin | ungeprüft | 30 T. | offiziell | [Profil 25209](https://ui.awin.com/merchant-profile/25209) | 3 | offen |
 | PALOPA | Awin | ungeprüft | ? | offiziell | [Profil 128497](https://ui.awin.com/merchant-profile/128497) | 0 | offen |
@@ -111,6 +111,8 @@ Sätze sind Standardsätze für Content-Partner. Erst nach der Zulassung gilt, w
 | Lunzo | Awin | ungeprüft | ? | offiziell | [Profil 69786](https://ui.awin.com/merchant-profile/69786) | 4 | zugelassen |
 | Pfotenklee | Awin | ungeprüft | ? | offiziell | [Profil 131171](https://ui.awin.com/merchant-profile/131171) | 4 | zugelassen |
 | Simbye | Awin | ungeprüft | ? | offiziell | [Profil 107814](https://ui.awin.com/merchant-profile/107814) | 3 | zugelassen |
+| OTTO | Awin | ungeprüft | ? | offiziell | [Profil 14336](https://ui.awin.com/merchant-profile/14336) | 4 | zugelassen |
+| WellCard | Awin | ungeprüft | ? | offiziell | [Profil 85789](https://ui.awin.com/merchant-profile/85789) | 3 | zugelassen |
 | Holzkern | Adcell | 10 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/holzkern) | 1 | offen |
 | Lebkuchen-Schmidt | Webgains | 8 % (Drittquelle) | 30 T. | drittquelle | [Quelle](https://affi.io/m/lebkuchen-schmidt-de) | 1 | offen |
 | WUNSCHGUTSCHEIN | Adcell | ungeprüft | 30 T. | drittquelle | [Quelle](https://affi.io/m/wunschgutschein) | 1 | offen |

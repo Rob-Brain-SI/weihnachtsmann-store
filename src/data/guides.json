@@ -135,6 +135,9 @@
    },
    {
     "product": "tipp-kick-superstar"
+   },
+   {
+    "product": "medimops-papa-gutscheinheft"
    }
   ],
   "tips": [
@@ -154,7 +157,7 @@
     "Ja. Erlebnis-Gutscheine kommen per E-Mail und lassen sich sofort ausdrucken. Du findest sie im Raum „Das Postamt“."
    ]
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-12-07",
   "short": "Für Papa"
  },
  {
@@ -404,6 +407,18 @@
    },
    {
     "product": "tipp-kick-junior-cup-mit-tasche"
+   },
+   {
+    "product": "otto-theo-klein-kaffeemaschine"
+   },
+   {
+    "product": "otto-goki-kaffeemaschine"
+   },
+   {
+    "product": "wunderwunsch-weihnachtskugel"
+   },
+   {
+    "product": "wunderwunsch-balance-board"
    }
   ],
   "tips": [
@@ -424,7 +439,7 @@
     "Das hängt vom Gerät ab. Maßgeblich ist die Altersangabe des Herstellers auf der Produktseite."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-12-07",
   "short": "Für Kinder"
  },
  {
@@ -547,6 +562,12 @@
    },
    {
     "product": "back-market-konsolen"
+   },
+   {
+    "product": "otto-skullcandy-plyr"
+   },
+   {
+    "product": "medimops-catan-ds"
    }
   ],
   "tips": [
@@ -566,7 +587,7 @@
     "Gutscheine, die bei mehreren Shops gelten, oder Erlebnis-Gutscheine für Aktivitäten mit Freunden."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-12-07",
   "short": "Für Teenager"
  },
  {
@@ -1050,6 +1071,15 @@
    },
    {
     "product": "mydays-malkurs-paint-your-partner"
+   },
+   {
+    "product": "wellcard-karte"
+   },
+   {
+    "product": "wellcard-geschenkbox"
+   },
+   {
+    "product": "wellcard-print"
    }
   ],
   "tips": [
@@ -1069,7 +1099,7 @@
     "Kurzreisen, Dinner und Wellness. Bei einem Wertgutschein sucht ihr das Erlebnis gemeinsam aus."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-12-07",
   "short": "Erlebnisse"
  },
  {
@@ -1216,6 +1246,9 @@
    },
    {
     "product": "coffee-circle-gutschein"
+   },
+   {
+    "product": "avocadostore-matcha-cosy"
    }
   ],
   "tips": [
@@ -1235,7 +1268,7 @@
     "Bei Lebküchnereien aus Nürnberg. „Nürnberger Lebkuchen“ ist eine geschützte Herkunftsangabe der EU."
    ]
   ],
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "short": "Feinkost & Genuss"
  },
  {
@@ -1287,6 +1320,12 @@
    },
    {
     "product": "back-market-geschenkideen"
+   },
+   {
+    "product": "medimops-kleiner-prinz"
+   },
+   {
+    "product": "medimops-unendliche-geschichte"
    }
   ],
   "tips": [
@@ -1306,7 +1345,7 @@
     "Ja, die Händler geben Garantie. Wie lange, steht beim jeweiligen Angebot im Shop."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-12-07",
   "short": "Second-Hand & Refurbished"
  },
  {
@@ -1503,6 +1542,12 @@
    },
    {
     "product": "back-market-geschenkideen"
+   },
+   {
+    "product": "avocadostore-impact-food"
+   },
+   {
+    "product": "avocadostore-cozy-xmas"
    }
   ],
   "tips": [
@@ -1522,7 +1567,7 @@
     "Weil wir zeigen wollen, was es daneben gibt. Auf Amazon entfallen laut IFH Köln etwa 63 Prozent des deutschen Onlinehandels. Hersteller und kleine Händler direkt zu unterstützen ist die Idee dieser Seite."
    ]
   ],
-  "updated": "2026-11-11",
+  "updated": "2026-12-07",
   "short": "Nachhaltig schenken"
  },
  {
@@ -1571,6 +1616,12 @@
    },
    {
     "product": "emmy-pepe-konfigurator"
+   },
+   {
+    "product": "wunderwunsch-kuscheltier"
+   },
+   {
+    "product": "wunderwunsch-kalimba"
    }
   ],
   "tips": [
@@ -1590,7 +1641,7 @@
     "Geschenke mit Enkelfotos, zum Beispiel Pralinen mit Foto, oder ein Buch mit dem eigenen Namen."
    ]
   ],
-  "updated": "2026-11-12",
+  "updated": "2026-12-07",
   "short": "Personalisiert"
  },
  {

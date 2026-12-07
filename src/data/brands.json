@@ -151,9 +151,10 @@
    "cookieDays": 30,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/128307",
-   "checkedAt": "2026-11-11",
-   "status": "not-applied",
-   "note": "Laut Awin-Profil: eigene Manufaktur bei Dresden."
+   "checkedAt": "2026-12-07",
+   "status": "approved",
+   "note": "Laut Awin-Profil: eigene Manufaktur bei Dresden.",
+   "approvedAt": "2026-12-07"
   }
  },
  {
@@ -334,8 +335,9 @@
    "cookieDays": 30,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/19075",
-   "checkedAt": "2026-11-11",
-   "status": "not-applied"
+   "checkedAt": "2026-12-07",
+   "status": "approved",
+   "approvedAt": "2026-12-07"
   }
  },
  {
@@ -423,8 +425,9 @@
    "cookieDays": 60,
    "sourceType": "offiziell",
    "source": "https://ui.awin.com/merchant-profile/11364",
-   "checkedAt": "2026-11-11",
-   "status": "not-applied"
+   "checkedAt": "2026-12-07",
+   "status": "approved",
+   "approvedAt": "2026-12-07"
   }
  },
  {
@@ -1306,6 +1309,53 @@
    "checkedAt": "2026-12-05",
    "status": "approved",
    "approvedAt": "2026-12-05"
+  }
+ },
+ {
+  "slug": "otto",
+  "name": "OTTO",
+  "url": "https://www.otto.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Versandhaus mit Spielzeug, Technik und Wohnen, auch von anderen Händlern auf otto.de",
+  "categories": [
+   "Spielzeug",
+   "Technik"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "14336",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/14336",
+   "checkedAt": "2026-12-07",
+   "status": "approved",
+   "approvedAt": "2026-12-07"
+  }
+ },
+ {
+  "slug": "wellcard",
+  "name": "WellCard",
+  "url": "https://www.wellcard.de",
+  "country": "DE",
+  "kind": "fachhaendler",
+  "sells": "Wellnessgutscheine für Thermen, Day Spas und Wellnesshotels",
+  "categories": [
+   "Wellness",
+   "Gutscheine"
+  ],
+  "affiliate": {
+   "network": "awin",
+   "programId": "85789",
+   "rate": "ungeprüft",
+   "cookieDays": null,
+   "sourceType": "offiziell",
+   "source": "https://ui.awin.com/merchant-profile/85789",
+   "checkedAt": "2026-12-07",
+   "status": "approved",
+   "approvedAt": "2026-12-07",
+   "note": "Shop liegt auf wellcard.de und leitet auf /de/ weiter."
   }
  }
 ]
