@@ -218,8 +218,7 @@
   "status": "geprueft",
   "what": "Geschenke mit Namen oder Gravur, viele davon für Kinder und Familien.",
   "why": "Ein Name macht aus einem schönen Ding ein eigenes. Rechne die Zeit für die Anfertigung ein.",
-  "urlCheckedAt": "2026-11-29",
-  "hidden": true
+  "urlCheckedAt": "2026-12-07"
  },
  {
   "id": "lebkuchen-schmidt-festtagstruhe",
@@ -443,10 +442,10 @@
   "image": "/images/mood/natur.jpg",
   "instant": false,
   "age": null,
-  "status": "entwurf",
+  "status": "geprueft",
   "what": "Ein Marktplatz, auf dem jede Marke ein Auswahlverfahren durchläuft und zu jedem Produkt die Nachhaltigkeitskriterien stehen.",
   "why": "Wenn dir wichtig ist, woher ein Geschenk kommt, sparst du dir hier die eigene Recherche.",
-  "hidden": true
+  "urlCheckedAt": "2026-12-07"
  },
  {
   "id": "die-stadtgaertner-anzuchtset",
@@ -553,10 +552,10 @@
   "image": "/images/mood/buch.jpg",
   "instant": false,
   "age": null,
-  "status": "entwurf",
+  "status": "geprueft",
   "what": "Gebrauchte Bücher, Filme und Spiele mit Zustandsangabe.",
   "why": "Für den Stapel statt des einen Buchs: mehrere Bände einer Reihe oder alles von einer Lieblingsautorin.",
-  "hidden": true
+  "urlCheckedAt": "2026-12-07"
  },
  {
   "id": "refurbed-smartphones",
@@ -5496,5 +5495,504 @@
   "what": "Digitale SIM von Simbye für Deutschland, mit Anrufen und Telefonnummer. Das kleinste Paket auf der Seite kostet 29,95 Euro.",
   "why": "Für jemanden, der unterwegs nicht nur Daten, sondern auch eine Nummer braucht.",
   "urlCheckedAt": "2026-12-05"
+ },
+ {
+  "id": "otto-theo-klein-kaffeemaschine",
+  "brand": "otto",
+  "name": "Bosch Kinder-Kaffeemaschine von Theo Klein",
+  "kind": "produkt",
+  "url": "https://www.otto.de/p/theo-klein-kinder-kaffeemaschine-kinder-kaffeemaschine-bosch-kaffeemaschine-rot-grau-CS00CP05G/",
+  "price": 14.49,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "kinder"
+  ],
+  "interests": [
+   "spielen"
+  ],
+  "art": "gift",
+  "image": "/images/mood/spiel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Spielzeug-Kaffeemaschine von Theo Klein im Bosch-Design, auf otto.de für 14,49 Euro. Die Seite nennt kein Alter unter 3 Jahren.",
+  "why": "Ein kleines Rollenspiel für die Kinderküche, wenn ein großes Geschenk zu viel wäre.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "otto-goki-kaffeemaschine",
+  "brand": "otto",
+  "name": "Kinder-Kaffeemaschine aus Holz von goki",
+  "kind": "produkt",
+  "url": "https://www.otto.de/p/goki-kinder-kaffeemaschine-kaffeemaschine-packung-13-tlg-spar-set-alles-aus-holz-CS08DX0G4/",
+  "price": 28.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "kinder"
+  ],
+  "interests": [
+   "spielen"
+  ],
+  "art": "gift",
+  "image": "/images/mood/spiel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Holz-Set mit Kaffeemaschine und Zubehör von goki, 13 Teile, auf otto.de für 28,99 Euro.",
+  "why": "Für jemanden, der Holzspielzeug lieber mag als Plastik. Der Name „Spar-Set“ steht so im Shop, einen Streichpreis zeigt die Seite nicht.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "otto-kidkraft-kaffeemaschine",
+  "brand": "otto",
+  "name": "KidKraft Kaffeemaschine mit Zubehör",
+  "kind": "produkt",
+  "url": "https://www.otto.de/p/kidkraft-spielgeschirr-kidkraft-kaffeemaschine-mit-zubehoer-gold-CS08FQ0HX/",
+  "price": 42.96,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "kinder"
+  ],
+  "interests": [
+   "spielen"
+  ],
+  "art": "gift",
+  "image": "/images/mood/spiel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Spiel-Kaffeemaschine von KidKraft mit Tassen und Zubehör. otto.de zeigt 42,96 Euro.",
+  "why": "Das größere Küchenset, wenn die kleine Maschine zu wenig wäre.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "otto-skullcandy-plyr",
+  "brand": "otto",
+  "name": "Skullcandy PLYR Gaming-Kopfhörer",
+  "kind": "produkt",
+  "url": "https://www.otto.de/p/skullcandy-plyr-wireless-gaming-multi-platform-kopfhoerer-S09GH0MT/",
+  "price": 139.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "teenager",
+   "partner"
+  ],
+  "interests": [
+   "technik",
+   "spielen"
+  ],
+  "art": "gift",
+  "image": "/images/mood/technik.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Kabelloser Gaming-Kopfhörer Skullcandy PLYR auf otto.de für 139,99 Euro. Verkauf laut Seite über den Händler ELEONTO.",
+  "why": "Für jemanden, der am Rechner oder an der Konsole spielt und ein eigenes Headset will.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "medimops-kleiner-prinz",
+  "brand": "medimops",
+  "name": "Der kleine Prinz, gebraucht",
+  "kind": "produkt",
+  "url": "https://www.medimops.de/saint-exupery-antoine-de-der-kleine-prinz-gebundene-ausgabe-M03792000261.html",
+  "price": null,
+  "priceFrom": 3.79,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "kinder",
+   "teenager",
+   "freunde",
+   "grosseltern"
+  ],
+  "interests": [
+   "secondhand"
+  ],
+  "art": "book",
+  "image": "/images/mood/buch.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gebundene Ausgabe von „Der kleine Prinz“ bei medimops. Der günstigste genannte Zustand kostet 3,79 Euro, bessere Zustände liegen darüber.",
+  "why": "Ein kurzes Buch, das man mehr als einmal verschenkt. Der Zustand steht auf der Seite, bevor du bestellst.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "medimops-papa-gutscheinheft",
+  "brand": "medimops",
+  "name": "Gutscheine für Papa, gebraucht",
+  "kind": "produkt",
+  "url": "https://www.medimops.de/marble-bay-media-gutscheine-fuer-papa-52-geschenkgutscheine-ein-einzigartiges-heft-um-einem-vater-der-schon-alles-hat-deine-liebe-ein-ganzes-jahr-lang-zu-zeigen-taschenbuch-M0B08QW83FNH.html",
+  "price": 3.79,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "papa"
+  ],
+  "interests": [
+   "secondhand"
+  ],
+  "art": "book",
+  "image": "/images/shops/medimops-papa-gutscheinheft.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gebrauchtes Heft mit 52 Gutschein-Ideen für den Papa. medimops zeigt 3,79 Euro.",
+  "why": "Wenn du Zeit schenken willst und kein Ding. Die Ideen stehen im Heft, nicht bei uns.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "medimops-unendliche-geschichte",
+  "brand": "medimops",
+  "name": "Die unendliche Geschichte, gebraucht",
+  "kind": "produkt",
+  "url": "https://www.medimops.de/michael-ende-die-unendliche-geschichte-gebundene-ausgabe-M03522128001.html",
+  "price": 7.49,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "kinder",
+   "teenager"
+  ],
+  "interests": [
+   "secondhand"
+  ],
+  "art": "book",
+  "image": "/images/mood/buch.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gebundene Ausgabe von Michael Ende bei medimops. Angezeigt ist der Zustand akzeptabel für 7,49 Euro.",
+  "why": "Für ein Kind, das lange Geschichten mag. Schau auf der Seite, ob der Zustand für ein Geschenk reicht.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "medimops-catan-ds",
+  "brand": "medimops",
+  "name": "Catan für den Nintendo DS, gebraucht",
+  "kind": "produkt",
+  "url": "https://www.medimops.de/kiddinx-catan-videospiel-M0B001TUBQBC.html",
+  "price": 16.95,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "teenager",
+   "partner",
+   "freunde"
+  ],
+  "interests": [
+   "secondhand",
+   "spielen"
+  ],
+  "art": "game",
+  "image": "/images/mood/spiel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gebrauchtes Videospiel Catan für den Nintendo DS. medimops zeigt 16,95 Euro.",
+  "why": "Nur sinnvoll, wenn noch ein DS im Haus ist. Das Brettspiel selbst ist das nicht.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "avocadostore-impact-food",
+  "brand": "avocadostore",
+  "name": "Geschenkset impact bundle Food",
+  "kind": "produkt",
+  "url": "https://www.avocadostore.de/products/479275-impact-bundle-x-food-geschenke-set-meersalz-pfefferminztee-himbeeren-in-zartbitter-schokolade-tofu-tofu-gewuerz-nudeln-social-product",
+  "price": 19.99,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "freunde",
+   "kollegen",
+   "partner"
+  ],
+  "interests": [
+   "genuss",
+   "nachhaltig"
+  ],
+  "art": "gift",
+  "image": "/images/shops/avocadostore-impact-food.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Set mit Nudeln, Salz, Tee, Schokolade, Tofu und Gewürz von social product. Avocadostore zeigt 19,99 Euro. Die Seite nennt Bio und vegan.",
+  "why": "Ein Essenskorb für jemanden, der lieber etwas zum Aufbrauchen bekommt.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "avocadostore-cozy-xmas",
+  "brand": "avocadostore",
+  "name": "COZY XMAS Box",
+  "kind": "produkt",
+  "url": "https://www.avocadostore.de/products/707933-geschenkset-weihnachten-cozy-xmas-box-mit-duftkerze-und-kuschelsocken-vegan-box",
+  "price": 24.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "freunde",
+   "kollegen",
+   "partnerin",
+   "mama"
+  ],
+  "interests": [
+   "genuss",
+   "wellness"
+  ],
+  "art": "gift",
+  "image": "/images/shops/avocadostore-cozy-xmas.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Box von Vegan Box mit Tee, Keksen, Schokolade, einer Duftkerze und Socken. Avocadostore zeigt 24,90 Euro und schreibt, der Inhalt sei vegan.",
+  "why": "Für einen ruhigen Abend, wenn du nicht ein einzelnes Teil aussuchen willst.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "avocadostore-selflove",
+  "brand": "avocadostore",
+  "name": "Geschenkbox Selflove",
+  "kind": "produkt",
+  "url": "https://www.avocadostore.de/products/338896-geschenkbox-selflove-oh-shanti",
+  "price": 38.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "partnerin",
+   "freunde",
+   "mama"
+  ],
+  "interests": [
+   "wellness"
+  ],
+  "art": "gift",
+  "image": "/images/mood/pflege.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Box von Oh Shanti mit Karten, Räucherkugeln, einem Beutel, einem Halter und einer Augenmaske. Avocadostore zeigt 38,90 Euro.",
+  "why": "Für jemanden, der sich eine kleine Auszeit wünscht und Pflege schon mag.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "avocadostore-matcha-cosy",
+  "brand": "avocadostore",
+  "name": "Matcha-Set Cosy",
+  "kind": "produkt",
+  "url": "https://www.avocadostore.de/products/711313-fines-matcha-set-cosy-stern-geschenkset-fuer-matcha-fans-stern-teezeremonie-stern-starter-set-matcha-tante-fine",
+  "price": 65.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "partnerin",
+   "partner",
+   "freunde"
+  ],
+  "interests": [
+   "genuss"
+  ],
+  "art": "coffee",
+  "image": "/images/mood/tee.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Set von Tante Fine mit 25 Gramm Matcha, Schale, Besen und Löffel. Avocadostore zeigt 65,90 Euro. Der Tee ist laut Seite aus ökologischem Anbau.",
+  "why": "Für jemanden, der Matcha trinkt und das Zubehör noch nicht hat.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "wunderwunsch-weihnachtskugel",
+  "brand": "wunderwunsch",
+  "name": "Weihnachtskugel mit Namen",
+  "kind": "produkt",
+  "url": "https://www.wunderwunsch.de/products/personalisierte-weihnachtskugel",
+  "price": 7.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "kinder",
+   "baby",
+   "grosseltern"
+  ],
+  "interests": [
+   "personalisiert",
+   "manufaktur"
+  ],
+  "art": "gift",
+  "image": "/images/mood/foto.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Glaskugel mit einem Namen, Durchmesser 7 cm. Wunderwunsch zeigt 7,90 Euro, ohne zweiten Preis daneben. Personalisierung in Coswig.",
+  "why": "Ein kleines Stück für den Baum, das nächstes Jahr wieder hängt.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "wunderwunsch-kalimba",
+  "brand": "wunderwunsch",
+  "name": "Kalimba mit Gravur",
+  "kind": "produkt",
+  "url": "https://www.wunderwunsch.de/products/kalimba-personalisiert",
+  "price": 29.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "kinder",
+   "teenager"
+  ],
+  "interests": [
+   "personalisiert",
+   "spielen"
+  ],
+  "art": "gift",
+  "image": "/images/mood/spiel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Daumenklavier aus Holz mit Namensgravur. Die Seite nennt 29,90 Euro und 17 Töne.",
+  "why": "Für ein Kind, das ein leises Instrument ausprobieren will. Ab etwa 3 Jahren, so die Seite.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "wunderwunsch-kuscheltier",
+  "brand": "wunderwunsch",
+  "name": "Kuscheltier mit Namensstick",
+  "kind": "produkt",
+  "url": "https://www.wunderwunsch.de/products/kuscheltier-mit-namens-stickerei",
+  "price": 29.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "baby",
+   "kinder"
+  ],
+  "interests": [
+   "personalisiert"
+  ],
+  "art": "gift",
+  "image": "/images/mood/kinder.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Bär oder Hase mit Stickerei, etwa 42 cm. Wunderwunsch zeigt 29,90 Euro.",
+  "why": "Zur Geburt oder Taufe, wenn der Name schon feststeht.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "wunderwunsch-balance-board",
+  "brand": "wunderwunsch",
+  "name": "Balance-Board aus Holz",
+  "kind": "produkt",
+  "url": "https://www.wunderwunsch.de/products/stapelwelt-balance-board-aus-holz",
+  "price": 49.9,
+  "priceFrom": null,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "kinder"
+  ],
+  "interests": [
+   "personalisiert",
+   "spielen"
+  ],
+  "art": "gift",
+  "image": "/images/mood/spiel.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Holzboard zum Balancieren, 75 mal 35 cm, mit optionaler Gravur. Die Seite nennt 49,90 Euro.",
+  "why": "Für ein Kinderzimmer, in dem schon gewippt wird. Die Steine gehören nicht dazu.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "wellcard-print",
+  "brand": "wellcard",
+  "name": "WellCard Print@Home",
+  "kind": "produkt",
+  "url": "https://www.wellcard.de/de/wellcard-kaufen/",
+  "price": null,
+  "priceFrom": 10,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "partnerin",
+   "partner",
+   "mama",
+   "papa",
+   "freunde",
+   "kollegen"
+  ],
+  "interests": [
+   "wellness",
+   "sofort",
+   "erlebnis"
+  ],
+  "art": "gift",
+  "image": "/images/mood/erlebnis.jpg",
+  "instant": true,
+  "age": null,
+  "status": "geprueft",
+  "what": "Wellnessgutschein als PDF. Die Seite lässt das Guthaben von 10 bis 250 Euro wählen und schickt ihn per E-Mail. Einlösbar in Thermen, Day Spas und Wellnesshotels aus dem Partnernetz.",
+  "why": "Wenn der Gutschein noch vor Weihnachten ankommen muss. Den Betrag stellst du auf der Seite ein.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "wellcard-karte",
+  "brand": "wellcard",
+  "name": "WellCard Gutscheinkarte",
+  "kind": "produkt",
+  "url": "https://www.wellcard.de/de/wellcard-kaufen/",
+  "price": null,
+  "priceFrom": 15,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "partnerin",
+   "partner",
+   "mama",
+   "papa",
+   "freunde"
+  ],
+  "interests": [
+   "wellness",
+   "erlebnis"
+  ],
+  "art": "gift",
+  "image": "/images/mood/erlebnis.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Gutschein im Kartenformat mit Verpackung und Widmung. Die Seite nennt Guthaben von 15 bis 500 Euro und Versand per Post.",
+  "why": "Wenn du etwas in die Hand geben willst und nicht nur eine Datei.",
+  "urlCheckedAt": "2026-12-07"
+ },
+ {
+  "id": "wellcard-geschenkbox",
+  "brand": "wellcard",
+  "name": "WellCard Geschenkbox",
+  "kind": "produkt",
+  "url": "https://www.wellcard.de/de/wellcard-kaufen/",
+  "price": null,
+  "priceFrom": 100,
+  "priceCheckedAt": "2026-12-07",
+  "recipients": [
+   "partnerin",
+   "partner",
+   "mama",
+   "papa"
+  ],
+  "interests": [
+   "wellness",
+   "erlebnis"
+  ],
+  "art": "gift",
+  "image": "/images/mood/erlebnis.jpg",
+  "instant": false,
+  "age": null,
+  "status": "geprueft",
+  "what": "Geschenkbox mit WellCard-Karte. Die Seite nennt Guthaben von 100 bis 2.500 Euro plus eine Grußkarte.",
+  "why": "Das große Wellnessgeschenk, wenn eine einzelne Anwendung zu klein wäre.",
+  "urlCheckedAt": "2026-12-07"
  }
 ]
